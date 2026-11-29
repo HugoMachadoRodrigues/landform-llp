@@ -12,6 +12,9 @@ jobs:
           pip install --upgrade pip
           pip install torch==2.15.0 torchvision==0.29.2 --index-url https://download.pytorch.org/whl/cpu   # matching CPU builds (timm imports torchvision)
           pip install -r requirements-dev.txt
-      - name: Tests with coverage
+      - name: Tests
         env: { FORCE_CPU: "1" }
-        run: pytest -v --cov --cov-report=term-missing
+        run: pytest -v
+      - name: Coverage (core modules, pipeline scripts traced in-process)
+        env: { FORCE_CPU: "1" }
+        run: python tools/coverage_report.py coverage.md && cat coverage.md >> "$GITHUB_STEP_SUMMARY"

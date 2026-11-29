@@ -10,8 +10,3 @@ requires-python = ">=3.11"
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 pythonpath = ["scripts", "tests"]
-
-[tool.coverage.run]
-source = ["scripts"]
-include = ["scripts/legend.py", "scripts/features.py", "scripts/conus_common.py", "scripts/get_ssurgo.py",
-           "scripts/train.py", "scripts/evaluate.py", "scripts/dsmart.py"]

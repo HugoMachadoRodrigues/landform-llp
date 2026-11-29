@@ -264,7 +264,7 @@ make coverage         # line coverage report -> docs/coverage.md
 | [`test_features.py`](tests/test_features.py) | slope, curvature, TPI and relief on surfaces with known answers |
 | [`test_pipeline.py`](tests/test_pipeline.py) | covariates → LLP / dominant / DSMART → evaluation on a synthetic area: shapes, probability sums, identical splits, metric ranges |
 
-Line coverage of the core modules (unit tests + synthetic pipeline): **89 %** — `features.py` 98 %, `train.py` 91 %, `dsmart.py` 99 %, `evaluate.py` 98 %, `legend.py` 89 %; the uncovered lines are mostly the network queries to Soil Data Access. Full table: [docs/coverage.md](docs/coverage.md). GitHub Actions runs the same tests with `pytest --cov` on every push
+Line coverage of the core modules (unit tests + synthetic pipeline): **89 %** — `features.py` 98 %, `train.py` 91 %, `dsmart.py` 99 %, `evaluate.py` 98 %, `legend.py` 89 %; the uncovered lines are mostly the network queries to Soil Data Access. Full table: [docs/coverage.md](docs/coverage.md). GitHub Actions runs the same tests with `pytest` and the same coverage report on every push
 ([`.github/workflows/tests.yml`](.github/workflows/tests.yml)).
 
 ## Repository layout
