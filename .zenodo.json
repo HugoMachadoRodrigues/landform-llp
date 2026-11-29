@@ -1,0 +1,9 @@
+{
+  "title": "landform-llp: genetic landform mapping from soil-survey map-unit composition with learning from label proportions",
+  "upload_type": "software",
+  "description": "Code, landform crosswalk, label tables and spatial splits for mapping genetic landforms of the conterminous United States at 30 m from SSURGO map-unit composition, using learning from label proportions (LLP) with a U-Net on 3DEP terrain covariates. Includes a synthetic end-to-end example and tests.",
+  "creators": [{"name": "Rodrigues, Hugo", "affiliation": "Soil, Water, and Ecosystem Sciences Department, University of Florida"}],
+  "license": "MIT",
+  "keywords": ["learning from label proportions", "weak supervision", "landform mapping", "geomorphology", "SSURGO", "3DEP", "semantic segmentation"],
+  "access_right": "open"
+}
