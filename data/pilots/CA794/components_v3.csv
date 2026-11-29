@@ -1,0 +1,883 @@
+mukey,cokey,compname,comppct_r,geomfeatid,existsonfeat,landform,landscape
+470112,28650902,Dalelake,3,,,sand sheets,
+470112,28650903,Whipple,6,,,mountains,
+470112,28650904,Carrizo,1,,,drainageways,
+470112,28650905,Blackeagle,20,,,mountains,mountains
+470112,28650906,Jadestorm,60,,,mountains,mountains
+470112,28650907,Rock outcrop,10,,,mountains,mountains
+470113,28650908,Carrizo,5,,,drainageways,
+470113,28650909,Whipple,5,,,mountains,
+470113,28650910,Blackeagle,65,,,mountains,mountains
+470113,28650911,Jadestorm,10,,,mountains,mountains
+470113,28650912,Rock outcrop,15,,,mountains,mountains
+470115,28650918,Dalelake,1,,,sand sheets,
+470115,28650919,Carrizo,3,,,drainageways,
+470115,28650920,Jadestorm,20,,,hills,hills
+470115,28650921,Jadestorm,45,,,hills,hills
+470115,28650922,Meccapass,6,,,hills,hills
+470115,28650923,Meccapass,10,,,hills,hills
+470115,28650924,Rock outcrop,15,,,hills,hills
+2440316,28651185,Meccapass,45,,,mountains,mountains
+2440316,28651186,Seanna,5,,,mountains,
+2440316,28651187,Carrizo,1,,,drainageways,
+2440316,28651188,Bulletproof,20,,,mountains,mountains
+2440316,28651189,Fanhill,2,,,mountains,
+2440316,28651190,Jadestorm,5,,,mountains,
+2440316,28651191,Marbolite,2,,,hills,
+2440316,28651191,Marbolite,2,,,mountains,
+2440316,28651192,Meccapass,10,,,mountains,mountains
+2440316,28651193,Rock outcrop,10,,,mountains,mountains
+2505194,28651414,Contactmine,20,,,mountains,mountains
+2505194,28651415,Meccapass,45,,,mountains,mountains
+2505194,28651416,Seanna,20,,,mountains,mountains
+2505194,28651417,Whiterobe,2,,,mountains,mountains
+2505194,28651418,Cajon,4,,,drainageways,
+2505194,28651419,Ironped,1,,,mountains,
+2505194,28651420,Rock outcrop,8,,,mountains,mountains
+2505196,28651427,Contactmine,9,,,mountains,mountains
+2505196,28651428,Jadestorm,25,,,mountains,mountains
+2505196,28651429,Bulletproof,2,,,mountains,mountains
+2505196,28651430,Jadestorm,2,,,mountains,mountains
+2505196,28651431,Carrizo,1,,,drainageways,mountains
+2505196,28651432,Fanhill,1,,,mountains,mountains
+2505196,28651433,Meccapass,40,,,mountains,mountains
+2505196,28651434,Meccapass,5,,,mountains,mountains
+2505196,28651435,Rock outcrop,15,,,mountains,mountains
+2440324,28651203,Carrizo,2,,,channels,mountains
+2440324,28651204,Bolero,1,,,ridges,mountains
+2440324,28651205,Pintobasin,1,,,fan remnants,mountains
+2440324,28651206,Ironlung,50,,,mountains,mountains
+2440324,28651207,Ironlung,20,,,mountains,mountains
+2440324,28651208,Ironped,3,,,mountains,mountains
+2440324,28651209,Whiterobe,2,,,mountains,mountains
+2440324,28651210,Whiterobe,3,,,mountains,mountains
+2440324,28651211,Ironlung,3,,,mountains,mountains
+2440324,28651212,Rock outcrop,15,,,mountains,mountains
+2480977,28651308,Carrizo,2,,,channels,mountains
+2480977,28651309,Whiterobe,15,,,mountains,mountains
+2480977,28651310,Bulletproof,15,,,mountains,mountains
+2480977,28651311,Goldenhills,40,1,2,mountains,mountains
+2480977,28651312,Ironped,2,,,mountains,mountains
+2480977,28651313,Rubylee,1,,,fan remnants,mountains
+2480977,28651314,Ironlung,2,,,mountains,mountains
+2480977,28651315,Rock outcrop,8,,,mountains,mountains
+2480977,28651316,Fanhill,15,,,mountains,mountains
+2440326,28651218,Whiterobe,45,,,mountains,mountains
+2440326,28651219,Bigbernie,20,,,mountains,mountains
+2440326,28651220,Carrizo,3,,,drainageways,mountains
+2440326,28651221,Whiterobe,15,,,mountains,mountains
+2440326,28651222,Rock outcrop,10,,,mountains,mountains
+2440326,28651223,Bigbernie,7,,,ridges,mountains
+470110,28650896,Dalelake,2,1,2,sand sheets,
+470110,28650896,Dalelake,2,2,,hills,
+470110,28650897,Missionwell,3,,,lava flows,
+470110,28650897,Missionwell,3,,,hills,
+470110,28650898,Missionwell,15,,,hills,hills
+470110,28650898,Missionwell,15,,,lava flows,hills
+470110,28650899,Missionwell,50,,,hills,hills
+470110,28650899,Missionwell,50,,,lava flows,hills
+470110,28650900,Typic Haplocalcids,10,,,hills,
+470110,28650900,Typic Haplocalcids,10,,,lava flows,
+470110,28650901,Rock outcrop,20,,,hills,hills
+470110,28650901,Rock outcrop,20,,,lava flows,hills
+2517403,28651590,Bolero,60,,,mountains,mountains
+2517403,28651591,Goldenhills,10,1,2,mountains,mountains
+2517403,28651592,Carrizo,2,,,drainageways,
+2517403,28651593,Ironlung,5,,,mountains,mountains
+2517403,28651594,Supplymine,3,,,mountains,mountains
+2517403,28651595,Rock outcrop,20,,,mountains,mountains
+2508185,28651524,Rizzo,50,,,alluvial fans,fan piedmonts
+2508185,28651525,Rizzo,35,,,inset fans,fan piedmonts
+2508185,28651526,Rockhound,8,,,fan remnants,fan piedmonts
+2508185,28651527,Rizzo,7,,,channels,fan piedmonts
+470118,28650925,Pintobasin,4,,,fan aprons,
+470118,28650926,Carrizo,5,,,drainageways,
+470118,28650927,Carrizo,85,,,alluvial fans,fan piedmonts
+470118,28650927,Carrizo,85,,,fan aprons,fan piedmonts
+470118,28650928,Oldale,6,,,fan remnants,
+2027364,28651033,Carrizo,10,,1,drainageways,fan piedmonts
+2027364,28651034,Carrizo,15,1,2,drainageways,fan piedmonts
+2027364,28651034,Carrizo,15,2,,alluvial fans,fan piedmonts
+2027364,28651034,Carrizo,15,2,,fan aprons,fan piedmonts
+2027364,28651035,Carrizo,75,,,fan aprons,fan piedmonts
+2027364,28651035,Carrizo,75,,,alluvial fans,fan piedmonts
+470120,28650934,Carrizo,3,,,drainageways,
+470120,28650935,Carrizo,2,,,drainageways,
+470120,28650936,Carrizo,3,,,fan aprons,fan piedmonts
+470120,28650936,Carrizo,3,,,inset fans,fan piedmonts
+470120,28650937,Carrizo,10,,,alluvial fans,
+470120,28650938,Carrizo,80,,,alluvial fans,fan piedmonts
+470120,28650938,Carrizo,80,,,fan aprons,fan piedmonts
+470120,28650939,Oldale,2,,,fan remnants,fan piedmonts
+470123,28650953,Carrizo,20,,,drainageways,fan piedmonts
+470123,28650954,Rubylee,15,,,fan remnants,fan piedmonts
+470123,28650955,Carrizo,60,,,alluvial fans,fan piedmonts
+470123,28650956,Oldale,5,,,fan remnants,fan piedmonts
+2484420,28651348,Rubylee,15,,,fan remnants,fan piedmonts
+2484420,28651349,Pintobasin,30,,,fan aprons,fan piedmonts
+2484420,28651350,Carrizo,40,,,fan aprons,fan piedmonts
+2484420,28651351,Carrizo,10,,,channels,
+2484420,28651352,Oldale,5,,,fan remnants,fan piedmonts
+2438047,28651173,Carrizo,15,,,drainageways,fan piedmonts
+2438047,28651174,Duric Petroargids,2,2,,fan remnants,fan piedmonts
+2438047,28651174,Duric Petroargids,2,1,2,fan aprons,fan piedmonts
+2438047,28651175,Carrizo,2,,,channels,
+2438047,28651176,Pintobasin,80,,,alluvial fans,fan piedmonts
+2438047,28651177,Rock outcrop,1,,,fan remnants,fan piedmonts
+2450653,28651260,Pintobasin,90,,,fan aprons,fan piedmonts
+2450653,28651261,Pintobasin,7,,,drainageways,
+2450653,28651262,Dalelake,3,,,sand sheets,
+2409064,28651124,Pintobasin,3,,,fan aprons,
+2409064,28651125,Dalelake,25,,,sand sheets,fan piedmonts
+2409064,28651126,Pintobasin,65,,,fan aprons,fan piedmonts
+2409064,28651127,Pintobasin,4,,,drainageways,
+2409064,28651128,Perurose,1,,,fan remnants,fan piedmonts
+2409064,28651129,Carpetflat,2,,,fan remnants,fan piedmonts
+2219929,28651056,Pintobasin,5,,,fan aprons,
+2219929,28651057,Pintobasin,4,,,channels,
+2219929,28651058,Carrizo,5,,,fan aprons,
+2219929,28651059,Joetree,5,1,2,fan aprons,fan piedmonts
+2219929,28651059,Joetree,5,2,,fan remnants,fan piedmonts
+2219929,28651060,Pintobasin,80,,,fan aprons,fan piedmonts
+2219929,28651061,Rock outcrop,1,,,fan aprons,
+470107,28650880,Pintobasin,85,,,fan aprons,fan piedmonts
+470107,28650881,Pintobasin,3,,,drainageways,
+470107,28650882,Rubylee,1,,,fan remnants,
+470107,28650883,Pintobasin,5,,,fan aprons,
+470107,28650884,Dalelake,3,,,sand sheets,
+470107,28650885,Pintobasin,2,,,channels,
+470107,28650886,Dalelake,1,,,sand sheets,
+470132,28650979,Aquapeak,25,,,fan remnants,fan piedmonts
+470132,28650980,Pintobasin,50,,,fan aprons,fan piedmonts
+470132,28650981,Pintobasin,20,,,inset fans,fan piedmonts
+470132,28650982,Rubylee,5,,,fan remnants,
+2517407,28651605,Pintobasin,90,,,fan aprons,fan piedmonts
+2517407,28651606,Pintobasin,5,,,drainageways,
+2517407,28651607,Dalelake,2,,,sand sheets,
+2517407,28651608,Pintobasin,2,,,channels,
+2517407,28651609,Carrizo,1,,,fan aprons,
+2505182,28651364,Pintobasin,45,,,fan aprons,fan piedmonts
+2505182,28651365,Pintobasin,35,,,fan aprons,fan piedmonts
+2505182,28651366,Carrizo,5,,,channels,
+2505182,28651367,Pintobasin,10,,,fan aprons,fan piedmonts
+2505182,28651368,Rubylee,5,,,fan remnants,fan piedmonts
+2438044,28651166,Pintobasin,55,,,fan aprons,fan piedmonts
+2438044,28651167,Sunmill,3,,,fan remnants,
+2438044,28651168,Pintobasin,5,,,fan aprons,
+2438044,28651169,Pintobasin,1,,,channels,
+2438044,28651170,Dalelake,1,,,sand sheets,
+2438044,28651171,Patscamp,15,1,2,fan aprons,fan piedmonts
+2438044,28651171,Patscamp,15,2,,fan remnants,fan piedmonts
+2438044,28651172,Joetree,20,1,2,fan aprons,fan piedmonts
+2438044,28651172,Joetree,20,2,,fan remnants,fan piedmonts
+2480978,28651317,Carrizo,3,,,channels,fan piedmonts
+2480978,28651318,Pintobasin,7,,,inset fans,fan piedmonts
+2480978,28651319,Pintobasin,90,,,alluvial fans,fan piedmonts
+2450605,28651224,Dalelake,85,,,sand sheets,fan piedmonts
+2450605,28651225,Typic Torriorthents,5,,,fan remnants,
+2450605,28651226,Pintobasin,5,,,inset fans,
+2450605,28651227,Pintobasin,5,,,fan aprons,
+470119,28650929,Pintobasin,3,,,channels,
+470119,28650930,Rubylee,3,,,fan aprons,
+470119,28650931,Joetree,4,2,,fan remnants,fan piedmonts
+470119,28650931,Joetree,4,1,2,sand sheets,fan piedmonts
+470119,28650932,Pintobasin,30,,,fan aprons,fan piedmonts
+470119,28650933,Dalelake,60,,,sand sheets,fan piedmonts
+2505198,28651436,Carrizo,35,,,fan remnants,fan piedmonts
+2505198,28651437,Carrizo,25,,,fan aprons,fan piedmonts
+2505198,28651438,Carrizo,20,,,inset fans,fan piedmonts
+2505198,28651439,Russiroks,20,,,fan remnants,fan piedmonts
+2517405,28651596,Carrizo,50,,,fan aprons,fan piedmonts
+2517405,28651597,Deprave,3,,,fan remnants,
+2517405,28651598,Cambidic Haplodurids,2,,,fan aprons,
+2517405,28651599,Cambidic Haplodurids,5,,,fan skirts,
+2517405,28651600,Cambidic Haplodurids,40,,,fan remnants,fan piedmonts
+2450607,28651233,Carrizo,70,,,fan remnants,fan piedmonts
+2450607,28651233,Carrizo,70,,,fan aprons,fan piedmonts
+2450607,28651234,Carrizo,20,,,inset fans,fan piedmonts
+2450607,28651235,Carrizo,3,,,channels,
+2450607,28651236,Carrizo,6,,,alluvial fans,
+2450607,28651237,Pintobasin,1,,,alluvial fans,fan piedmonts
+2517394,28651558,Coxpin,25,,,fan remnants,fan piedmonts
+2517394,28651559,Dalelake,20,,,sand sheets,fan piedmonts
+2517394,28651560,Perurose,10,2,,fan remnants,
+2517394,28651561,Pintobasin,8,,,fan aprons,
+2517394,28651562,Buzzardsprings,35,,,fan remnants,fan piedmonts
+2517394,28651563,Missionwell,2,,,hills,
+2454824,28651269,Chemwash,25,,,fan aprons,fan piedmonts
+2454824,28651270,Carsitas,30,,,fan aprons,fan piedmonts
+2454824,28651271,Goldrose,35,,,alluvial fans,fan piedmonts
+2454824,28651272,Chemwash,2,,,drainageways,
+2454824,28651273,Rizzo,7,,,fan remnants,
+2454824,28651274,Rock outcrop,1,,,fan remnants,
+2517399,28651577,Emptygun,100,,,ballenas,fan piedmonts
+2450606,28651228,Patscamp,5,1,2,drainageways,
+2450606,28651228,Patscamp,5,2,,fan remnants,
+2450606,28651229,Joetree,35,1,2,fan aprons,fan piedmonts
+2450606,28651229,Joetree,35,2,,fan remnants,fan piedmonts
+2450606,28651230,Pintobasin,5,,,drainageways,
+2450606,28651231,Pintobasin,25,,,fan aprons,fan piedmonts
+2450606,28651232,Dalelake,30,,,sand sheets,fan piedmonts
+2409062,28651115,Buzzardsprings,1,,,fan remnants,fan piedmonts
+2409062,28651116,Coxpin,25,,,fan remnants,fan piedmonts
+2409062,28651117,Dalelake,30,,,sand sheets,fan piedmonts
+2409062,28651118,Sunmill,1,,,fan remnants,
+2409062,28651119,Carrizo,1,,,fan remnants,
+2409062,28651120,Carrizo,2,,,channels,
+2409062,28651121,Aquapeak,25,,,fan remnants,fan piedmonts
+2409062,28651122,Perurose,10,,,fan remnants,fan piedmonts
+2409062,28651123,Perurose,5,,,fan remnants,
+470125,28650957,Aquapeak,30,,,fan remnants,fan piedmonts
+470125,28650958,Buzzardsprings,25,,,fan remnants,fan piedmonts
+470125,28650959,Dalelake,20,,,sand sheets,fan piedmonts
+470125,28650960,Typic Torriorthents,2,,,fan remnants,fan piedmonts
+470125,28650961,Buzzardsprings,15,,,fan remnants,fan piedmonts
+470125,28650962,Missionsweet,5,,,fan remnants,fan piedmonts
+470125,28650963,Rainbowsend,3,,,fan remnants,fan piedmonts
+2505199,28651440,Aquapeak,45,,,fan remnants,fan piedmonts
+2505199,28651441,Carpetflat,35,,,fan remnants,fan piedmonts
+2505199,28651442,Pintobasin,15,,,fan aprons,fan piedmonts
+2505199,28651443,Rubylee,1,,,fan remnants,
+2505199,28651444,Rubylee,1,,,fan remnants,
+2505199,28651445,Carrizo,1,,,inset fans,
+2505199,28651446,Missionsweet,2,,,fan remnants,
+470108,28650887,Rubylee,5,,,fan remnants,
+470108,28650888,Carrizo,4,,,drainageways,
+470108,28650889,Carrizo,6,,,drainageways,
+470108,28650890,Carpetflat,25,,,fan remnants,fan piedmonts
+470108,28650891,Missionsweet,60,,,fan remnants,fan piedmonts
+470121,28650940,Carrizo,10,,,drainageways,
+470121,28650941,Rock outcrop,1,,,fan remnants,fan piedmonts
+470121,28650942,Carpetflat,8,,,fan remnants,fan piedmonts
+470121,28650943,Missionsweet,1,,,drainageways,
+470121,28650944,Missionsweet,30,,,fan remnants,fan piedmonts
+470121,28650945,Oldale,50,,,fan remnants,fan piedmonts
+470122,28650946,Pintobasin,2,,,fan aprons,
+470122,28650947,Carrizo,5,,,inset fans,
+470122,28650948,Carrizo,10,,,drainageways,
+470122,28650949,Carrizo,30,,,alluvial fans,fan piedmonts
+470122,28650950,Goldenbell,7,,,fan remnants,fan piedmonts
+470122,28650951,Missionsweet,6,,,fan remnants,fan piedmonts
+470122,28650952,Oldale,40,,,fan remnants,fan piedmonts
+2517410,28651613,Carrizo,25,,,fan aprons,fan piedmonts
+2517410,28651614,Carrizo,15,,,alluvial fans,fan piedmonts
+2517410,28651615,Carrizo,10,,,inset fans,
+2517410,28651616,Oldale,50,,,fan remnants,fan piedmonts
+470126,28650964,Carrizo,5,,,drainageways,
+470126,28650965,Rock outcrop,5,,,hills,hills
+470126,28650966,Blackeagle,10,,,hills,
+470126,28650967,Goldenbell,35,,,fan remnants,fan piedmonts
+470126,28650968,Rainbowsend,45,,,fan remnants,fan piedmonts
+2484383,28651340,Deprave,35,,,fan remnants,fan piedmonts
+2484383,28651341,Rizzo,3,,,drainageways,
+2484383,28651342,Rizzo,3,,,inset fans,
+2484383,28651343,Kenalduma,2,,,fan remnants,
+2484383,28651344,Roostertail,10,,,fan remnants,fan piedmonts
+2484383,28651345,Rockhound,25,,,fan remnants,fan piedmonts
+2484383,28651346,Rizzo,20,,,fan aprons,fan piedmonts
+2484383,28651347,Deprave,2,,,fan remnants,
+2517412,28651621,Roostertail,15,,,fan aprons,fan piedmonts
+2517412,28651621,Roostertail,15,,,fan remnants,fan piedmonts
+2517412,28651622,Typic Torriorthents,10,,,drainageways,
+2517412,28651623,Deprave,60,,,fan remnants,fan piedmonts
+2517412,28651624,Descent,5,,,fan remnants,
+2517412,28651625,Snaggletooth,10,,,fan remnants,
+2484376,28651332,Aquapeak,1,,,fan remnants,
+2484376,28651333,Rubylee,2,,,fan remnants,
+2484376,28651334,Pintobasin,15,1,2,fan aprons,fan piedmonts
+2484376,28651334,Pintobasin,15,2,,fan remnants,fan piedmonts
+2484376,28651335,Coxpin,25,2,,fan remnants,fan piedmonts
+2484376,28651335,Coxpin,25,1,2,fan aprons,fan piedmonts
+2484376,28651336,Pintobasin,1,,,fan remnants,
+2484376,28651337,Pintobasin,5,,,fan remnants,
+2484376,28651338,Carpetflat,1,,,fan remnants,
+2484376,28651339,Perurose,50,,,fan remnants,fan piedmonts
+2517402,28651587,Perurose,60,,,fan remnants,fan piedmonts
+2517402,28651588,Pintobasin,35,,,fan aprons,fan piedmonts
+2517402,28651589,Coxpin,5,1,2,fan aprons,
+2517392,28651553,Descent,80,,,ballenas,fan piedmonts
+2517392,28651554,Descent,15,,,ballenas,fan piedmonts
+2517392,28651555,Carrizo,5,,,drainageways,
+2517417,28651638,Rubylee,40,,,fan remnants,fan piedmonts
+2517417,28651639,Descent,45,,,fan remnants,fan piedmonts
+2517417,28651640,Carrizo,5,,,inset fans,fan piedmonts
+2517417,28651641,Rock outcrop,10,,,fan remnants,fan piedmonts
+2517411,28651617,Deprave,35,,,fan remnants,fan piedmonts
+2517411,28651618,Rizzo,20,,,channels,fan piedmonts
+2517411,28651619,Rizzo,36,,,drainageways,fan piedmonts
+2517411,28651620,Rizzo,9,,,fan aprons,
+2508188,28651533,Rizzo,90,,,alluvial fans,fan piedmonts
+2508188,28651534,Rizzo,10,,,channels,fan piedmonts
+2517391,28651549,Goldenbell,55,,,fan remnants,fan piedmonts
+2517391,28651550,Descent,40,,,fan remnants,fan piedmonts
+2517391,28651551,Rizzo,4,,,channels,
+2517391,28651552,Descent,1,,,fan remnants,
+2517397,28651570,Rockhound,85,,,fan remnants,fan piedmonts
+2517397,28651571,Rockhound,10,,,fan remnants,fan piedmonts
+2517397,28651572,Rizzo,5,,,inset fans,
+2484421,28651353,Carsitas,1,,,fan remnants,
+2484421,28651354,Deprave,7,,,fan remnants,
+2484421,28651355,Rizzo,20,,,drainageways,fan piedmonts
+2484421,28651356,Rizzo,70,,,fan aprons,fan piedmonts
+2484421,28651357,Catfishbay,1,,,fan remnants,
+2484421,28651358,Rock outcrop,1,,,fan remnants,
+2217608,28651042,Rizzo,15,,,drainageways,fan piedmonts
+2217608,28651043,Rizzo,80,,,fan remnants,fan piedmonts
+2217608,28651044,Deprave,3,,,fan remnants,
+2217608,28651045,Rizzo,2,,,fan remnants,
+2450608,28651238,Rizzo,35,,,inset fans,fan piedmonts
+2450608,28651239,Rizzo,60,,,drainageways,fan piedmonts
+2450608,28651240,Rizzo,3,,,channels,fan piedmonts
+2450608,28651241,Riverwash,2,,,,
+470109,28650892,Carrizo,65,,,inset fans,fan piedmonts
+470109,28650893,Carrizo,25,,,drainageways,fan piedmonts
+470109,28650894,Carrizo,1,,,channels,
+470109,28650895,Oldale,9,,,fan remnants,fan piedmonts
+470128,28650969,Pintobasin,50,,,channels,fan piedmonts
+470128,28650970,Carrizo,40,,,drainageways,fan piedmonts
+470128,28650971,Pintobasin,10,,,inset fans,
+2517406,28651601,Aquapeak,5,,,fan remnants,fan piedmonts
+2517406,28651602,Pintobasin,45,,,fan aprons,fan piedmonts
+2517406,28651603,Carrizo,30,,,inset fans,fan piedmonts
+2517406,28651604,Carrizo,20,,,channels,fan piedmonts
+3441657,28651648,Rizzo,55,,,channels,fan piedmonts
+3441657,28651649,Rizzo,35,,,inset fans,fan piedmonts
+3441657,28651650,Rockhound,3,,,fan remnants,fan piedmonts
+3441657,28651651,Rizzo,3,,,alluvial fans,fan piedmonts
+3441657,28651652,Rizzo,2,,,fan remnants,fan piedmonts
+3441657,28651653,Deprave,2,,,fan remnants,fan piedmonts
+2454823,28651263,Goldrose,4,,,fan aprons,
+2454823,28651264,Carsitas,25,,,drainageways,fan piedmonts
+2454823,28651265,Rizzo,35,,,channels,fan piedmonts
+2454823,28651266,Chemwash,30,,,channels,fan piedmonts
+2454823,28651267,Rizzo,5,,,fan remnants,
+2454823,28651268,Rock outcrop,1,,,fan remnants,
+2517409,28651610,Carsitas,45,,,channels,fan piedmonts
+2517409,28651611,Carsitas,40,,,drainageways,fan piedmonts
+2517409,28651612,Carsitas,15,,,bars,fan piedmonts
+2450610,28651242,Typic Haplargids,2,1,,fan remnants,fan piedmonts
+2450610,28651243,Carsitas,55,,,alluvial fans,fan piedmonts
+2450610,28651244,Carsitas,25,,,bars,fan piedmonts
+2450610,28651245,Carsitas,10,,1,drainageways,fan piedmonts
+2450610,28651246,Chemwash,2,1,,inset fans,fan piedmonts
+2450610,28651246,Chemwash,2,,1,drainageways,fan piedmonts
+2450610,28651247,Riverwash,1,,,,
+2450610,28651248,Rizzo,5,,1,alluvial fans,
+2505193,28651409,Chemwash,25,1,2,drainageways,fan piedmonts
+2505193,28651409,Chemwash,25,2,,alluvial fans,fan piedmonts
+2505193,28651410,Chemwash,10,,,alluvial fans,fan piedmonts
+2505193,28651410,Chemwash,10,,,terraces,fan piedmonts
+2505193,28651411,Chemwash,60,,2,drainageways,fan piedmonts
+2505193,28651412,Riverwash,2,,,,
+2505193,28651413,Cajon,3,,,drainageways,
+2508187,28651528,Rizzo,35,,,fan aprons,fan piedmonts
+2508187,28651529,Rizzo,30,,,drainageways,fan piedmonts
+2508187,28651530,Rizzo,15,,,fan remnants,fan piedmonts
+2508187,28651531,Rizzo,10,,,channels,
+2508187,28651532,Rizzo,10,,,alluvial fans,
+2217610,28651046,Carrizo,4,,,channels,
+2217610,28651047,Dalelake,35,,,dunes,fan piedmonts
+2217610,28651047,Dalelake,35,,,sand sheets,fan piedmonts
+2217610,28651048,Sheephole,30,1,2,sand sheets,fan piedmonts
+2217610,28651049,Pintobasin,25,,,fan aprons,fan piedmonts
+2217610,28651050,Dalelake,6,,,dunes,
+2394780,28651098,Dalelake,20,,,sand sheets,fan piedmonts
+2394780,28651099,Perurose,5,,,fan remnants,fan piedmonts
+2394780,28651100,Dalelake,75,,,dunes,fan piedmonts
+2484374,28651326,Impedimenta,1,,,hills,
+2484374,28651327,Buzzardsprings,20,,,fan remnants,hills
+2484374,28651328,Dalelake,40,1,2,sand sheets,hills
+2484374,28651328,Dalelake,40,2,,lava flows,hills
+2484374,28651329,Dalelake,5,,,sand sheets,
+2484374,28651330,Missionwell,9,,,lava flows,hills
+2484374,28651331,Rock outcrop,25,,,hills,hills
+2517393,28651556,Sheephole,45,2,,fan aprons,fan piedmonts
+2517393,28651556,Sheephole,45,1,2,sand sheets,fan piedmonts
+2517393,28651557,Dalelake,55,,,sand sheets,fan piedmonts
+2219926,28651051,Impedimenta,25,,,pediments,fan piedmonts
+2219926,28651052,Pintobasin,4,,,drainageways,
+2219926,28651053,Perurose,1,,,fan remnants,fan piedmonts
+2219926,28651054,Marbolite,10,,,pediments,
+2219926,28651055,Rock outcrop,60,,,pediments,fan piedmonts
+2217607,28651036,Dalelake,5,,,sand sheets,
+2217607,28651037,Blackeagle,5,,,mountains,
+2217607,28651037,Blackeagle,5,,,hills,
+2217607,28651038,Bolero,15,,,hills,hills
+2217607,28651038,Bolero,15,,,mountains,hills
+2217607,28651038,Bolero,15,,,hills,mountains
+2217607,28651038,Bolero,15,,,mountains,mountains
+2217607,28651039,Ironage,15,,,mountains,mountains
+2217607,28651040,Supplymine,25,,,mountains,mountains
+2217607,28651041,Rock outcrop,35,,,mountains,mountains
+2394777,28651092,Impedimenta,2,,,mountains,
+2394777,28651093,Blackeagle,10,,,mountains,mountains
+2394777,28651094,Blackeagle,3,,,mountains,
+2394777,28651095,Marbolite,4,,,mountains,
+2394777,28651096,Supplymine,1,,,mountains,
+2394777,28651097,Rock outcrop,80,,,mountains,mountains
+2450615,28651253,Rubbleland,2,,,,
+2450615,28651254,Rizzo,1,,,channels,
+2450615,28651255,Rizzo,4,,,fan remnants,
+2450615,28651256,Blackeagle,40,,,mountains,mountains
+2450615,28651257,Supplymine,10,,,mountains,mountains
+2450615,28651258,Aguilareal,2,,,mountains,
+2450615,28651259,Rock outcrop,41,,,mountains,mountains
+2450612,28651249,Carrizo,2,,,channels,
+2450612,28651250,Rizzo,3,,,fan remnants,
+2450612,28651251,Jadestorm,30,,,mountains,mountains
+2450612,28651252,Rock outcrop,65,,,mountains,mountains
+2505208,28651484,Coppermine,40,,,hills,hills
+2505208,28651485,Stranger,30,,,pediments,fan piedmonts
+2505208,28651486,Stranger,1,2,,pediments,
+2505208,28651486,Stranger,1,1,2,channels,
+2505208,28651487,Grubstake,5,,,hills,
+2505208,28651488,Typic Petrocalcids,7,,,hills,
+2505208,28651489,Rock outcrop,7,,,hills,hills
+2505208,28651490,Supplymine,10,,,hillsides,hills
+2508183,28651511,Bigbernie,10,,,mountains,mountains
+2508183,28651512,Typic Haplargids,2,,,mountains,
+2508183,28651513,Contactmine,5,,,mountains,
+2508183,28651514,Pinecity,5,,,hills,hills
+2508183,28651515,Aguilareal,40,,,mountains,mountains
+2508183,28651516,Blackeagle,20,,,mountains,mountains
+2508183,28651517,Lithic Haplocalcids,3,,,mountains,
+2508183,28651518,Rock outcrop,15,,,mountains,mountains
+2508182,28651506,Langwell,5,,,pediments,
+2508182,28651507,Aguilareal,30,,,hills,hills
+2508182,28651508,Dalvord,35,,,hills,hills
+2508182,28651509,Dalvord,5,,,pediments,
+2508182,28651510,Rock outcrop,25,,,hills,hills
+2505209,28651491,Langwell,50,,,pediments,fan piedmonts
+2505209,28651492,Helendale,20,1,2,fan aprons,fan piedmonts
+2505209,28651492,Helendale,20,2,,fan remnants,fan piedmonts
+2505209,28651493,Arizo,5,,,inset fans,
+2505209,28651494,Rock outcrop,25,,,pediments,fan piedmonts
+2383670,28651069,Desertqueen,20,,,hills,hills
+2383670,28651070,Littlefargo,8,,,mountains,
+2383670,28651071,Contactmine,20,,,hills,hills
+2383670,28651072,Pinecity,30,,,hills,hills
+2383670,28651073,Pinecity,2,,,hills,
+2383670,28651074,Pinecity,5,,,hills,hills
+2383670,28651075,Rock outcrop,15,,,hills,hills
+1910059,28650999,Pinecity,85,,,hills,mountains
+1910059,28650999,Pinecity,85,,,mountains,mountains
+1910059,28651000,Desertqueen,6,,,hills,
+1910059,28651001,Pinecity,2,,,mountains,
+1910059,28651002,Rock outcrop,7,,,hills,mountains
+1910059,28651002,Rock outcrop,7,,,mountains,mountains
+2480919,28651275,Smithcanyon,40,,,hills,hills
+2480919,28651276,Stubbespring,25,,,hills,hills
+2480919,28651277,Contactmine,5,,,hills,hills
+2480919,28651278,Pinecity,2,,,hills,
+2480919,28651279,Smithcanyon,8,,,hills,
+2480919,28651280,Rock outcrop,20,,,hills,hills
+2435425,28651158,Lostpalms,5,,,hills,hills
+2435425,28651158,Lostpalms,5,,,hills,mountains
+2435425,28651159,Pinecity,25,,,hills,hills
+2435425,28651159,Pinecity,25,,,hills,mountains
+2435425,28651160,Smithcanyon,35,,,hills,hills
+2435425,28651160,Smithcanyon,35,,,hills,mountains
+2435425,28651161,Thunderclap,4,,,channels,hills
+2435425,28651161,Thunderclap,4,,,channels,mountains
+2435425,28651162,Smithcanyon,2,,,hills,hills
+2435425,28651162,Smithcanyon,2,,,hills,mountains
+2435425,28651163,Pinecity,2,,,hills,hills
+2435425,28651163,Pinecity,2,,,hills,mountains
+2435425,28651164,Smithcanyon,2,,,hills,hills
+2435425,28651164,Smithcanyon,2,,,hills,mountains
+2435425,28651165,Rock outcrop,25,,,hills,hills
+2435425,28651165,Rock outcrop,25,,,hills,mountains
+2435423,28651150,Smithcanyon,50,,,hills,mountains
+2435423,28651150,Smithcanyon,50,,,hills,hills
+2435423,28651151,Pinecity,25,,,hills,mountains
+2435423,28651151,Pinecity,25,,,hills,hills
+2435423,28651152,Smithcanyon,4,,,hills,mountains
+2435423,28651152,Smithcanyon,4,,,hills,hills
+2435423,28651153,Thunderclap,3,,,hills,hills
+2435423,28651153,Thunderclap,3,,,hills,mountains
+2435423,28651154,Rock outcrop,5,,,hills,mountains
+2435423,28651154,Rock outcrop,5,,,hills,hills
+2435423,28651155,Smithcanyon,4,,,hills,mountains
+2435423,28651155,Smithcanyon,4,,,hills,hills
+2435423,28651156,Pinecity,5,,,hills,mountains
+2435423,28651156,Pinecity,5,,,hills,hills
+2435423,28651157,Pinecity,4,,,hills,mountains
+2435423,28651157,Pinecity,4,,,hills,hills
+2440325,28651213,Arizo,2,,,drainageways,mountains
+2440325,28651214,Xeric Torriorthents,3,,,mountains,mountains
+2440325,28651215,Smithcanyon,80,,,mountains,mountains
+2440325,28651216,Rock outcrop,5,,,mountains,mountains
+2440325,28651217,Smithcanyon,10,,,mountains,mountains
+2438050,28651178,Desertqueen,40,,,mountains,mountains
+2438050,28651179,Hexie,20,,,mountains,mountains
+2438050,28651180,Helendale,10,,,fan remnants,
+2438050,28651181,Contactmine,3,,,hills,
+2438050,28651181,Contactmine,3,,,mountains,
+2438050,28651182,Contactmine,5,,,mountains,
+2438050,28651183,Pinecity,2,1,2,hills,hills
+2438050,28651183,Pinecity,2,,,mountains,hills
+2438050,28651184,Rock outcrop,20,,,mountains,mountains
+2399056,28651108,Desertqueen,45,,,mountains,mountains
+2399056,28651109,Desertqueen,4,,,mountains,mountains
+2399056,28651110,Littlefargo,2,,,hills,hills
+2399056,28651111,Pinecity,3,,,pediments,mountains
+2399056,28651112,Smithcanyon,6,,,hills,mountains
+2399056,28651112,Smithcanyon,6,,,hills,hills
+2399056,28651113,Pinecity,35,,,hills,hills
+2399056,28651114,Rock outcrop,5,,,hills,hills
+2517396,28651564,Desertqueen,40,,,hills,hills
+2517396,28651565,Contactmine,20,,,hills,hills
+2517396,28651566,Seanna,20,,,hills,hills
+2517396,28651567,Arizo,8,,,drainageways,
+2517396,28651568,Arizo,2,,,drainageways,fan piedmonts
+2517396,28651569,Rock outcrop,10,,,hills,hills
+2027360,28651017,Hexie,15,,,mountains,mountains
+2027360,28651018,Desertqueen,3,,,hills,
+2027360,28651019,Morongo,1,,,drainageways,
+2027360,28651020,Ironped,30,,,mountains,mountains
+2027360,28651021,Pinecity,10,,,hills,
+2027360,28651022,Ironped,15,,,mountains,mountains
+2027360,28651023,Smithcanyon,1,,,mountains,
+2027360,28651024,Ironped,2,,,hills,
+2027360,28651025,Aguilareal,3,,,hills,
+2027360,28651026,Rock outcrop,20,,,,
+2480920,28651281,Xeric Torriorthents,40,,,hills,hills
+2480920,28651282,Smithcanyon,10,,,hills,hills
+2480920,28651283,Xeric Torriorthents,25,,,hills,hills
+2480920,28651284,Rock outcrop,25,,,hills,hills
+2440323,28651194,Bigbernie,25,,,mountains,mountains
+2440323,28651195,Pinecity,3,,,mountains,mountains
+2440323,28651196,Smithcanyon,2,,,mountains,mountains
+2440323,28651197,Xeric Torriorthents,45,,,mountains,mountains
+2440323,28651198,Arizo,2,,,drainageways,mountains
+2440323,28651199,Goldenhills,8,1,2,mountains,mountains
+2440323,28651200,Pinecity,2,,,ridges,mountains
+2440323,28651201,Rock outcrop,8,,2,mountains,mountains
+2440323,28651202,Chutes,5,,,,
+2480924,28651285,Seanna,35,,,mountains,mountains
+2480924,28651286,Hexie,2,,,hills,
+2480924,28651287,Pinecity,15,,,mountains,mountains
+2480924,28651288,Grubstake,20,,,mountains,mountains
+2480924,28651289,Cajon,1,,,drainageways,
+2480924,28651290,Contactmine,4,,,mountains,
+2480924,28651291,Seanna,2,,,mountains,
+2480924,28651292,Seanna,1,,,mountains,
+2480924,28651293,Rock outcrop,10,,,mountains,mountains
+2480924,28651294,Seanna,10,,,low hills,
+2480924,28651294,Seanna,10,,,mountains,
+2505188,28651384,Bigcanyon,55,,,mountains,mountains
+2505188,28651385,Bigcanyon,20,,,mountains,mountains
+2505188,28651386,Smithcanyon,7,,,mountains,mountains
+2505188,28651387,Ironped,10,,,mountains,mountains
+2505188,28651388,Whiterobe,3,,,mountains,mountains
+2505188,28651389,Arizo,1,,,stream terraces,mountains
+2505188,28651390,Morongo,2,,,mountains,mountains
+2505188,28651391,Rock outcrop,2,,,mountains,mountains
+2505205,28651472,Marsite,5,,,hills,hills
+2505205,28651473,Pacific Mesa,30,,,hills,mountains
+2505205,28651473,Pacific Mesa,30,,,hills,hills
+2505205,28651474,Pacific Mesa,65,,,hills,mountains
+2505184,28651369,Friedliver,20,2,,fan remnants,fan piedmonts
+2505184,28651369,Friedliver,20,1,2,fan aprons,fan piedmonts
+2505184,28651370,Gocougs,7,2,,fan remnants,fan piedmonts
+2505184,28651370,Gocougs,7,1,2,fan aprons,fan piedmonts
+2505184,28651371,Cajon,60,,,fan aprons,fan piedmonts
+2505184,28651372,Cajon,6,,,fan aprons,fan piedmonts
+2505184,28651373,Cajon,1,,,channels,fan piedmonts
+2505184,28651374,Cajon,4,,,drainageways,fan piedmonts
+2505184,28651375,Olympus,2,2,,fan remnants,fan piedmonts
+2505184,28651375,Olympus,2,1,2,drainageways,fan piedmonts
+2508201,28651542,Burntshack,7,1,2,fan aprons,fan piedmonts
+2508201,28651542,Burntshack,7,2,,fan remnants,fan piedmonts
+2508201,28651543,Cajon,70,,,fan aprons,fan piedmonts
+2508201,28651544,Silvermine,3,,,fan remnants,fan piedmonts
+2508201,28651545,Friedliver,15,2,,fan remnants,fan piedmonts
+2508201,28651545,Friedliver,15,1,2,fan aprons,fan piedmonts
+2508201,28651546,Silvermine,2,,,fan remnants,
+2508201,28651547,Blackmagic,2,,,fan remnants,
+2508201,28651548,Rock outcrop,1,,,fan remnants,fan piedmonts
+2505202,28651455,Arizo,5,,,channels,fan piedmonts
+2505202,28651456,Hypoint,35,1,,fan aprons,fan piedmonts
+2505202,28651457,Cajon,40,,,fan aprons,fan piedmonts
+2505202,28651458,Arizo,15,,,drainageways,fan piedmonts
+2505202,28651459,Helendale,5,2,,fan remnants,fan piedmonts
+2420578,28651140,Burntshack,50,2,,fan remnants,fan piedmonts
+2420578,28651140,Burntshack,50,1,2,fan aprons,fan piedmonts
+2420578,28651141,Burntshack,35,2,,fan remnants,fan piedmonts
+2420578,28651141,Burntshack,35,1,2,fan aprons,fan piedmonts
+2420578,28651142,Morongo,10,,,inset fans,
+2420578,28651143,Morongo,4,,,drainageways,
+2420578,28651144,Rock outcrop,1,,,fan remnants,fan piedmonts
+2517414,28651626,Burntshack,75,2,,fan remnants,fan piedmonts
+2517414,28651626,Burntshack,75,1,2,fan aprons,fan piedmonts
+2517414,28651627,Arizo,5,,,inset fans,
+2517414,28651628,Burntshack,20,,,inset fans,fan piedmonts
+1910058,28650994,Morongo,80,,,fan aprons,fan piedmonts
+1910058,28650995,Morongo,5,,,stream terraces,
+1910058,28650996,Riverwash,1,,,,
+1910058,28650997,Jumborox,10,,,fan remnants,fan piedmonts
+1910058,28650998,Morongo,4,,,channels,fan piedmonts
+2420575,28651130,Ambrosia,5,,,fan aprons,
+2420575,28651131,Morongo,80,,,fan aprons,fan piedmonts
+2420575,28651132,Jumborox,5,,,fan remnants,fan piedmonts
+2420575,28651133,Morongo,2,,,drainageways,
+2420575,28651134,Morongo,8,,,fan aprons,fan piedmonts
+2230656,28651062,Morongo,55,,,fan aprons,fan piedmonts
+2230656,28651063,Jumborox,20,,,fan remnants,fan piedmonts
+2230656,28651064,Bluecut,8,2,,fan remnants,fan piedmonts
+2230656,28651064,Bluecut,8,1,2,fan aprons,fan piedmonts
+2230656,28651065,Morongo,3,,,stream terraces,fan piedmonts
+2230656,28651066,Morongo,2,,,channels,fan piedmonts
+2230656,28651067,Morongo,7,,,fan aprons,fan piedmonts
+2230656,28651068,Jumborox,5,,,fan remnants,fan piedmonts
+2480925,28651295,Morongo,2,,,channels,fan piedmonts
+2480925,28651296,Morongo,2,,,drainageways,fan piedmonts
+2480925,28651297,Morongo,85,,,fan aprons,fan piedmonts
+2480925,28651298,Urban land,2,,,,
+2480925,28651299,Helendale,4,,,fan remnants,fan piedmonts
+2480925,28651300,Morongo,5,,,fan aprons,fan piedmonts
+2505190,28651392,Desertqueen,4,,,pediments,fan piedmonts
+2505190,28651393,Morongo,45,,,fan aprons,fan piedmonts
+2505190,28651394,Yander,4,,1,fan aprons,fan piedmonts
+2505190,28651394,Yander,4,1,,pediments,fan piedmonts
+2505190,28651395,Pinecity,1,2,,pediments,fan piedmonts
+2505190,28651395,Pinecity,1,1,2,fan aprons,fan piedmonts
+2505190,28651396,Jumborox,35,,,fan remnants,fan piedmonts
+2505190,28651397,Morongo,2,,,drainageways,
+2505190,28651398,Rock outcrop,4,,,pediments,fan piedmonts
+2505190,28651399,Morongo,5,,,fan aprons,fan piedmonts
+2508189,28651535,Morongo,50,,,fan aprons,fan piedmonts
+2508189,28651536,Jumborox,15,,,fan remnants,fan piedmonts
+2508189,28651537,Morongo,6,,,stream terraces,fan piedmonts
+2508189,28651538,Morongo,2,,,channels,fan piedmonts
+2508189,28651539,Jumborox,7,,,fan remnants,fan piedmonts
+2508189,28651540,Morongo,5,,,fan aprons,fan piedmonts
+2508189,28651541,Urban land,15,,,,
+2027361,28651027,Bluecut,30,,,fan remnants,fan piedmonts
+2027361,28651028,Morongo,55,,,fan aprons,fan piedmonts
+2027361,28651029,Cronese,3,,,fan remnants,fan piedmonts
+2027361,28651030,Morongo,2,,,channels,fan piedmonts
+2027361,28651031,Morongo,7,,,stream terraces,fan piedmonts
+2027361,28651032,Morongo,3,,,drainageways,fan piedmonts
+2399055,28651104,Morongo,85,,,fan aprons,fan piedmonts
+2399055,28651105,Nasagold,5,,,fan aprons,fan piedmonts
+2399055,28651106,Pinecity,5,2,,pediments,fan piedmonts
+2399055,28651106,Pinecity,5,1,2,fan aprons,fan piedmonts
+2399055,28651107,Morongo,5,,,drainageways,fan piedmonts
+2480976,28651301,Desertqueen,15,2,,pediments,fan piedmonts
+2480976,28651301,Desertqueen,15,1,2,fan remnants,fan piedmonts
+2480976,28651302,Jumborox,5,,,fan remnants,fan piedmonts
+2480976,28651303,Morongo,2,,,channels,fan piedmonts
+2480976,28651304,Pinecity,2,2,,pediments,fan piedmonts
+2480976,28651304,Pinecity,2,1,2,fan aprons,fan piedmonts
+2480976,28651305,Morongo,65,,,fan aprons,fan piedmonts
+2480976,28651306,Urban land,3,,,,
+2480976,28651307,Morongo,8,,,inset fans,fan piedmonts
+2480976,28651307,Morongo,8,,,stream terraces,fan piedmonts
+1948552,28651012,Nasagold,85,,,fan aprons,fan piedmonts
+1948552,28651013,Yander,5,2,,pediments,
+1948552,28651013,Yander,5,1,2,fan aprons,
+1948552,28651014,Morongo,1,,,inset fans,
+1948552,28651015,Jumborox,8,,,fan remnants,fan piedmonts
+1948552,28651016,Morongo,1,,,channels,fan piedmonts
+2505187,28651380,Gocougs,80,2,,fan remnants,fan piedmonts
+2505187,28651380,Gocougs,80,1,2,fan aprons,fan piedmonts
+2505187,28651381,Jetmine,9,,,fan remnants,fan piedmonts
+2505187,28651382,Popups,10,1,2,fan aprons,fan piedmonts
+2505187,28651382,Popups,10,2,,fan remnants,fan piedmonts
+2505187,28651383,Rock outcrop,1,,,fan remnants,fan piedmonts
+2505203,28651460,Crackerjack,30,,,fan remnants,fan piedmonts
+2505203,28651461,Pinkcan,15,,,fan remnants,fan piedmonts
+2505203,28651462,Crosgrain,50,,,fan remnants,fan piedmonts
+2505203,28651463,Crosgrain,5,,,fan remnants,
+2517415,28651629,Silvermine,40,,,fan remnants,fan piedmonts
+2517415,28651630,Helendale,30,,,fan remnants,fan piedmonts
+2517415,28651631,Burntshack,20,2,,fan remnants,fan piedmonts
+2517415,28651631,Burntshack,20,1,2,fan aprons,fan piedmonts
+2517415,28651632,Cajon,6,,,fan aprons,
+2517415,28651633,Arizo,4,,,inset fans,
+2505200,28651447,Cajon,2,,,fan aprons,
+2505200,28651448,Gravesumit,55,2,,fan remnants,fan piedmonts
+2505200,28651448,Gravesumit,55,1,2,fan aprons,fan piedmonts
+2505200,28651449,Helendale,35,2,,fan remnants,fan piedmonts
+2505200,28651450,Cajon,3,,,drainageways,
+2505200,28651451,Gocougs,3,2,,fan remnants,
+2505200,28651451,Gocougs,3,1,2,fan aprons,
+2505200,28651452,Hypoint,2,1,,fan aprons,fan piedmonts
+2505195,28651421,Desertqueen,15,,,low hills,fan piedmonts
+2505195,28651421,Desertqueen,15,,,low hills,hills
+2505195,28651422,Helendale,65,,,fan remnants,fan piedmonts
+2505195,28651423,Pinecity,5,2,,pediments,fan piedmonts
+2505195,28651423,Pinecity,5,1,2,fan aprons,fan piedmonts
+2505195,28651424,Morongo,5,,,drainageways,fan piedmonts
+2505195,28651425,Morongo,3,,,drainageways,
+2505195,28651426,Rock outcrop,7,,,low hills,hills
+2517400,28651578,Littlefargo,85,,,hills,hills
+2517400,28651578,Littlefargo,85,,,pediments,hills
+2517400,28651579,Pinecity,3,2,,pediments,fan piedmonts
+2517400,28651579,Pinecity,3,1,2,fan aprons,fan piedmonts
+2517400,28651580,Morongo,2,,,fan aprons,
+2517400,28651581,Rock outcrop,10,,,hills,hills
+2517400,28651581,Rock outcrop,10,,,pediments,hills
+2383672,28651085,Jumborox,5,,,fan remnants,fan piedmonts
+2383672,28651086,Bluecut,40,1,2,fan aprons,fan piedmonts
+2383672,28651086,Bluecut,40,2,,fan remnants,fan piedmonts
+2383672,28651087,Yander,15,1,2,fan aprons,fan piedmonts
+2383672,28651087,Yander,15,2,,pediments,fan piedmonts
+2383672,28651088,Morongo,3,2,1,drainageways,fan piedmonts
+2383672,28651089,Yander,10,1,2,fan aprons,fan piedmonts
+2383672,28651089,Yander,10,2,,pediments,fan piedmonts
+2383672,28651090,Morongo,25,,,fan aprons,fan piedmonts
+2383672,28651091,Morongo,2,,,channels,fan piedmonts
+2505181,28651359,Corbilt,40,2,,fan remnants,fan piedmonts
+2505181,28651359,Corbilt,40,1,2,fan aprons,fan piedmonts
+2505181,28651360,Popups,9,,,fan remnants,fan piedmonts
+2505181,28651361,Minhoyt,45,,,fan remnants,fan piedmonts
+2505181,28651362,Minhoyt,5,,,fan remnants,fan piedmonts
+2505181,28651363,Riverwash,1,,,,
+2517401,28651582,Arizo,3,,,inset fans,fan piedmonts
+2517401,28651583,Arizo,5,,,drainageways,fan piedmonts
+2517401,28651584,Werewolf,7,,,fan remnants,fan piedmonts
+2517401,28651585,Werewolf,80,,,fan remnants,fan piedmonts
+2517401,28651586,Werewolf,5,,,fan remnants,fan piedmonts
+2505201,28651453,Cajon,5,,,drainageways,
+2505201,28651454,Yuccabutte,95,,,ballenas,fan piedmonts
+2508181,28651501,Yuccabutte,60,,,fan remnants,fan piedmonts
+2508181,28651502,Rock outcrop,5,,,fan remnants,fan piedmonts
+2508181,28651503,Yuccabutte,1,,,fan remnants,fan piedmonts
+2508181,28651504,Cajon,4,,,drainageways,fan piedmonts
+2508181,28651505,Arizo,30,,,inset fans,fan piedmonts
+2505204,28651464,Werewolf,25,,,fan remnants,fan piedmonts
+2505204,28651465,Yuccabutte,7,,,fan remnants,
+2505204,28651466,Gocougs,5,,,fan remnants,
+2505204,28651467,Gravesumit,2,2,,fan remnants,fan piedmonts
+2505204,28651467,Gravesumit,2,1,2,fan aprons,fan piedmonts
+2505204,28651468,Pinkcan,35,,,fan remnants,fan piedmonts
+2505204,28651469,Gocougs,15,,,fan remnants,fan piedmonts
+2505204,28651470,Arizo,8,,,inset fans,
+2505204,28651471,Joshua,3,,,fan remnants,
+2505206,28651475,Mekkadale,55,,,fan remnants,fan piedmonts
+2505206,28651476,Cajon,8,,,inset fans,
+2505206,28651477,Gocougs,2,,,fan remnants,
+2505206,28651478,Edalph,25,,,fan remnants,fan piedmonts
+2505206,28651479,Edalph,10,,,fan remnants,fan piedmonts
+2517418,28651642,Typic Argidurids,35,,,fan remnants,fan piedmonts
+2517418,28651643,Coppermine,30,,,pediments,fan piedmonts
+2517418,28651644,Minhoyt,25,,,fan remnants,fan piedmonts
+2517418,28651645,Arizo,1,,,drainageways,
+2517418,28651646,Rock outcrop,5,,,pediments,fan piedmonts
+2517418,28651647,Typic Argidurids,4,,,fan remnants,fan piedmonts
+2517398,28651573,Arizo,20,,,alluvial fans,fan piedmonts
+2517398,28651574,Arizo,25,,,drainageways,fan piedmonts
+2517398,28651575,Werewolf,5,2,,fan remnants,
+2517398,28651576,Arizo,50,,,alluvial fans,fan piedmonts
+2505186,28651376,Riverwash,5,,,,
+2505186,28651377,Cajon,5,,,inset fans,fan piedmonts
+2505186,28651378,Dragonwash,35,,,drainageways,fan piedmonts
+2505186,28651379,Dragonwash,55,,,drainageways,fan piedmonts
+2420576,28651135,Morongo,75,,,drainageways,fan piedmonts
+2420576,28651136,Morongo,15,,,channels,fan piedmonts
+2420576,28651137,Morongo,5,,,inset fans,
+2420576,28651138,Morongo,3,,,fan aprons,
+2420576,28651139,Riverwash,2,,,,
+1948549,28651006,Jumborox,3,,,fan remnants,
+1948549,28651007,Nasagold,4,,,fan aprons,
+1948549,28651008,Morongo,1,,,inset fans,
+1948549,28651009,Morongo,2,,,fan aprons,
+1948549,28651010,Pinecity,80,1,2,fan aprons,fan piedmonts
+1948549,28651010,Pinecity,80,2,,pediments,fan piedmonts
+1948549,28651011,Rock outcrop,10,,,pediments,fan piedmonts
+1910056,28650989,Desertqueen,5,2,,pediments,
+1910056,28650989,Desertqueen,5,1,2,fan remnants,
+1910056,28650990,Jumborox,5,,,fan remnants,
+1910056,28650991,Pinecity,60,2,,pediments,fan piedmonts
+1910056,28650991,Pinecity,60,1,2,fan aprons,fan piedmonts
+1910056,28650992,Morongo,5,,,fan aprons,fan piedmonts
+1910056,28650993,Rock outcrop,25,,,pediments,fan piedmonts
+2517416,28651634,Morongo,5,,,channels,fan piedmonts
+2517416,28651635,Pinecity,85,2,,pediments,fan piedmonts
+2517416,28651635,Pinecity,85,1,2,fan aprons,fan piedmonts
+2517416,28651636,Pinecity,5,2,,pediments,fan piedmonts
+2517416,28651636,Pinecity,5,1,2,fan aprons,fan piedmonts
+2517416,28651637,Rock outcrop,5,,,pediments,fan piedmonts
+2505192,28651406,Pinecity,60,2,,pediments,fan piedmonts
+2505192,28651406,Pinecity,60,1,2,fan aprons,fan piedmonts
+2505192,28651407,Morongo,10,,,fan aprons,
+2505192,28651408,Rock outcrop,30,,,pediments,fan piedmonts
+2383671,28651076,Desertqueen,35,,,pediments,fan piedmonts
+2383671,28651077,Littlefargo,3,1,2,fan remnants,fan piedmonts
+2383671,28651077,Littlefargo,3,2,,pediments,fan piedmonts
+2383671,28651078,Ambrosia,1,,,fan remnants,fan piedmonts
+2383671,28651079,Jumborox,25,,,fan remnants,fan piedmonts
+2383671,28651080,Pinecity,5,,,pediments,
+2383671,28651081,Pinecity,5,1,2,fan aprons,fan piedmonts
+2383671,28651081,Pinecity,5,2,,pediments,fan piedmonts
+2383671,28651082,Morongo,3,,,drainageways,fan piedmonts
+2383671,28651083,Morongo,3,,,inset fans,
+2383671,28651084,Rock outcrop,20,,,pediments,fan piedmonts
+2505191,28651400,Desertqueen,45,,,hills,hills
+2505191,28651401,Desertqueen,5,,,hills,hills
+2505191,28651402,Pinecity,5,2,,pediments,fan piedmonts
+2505191,28651402,Pinecity,5,1,2,fan aprons,fan piedmonts
+2505191,28651403,Jumborox,25,,,fan remnants,fan piedmonts
+2505191,28651404,Morongo,5,,,drainageways,fan piedmonts
+2505191,28651405,Rock outcrop,15,,,hills,hills
+2505207,28651480,Stranger,40,,,pediments,fan piedmonts
+2505207,28651481,Grubstake,20,,,pediments,fan piedmonts
+2505207,28651482,Cajon,5,,,drainageways,
+2505207,28651483,Rock outcrop,35,,,pediments,fan piedmonts
+2505210,28651495,Grinder,50,,,pediments,fan piedmonts
+2505210,28651496,Pinkcan,15,,,fan remnants,fan piedmonts
+2505210,28651497,Grinder,20,,,pediments,fan piedmonts
+2505210,28651498,Arizo,5,,,inset fans,
+2505210,28651499,Cajon,2,,,channels,
+2505210,28651500,Rock outcrop,8,,,pediments,fan piedmonts
+2480979,28651320,Thunderclap,2,,,channels,hills
+2480979,28651321,Stubbespring,5,,,low hills,hills
+2480979,28651322,Smithcanyon,30,,,low hills,hills
+2480979,28651323,Thunderclap,50,2,,pediments,hills
+2480979,28651323,Thunderclap,50,1,2,fan aprons,hills
+2480979,28651324,Rock outcrop,5,,,low hills,hills
+2480979,28651325,Smithcanyon,8,,,low hills,hills
+1910055,28650983,Pinecity,2,,,hills,
+1910055,28650984,Littlefargo,5,,,hills,hills
+1910055,28650985,Ironped,25,,,hills,hills
+1910055,28650985,Ironped,25,,,hills,mountains
+1910055,28650986,Arizo,3,,,drainageways,
+1910055,28650987,Pinecity,20,,,hills,hills
+1910055,28650987,Pinecity,20,,,hills,mountains
+1910055,28650988,Rock outcrop,45,,,hills,hills
+1910055,28650988,Rock outcrop,45,,,hills,mountains
+2420582,28651145,Morongo,5,1,2,fan aprons,
+2420582,28651146,Ironped,30,1,2,fan aprons,fan piedmonts
+2420582,28651146,Ironped,30,2,,pediments,fan piedmonts
+2420582,28651147,Lostpalms,12,,,pediments,
+2420582,28651148,Morongo,3,,,channels,
+2420582,28651149,Rock outcrop,50,,,pediments,fan piedmonts
+1910060,28651003,Pinecity,5,,,hills,
+1910060,28651004,Pinecity,5,,,hills,mountains
+1910060,28651004,Pinecity,5,,,mountains,mountains
+1910060,28651005,Rock outcrop,90,,,hills,hills
+1910060,28651005,Rock outcrop,90,,,pediments,hills
+2399054,28651101,Pioneertown,10,,,hills,hills
+2399054,28651102,Dalvord,5,,,hills,hills
+2399054,28651103,Rock outcrop,85,,,hills,hills
+2399054,28651103,Rock outcrop,85,,,pediments,hills
+470130,28650972,Grubstake,20,,,pediments,fan piedmonts
+470130,28650973,Stranger,15,,,pediments,fan piedmonts
+470130,28650974,Grinder,5,,,pediments,fan piedmonts
+470130,28650975,Cajon,20,,,fan aprons,fan piedmonts
+470130,28650976,Ironped,5,1,2,fan aprons,fan piedmonts
+470130,28650976,Ironped,5,2,,pediments,fan piedmonts
+470130,28650977,Lostpalms,5,,,pediments,
+470130,28650978,Rock outcrop,30,,,pediments,fan piedmonts
+2508184,28651519,Pinecity,10,,,pediments,hills
+2508184,28651520,Grubstake,2,,,pediments,fan piedmonts
+2508184,28651521,Stranger,3,,,pediments,fan piedmonts
+2508184,28651522,Blackeagle,5,,,mountains,mountains
+2508184,28651523,Rock outcrop,80,,,hills,fan piedmonts
+470114,28650913,Lostpalms,15,,,hills,hills
+470114,28650914,Lostpalms,3,,,hills,hills
+470114,28650915,Dalvord,2,,,hills,
+470114,28650916,Aguilareal,15,,,hills,hills
+470114,28650917,Rock outcrop,65,,,hills,hills

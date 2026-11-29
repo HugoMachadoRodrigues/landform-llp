@@ -1,0 +1,19 @@
+group,description,n_terms,v1,v2,v3
+UPL,"Erosional uplands: hills, ridges, hillslopes",19,30.38,27.38,26.62
+UNK,No landform described,0,10.7,10.7,10.7
+MTN,Mountains,14,9.11,10.05,10.11
+GL_TILL,Glacial: till and moraines,15,7.13,9.01,8.94
+FLU_FP,"Fluvial: floodplains, channels and drainageways",35,8.63,8.74,8.92
+PIED,Piedmont: alluvial fans and pediments,20,6.83,6.86,6.88
+FLU_TR,Fluvial: stream terraces,5,5.61,5.64,5.47
+TAB,"Tablelands, structural forms and scarps",27,3.26,4.8,4.99
+WET,Depressions and wetlands,18,3.42,3.42,3.97
+COAST,Coastal and marine,48,2.77,3.62,3.64
+EOL,"Eolian: dunes, sand sheets, loess",21,2.78,2.88,3.09
+LAC,Lacustrine and playa,26,2.06,2.51,2.46
+GL_FLU,Glaciofluvial: outwash and ice-contact,18,1.57,2.02,1.98
+PLAIN,Plains and flats (undifferentiated),3,4.9,1.43,1.28
+VOLC,Volcanic,25,0.54,0.62,0.59
+MASS,Mass movement,21,0.18,0.18,0.19
+OTHER,Unmatched terms and anthropogenic forms,76,0.09,0.09,0.1
+KARST,Karst,3,0.02,0.06,0.06

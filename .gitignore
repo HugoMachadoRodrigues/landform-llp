@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+demo_out/
+runs/
+*.tif
+!docs/img/*.tif
+.coverage
+htmlcov/
+coverage/

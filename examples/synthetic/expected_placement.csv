@@ -1,0 +1,4 @@
+method,tvd_mixed,acc_truth,auc_WET,auc_FLU_TR
+dominant,0.369,0.614,0.635,0.683
+dsmart,0.291,0.606,0.644,0.71
+llp,0.293,0.669,0.812,0.83

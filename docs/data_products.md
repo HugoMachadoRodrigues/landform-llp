@@ -1,0 +1,65 @@
+# Data products
+
+## CONUS landform map (Zenodo)
+
+| Item | Value |
+|---|---|
+| Extent | conterminous United States, gNATSGO coverage |
+| CRS | NAD83 / Conus Albers (EPSG:5070) |
+| Resolution | 30 m |
+| Model | U-Net (ResNet-18), LLP loss, 60 000 iterations, legend v3 |
+
+### `conus_landform_class_30m.tif`
+
+Cloud-optimised GeoTIFF (ZSTD, internal overviews resampled by **mode**), one band, `uint8`:
+
+| Value | Meaning |
+|---|---|
+| 0 | no data: outside gNATSGO, or a water map unit (≥ 50 % *Water* components) |
+| 1–16 | most probable landform group, codes in alphabetical order of the group names (table below) |
+
+| Code | Group | Code | Group | Code | Group | Code | Group |
+|---:|---|---:|---|---:|---|---:|---|
+| 1 | COAST | 5 | GL_FLU | 9 | MASS | 13 | TAB |
+| 2 | EOL | 6 | GL_TILL | 10 | MTN | 14 | UPL |
+| 3 | FLU_FP | 7 | KARST | 11 | PIED | 15 | VOLC |
+| 4 | FLU_TR | 8 | LAC | 12 | PLAIN | 16 | WET |
+
+Colours used in the paper: [legend.md](legend.md).
+
+### `probabilities/<tile>.tif`
+
+One file per gNATSGO tile (357 tiles of about 164 × 164 km), 17 bands, `uint8`:
+
+| Band | Content |
+|---|---|
+| 1–16 | probability of each group × 250, in code order; 255 = no data. Divide by 250 to get probabilities (they sum to 1 ± rounding). |
+| 17 | most probable code (1–16), 0 = no data. Not water-masked; the mosaic above is. |
+
+```python
+import rasterio, numpy as np
+with rasterio.open("probabilities/conus_-1045435_1089185_-881595_925345.tif") as src:
+    p = src.read(list(range(1, 17))).astype("float32")
+valid = p[0] != 255
+p = np.where(valid, p / 250.0, np.nan)
+entropy = -(p * np.log(np.clip(p, 1e-6, 1))).sum(0)        # per-pixel uncertainty, 0 = certain
+p_wet = p[15]                                               # probability of depressions and wetlands (code 16)
+```
+
+### Known limitations
+
+- KARST, MASS, PLAIN and VOLC were essentially not learned (F1 ≤ 0.011 on held-out near-pure polygons).
+- Agreement is measured against SSURGO compositions, not field truth; placement inside polygons was checked only for
+  wetlands, in three pilot areas, against the National Wetlands Inventory.
+- Calibration of the probabilities was not assessed; use them to rank and compare, not as observed frequencies.
+- 30 m elevation cannot resolve inclusions smaller than a few pixels (narrow drainageways, small depressions).
+
+## Released tables (this repository)
+
+| File | Content |
+|---|---|
+| `data/legend/landform_crosswalk.csv` | the 394 SSURGO landform terms in use, their group, the number of components and acres using each |
+| `data/legend/conus_group_area.csv` | share of CONUS component area per group under legend v1, v2 and v3, number of terms |
+| `data/pilots/<area>/components_v3.csv` | SDA component records (map unit, component, `comppct_r`, `geomfeatid`, `existsonfeat`, landform, landscape) |
+| `data/pilots/<area>/mu_group_pct_v3.csv` | % of each group per map unit (legend v3); columns UNK and OTHER are not modelled |
+| `data/splits/splits.json` | held-out 5 km blocks of each pilot and the CONUS block-split definition |

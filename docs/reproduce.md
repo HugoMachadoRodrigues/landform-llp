@@ -1,0 +1,72 @@
+# Reproducing the paper
+
+All commands run from the repository root. Shell drivers use `zsh` word splitting (`${=1}`); run them with `zsh` or
+adapt the loops. `PY` selects the Python interpreter (default `python`), `GEOMORPH_DATA` the large-data directory
+(default `~/GeomorphData`).
+
+## 0. Environment
+
+```bash
+python -m venv .venv && source .venv/bin/activate
+pip install -r requirements.txt        # torch: choose the build for your platform; Apple GPUs use MPS automatically
+```
+
+Only one training job should use an Apple MPS GPU at a time; DSMART and the NWI check run on CPU in parallel.
+
+## 1. Labels
+
+| Step | Command | Output |
+|---|---|---|
+| CONUS component tables | `python scripts/get_conus_components.py data/conus` | `data/conus/components_<ST>.parquet` |
+| multi-record components | `python scripts/get_multi_landforms.py data/conus/multi_landform` | `multi_landform_<ST>.parquet` |
+| CONUS compositions (v3) | `python scripts/conus_labels_v3.py` | `data/conus/mu_group_pct_v3_conus.csv` |
+| CONUS area statistics | `python scripts/conus_stats.py` | group areas, mixed / near-pure shares |
+| pilot polygons and labels | `python scripts/get_ssurgo.py IA169 data/pilot/IA169`, then `python scripts/pilot_labels_v3.py IA169 NJ037 FL001 CA794` | `mupolygon.gpkg`, `mu_group_pct_v3.csv` |
+
+The pilot tables used in the paper are in `data/pilots/` (SSURGO as queried in November 2026).
+
+## 2. Pilots
+
+```bash
+python scripts/get_dem.py data/pilot/IA169/mupolygon.gpkg data/pilot/IA169/dem10.tif 10   # 3DEP 1/3 arc-second, EPSG:5070
+python scripts/features.py data/pilot/IA169           # covariates.tif, bags.tif, bags.csv
+zsh scripts/run_v3_queue.sh                           # pilots, CA794 sensitivity, CONUS, method comparison (in order)
+TAG=v3 PCT=mu_group_pct_v3.csv zsh scripts/run_dsmart.sh "IA169 NJ037 FL001 CA794" "0 1 2"
+python scripts/review_diagnostics.py results/review_diagnostics_pilots.json   # evaluation sets, bag rule, block bootstrap
+```
+
+Each run folder `runs/<AREA>_v3_<method>_s<seed>/` holds `model.pt`, `prob.tif` (K bands of probabilities),
+`bag_test.npy` (held-out flag per bag), `meta.json` (classes, bands, arguments, held-out blocks) and `loss.csv`.
+
+## 3. CONUS
+
+```bash
+export GEOMORPH_DATA=/path/with/800GB
+ITERS=60000 RUNS=runs60k_v3 OUT=results/conus60k_v3 TAG=_60k_v3 PCT=data/conus/mu_group_pct_v3_conus.csv zsh scripts/run_conus.sh
+```
+
+`run_conus.sh` builds the 357 tiles (`conus_tile.py`, gNATSGO from Planetary Computer, 3DEP 1 arc-second, 6 km
+buffer), trains LLP and dominant models, predicts (`predict_conus.py`, 512 px windows, 384 px stride), evaluates
+(`eval_conus.py`), masks water map units (`conus_mask_class.py`) and builds the COG mosaic and a 2 % quicklook.
+
+## 4. Placement check
+
+```bash
+for A in IA169 NJ037 FL001; do
+  python scripts/get_nwi.py data/pilot/$A data/nwi/$A 300 $( [ $A = NJ037 ] && echo 3 )   # NJ037 generalised to 3 m
+  python scripts/rasterize_nwi.py data/pilot/$A data/nwi/$A/nwi.geojson data/nwi/$A/nwi_10m.tif
+done
+python scripts/validate_nwi.py v3 results/nwi_v3.csv IA169 NJ037 FL001
+```
+
+## 5. Figures
+
+| Figure | Script |
+|---|---|
+| covariates | `python scripts/fig_covariates.py data/pilot/NJ037 2400 1840 900 results/fig/fig_covariates` |
+| study area, per-tile gain | `CONUS_RESULTS=results/conus60k_v3 CONUS_QUICKLOOK=conus_landform_class_quicklook_60k_v3.tif python scripts/fig_conus_tiles.py results/fig` |
+| landform groups | `python scripts/fig_legend_groups.py results/fig/fig_landform_groups` |
+| pilot maps | `python scripts/fig_pilot_maps.py results/fig/fig_pilot_maps` |
+| F1 per group | `python scripts/fig_f1_per_group.py results/conus60k_v3 results/fig/fig_f1_per_group` |
+| CONUS map | `python scripts/fig_conus_map.py $GEOMORPH_DATA/conus/conus_landform_class_30m_60k_v3.tif $GEOMORPH_DATA/conus/dem30/dem30.vrt results/fig/fig_conus_map` |
+| graphical abstract | `python scripts/graphical_abstract.py results/fig/graphical_abstract` |

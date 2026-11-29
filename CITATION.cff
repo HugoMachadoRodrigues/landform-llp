@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software or the CONUS landform map, please cite it as below."
+title: "landform-llp: genetic landform mapping from soil-survey map-unit composition with learning from label proportions"
+authors:
+  - family-names: Rodrigues
+    given-names: Hugo
+    affiliation: "Soil, Water, and Ecosystem Sciences Department, University of Florida"
+version: 1.0.0
+date-released: 2026-12-01
+license: MIT
+keywords:
+  - learning from label proportions
+  - weak supervision
+  - landform mapping
+  - SSURGO
+  - 3DEP
+  - semantic segmentation

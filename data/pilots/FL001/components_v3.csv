@@ -1,0 +1,753 @@
+mukey,cokey,compname,comppct_r,geomfeatid,existsonfeat,landform,landscape
+320681,28035374,Astatula,4,2,4,knolls,coastal plains
+320681,28035374,Astatula,4,4,5,marine terraces,coastal plains
+320681,28035375,Adamsville,3,1,3,rises,coastal plains
+320681,28035376,Apopka,3,1,3,ridges,coastal plains
+320681,28035376,Apopka,3,3,4,marine terraces,coastal plains
+320681,28035377,Tavares,2,1,5,hills,coastal plains
+320681,28035377,Tavares,2,5,6,marine terraces,coastal plains
+320681,28035378,Arredondo,2,1,3,ridges,coastal plains
+320681,28035378,Arredondo,2,3,4,marine terraces,coastal plains
+320681,28035379,Millhopper,1,3,4,marine terraces,coastal plains
+320681,28035379,Millhopper,1,1,3,rises,coastal plains
+320681,28035380,Candler,85,3,4,marine terraces,coastal plains
+320681,28035380,Candler,85,1,3,ridges,coastal plains
+320700,28035414,Fort Meade,2,2,3,marine terraces,coastal plains
+320700,28035414,Fort Meade,2,1,2,ridges,coastal plains
+320700,28035415,Sparr,4,3,4,marine terraces,coastal plains
+320700,28035415,Sparr,4,1,3,rises,coastal plains
+320700,28035416,Lake,5,3,,marine terraces,coastal plains
+320700,28035416,Lake,5,1,,ridges,coastal plains
+320700,28035417,Arredondo,82,1,3,ridges,coastal plains
+320700,28035417,Arredondo,82,3,4,marine terraces,coastal plains
+320700,28035418,Candler,7,3,4,marine terraces,coastal plains
+320700,28035418,Candler,7,1,3,ridges,coastal plains
+320727,28035286,Kendrick,1,2,3,marine terraces,coastal plains
+320727,28035286,Kendrick,1,1,2,ridges,coastal plains
+320727,28035287,Millhopper,2,3,4,marine terraces,coastal plains
+320727,28035287,Millhopper,2,1,3,rises,coastal plains
+320727,28035288,Urban land,32,,,marine terraces,coastal plains
+320727,28035289,Arredondo,63,3,4,marine terraces,coastal plains
+320727,28035289,Arredondo,63,1,3,ridges,coastal plains
+320727,28035290,Candler,1,3,4,marine terraces,coastal plains
+320727,28035290,Candler,1,1,3,ridges,coastal plains
+320727,28035291,Gainesville,1,2,3,marine terraces,coastal plains
+320727,28035291,Gainesville,1,1,2,hills,coastal plains
+320743,28035511,Millhopper,3,3,4,marine terraces,coastal plains
+320743,28035511,Millhopper,3,1,3,rises,coastal plains
+320743,28035512,Kendrick,4,2,3,marine terraces,coastal plains
+320743,28035512,Kendrick,4,1,2,ridges,coastal plains
+320743,28035513,Arredondo,4,3,4,marine terraces,coastal plains
+320743,28035513,Arredondo,4,1,3,ridges,coastal plains
+320743,28035514,Gainesville,4,2,3,marine terraces,coastal plains
+320743,28035514,Gainesville,4,1,2,hills,coastal plains
+320743,28035515,Fort Meade,85,2,3,marine terraces,coastal plains
+320743,28035515,Fort Meade,85,1,2,ridges,coastal plains
+320759,28035419,Candler,5,3,4,marine terraces,coastal plains
+320759,28035419,Candler,5,2,3,knolls,coastal plains
+320759,28035419,Candler,5,1,3,ridges,coastal plains
+320759,28035420,Sparr,6,3,4,marine terraces,coastal plains
+320759,28035420,Sparr,6,2,3,flats,coastal plains
+320759,28035420,Sparr,6,1,3,rises,coastal plains
+320759,28035421,Jumper,5,1,2,flats,coastal plains
+320759,28035421,Jumper,5,2,3,marine terraces,coastal plains
+320759,28035422,Jonesville,4,2,3,marine terraces,coastal plains
+320759,28035422,Jonesville,4,1,2,rises,coastal plains
+320759,28035423,Apopka,80,3,4,marine terraces,coastal plains
+320759,28035423,Apopka,80,1,3,ridges,coastal plains
+320773,28035369,Kanapaha,85,2,3,marine terraces,coastal plains
+320773,28035369,Kanapaha,85,1,2,rises,coastal plains
+320773,28035370,Blichton,4,2,3,marine terraces,coastal plains
+320773,28035370,Blichton,4,1,2,rises,coastal plains
+320773,28035371,Bivans,4,2,3,marine terraces,coastal plains
+320773,28035371,Bivans,4,1,2,flats,coastal plains
+320773,28035372,Wacahoota,3,3,4,marine terraces,coastal plains
+320773,28035372,Wacahoota,3,1,3,ridges,coastal plains
+320773,28035373,Lochloosa,4,2,3,marine terraces,coastal plains
+320773,28035373,Lochloosa,4,1,2,flats,coastal plains
+320785,28035381,Candler,5,3,4,marine terraces,coastal plains
+320785,28035381,Candler,5,2,3,knolls,coastal plains
+320785,28035381,Candler,5,1,3,ridges,coastal plains
+320785,28035382,Millhopper,85,1,3,ridges,coastal plains
+320785,28035382,Millhopper,85,3,4,marine terraces,coastal plains
+320785,28035383,Tavares,4,5,6,marine terraces,coastal plains
+320785,28035383,Tavares,4,1,5,ridges,coastal plains
+320785,28035384,Arredondo,3,1,3,ridges,coastal plains
+320785,28035384,Arredondo,3,3,4,marine terraces,coastal plains
+320785,28035385,Gainesville,1,2,3,marine terraces,coastal plains
+320785,28035385,Gainesville,1,1,2,hills,coastal plains
+320785,28035386,Sumterville,1,3,4,marine terraces,coastal plains
+320785,28035386,Sumterville,1,2,3,knolls,coastal plains
+320785,28035386,Sumterville,1,1,3,ridges,coastal plains
+320785,28035387,Kanapaha,1,2,3,marine terraces,coastal plains
+320785,28035387,Kanapaha,1,1,2,rises,coastal plains
+320794,28035458,Urban land,25,,,marine terraces,coastal plains
+320794,28035459,Kendrick,5,2,3,marine terraces,coastal plains
+320794,28035459,Kendrick,5,1,2,ridges,coastal plains
+320794,28035460,Lochloosa,10,2,3,marine terraces,coastal plains
+320794,28035460,Lochloosa,10,1,2,flats,coastal plains
+320794,28035461,Millhopper,60,3,4,marine terraces,coastal plains
+320794,28035461,Millhopper,60,1,3,rises,coastal plains
+320667,28035351,Pomona,8,2,3,marine terraces,coastal plains
+320667,28035351,Pomona,8,1,2,flats,coastal plains
+320667,28035352,Wauchula,7,2,3,marine terraces,coastal plains
+320667,28035352,Wauchula,7,1,2,flats,coastal plains
+320667,28035353,Pelham,7,1,2,flats,coastal plains
+320667,28035353,Pelham,7,2,3,marine terraces,coastal plains
+320667,28035354,Floridana,8,2,3,marine terraces,coastal plains
+320667,28035354,Floridana,8,1,2,depressions,coastal plains
+320667,28035355,Riviera,70,1,2,flats,coastal plains
+320667,28035355,Riviera,70,2,3,marine terraces,coastal plains
+320669,28035536,Mulat,6,2,3,marine terraces,coastal plains
+320669,28035536,Mulat,6,1,2,flats,coastal plains
+320669,28035537,Pomona,6,2,3,marine terraces,coastal plains
+320669,28035537,Pomona,6,1,2,flats,coastal plains
+320669,28035538,Wauchula,6,2,3,marine terraces,coastal plains
+320669,28035538,Wauchula,6,1,2,flats,coastal plains
+320669,28035539,Riviera,6,1,2,flats,coastal plains
+320669,28035539,Riviera,6,2,3,marine terraces,coastal plains
+320669,28035540,Pelham,70,1,2,flats,coastal plains
+320669,28035540,Pelham,70,2,3,marine terraces,coastal plains
+320669,28035541,Surrency,6,2,3,marine terraces,coastal plains
+320669,28035541,Surrency,6,1,2,depressions,coastal plains
+320671,28035477,Pomona,70,2,3,marine terraces,coastal plains
+320671,28035477,Pomona,70,1,2,flats,coastal plains
+320671,28035478,Myakka,6,1,2,flats,coastal plains
+320671,28035479,Newnan,6,1,2,flats,coastal plains
+320671,28035480,Sparr,6,1,3,flats,coastal plains
+320671,28035481,Wauchula,6,1,2,flats,coastal plains
+320671,28035482,Pelham,6,1,2,flats,coastal plains
+320673,28035359,Placid,4,1,2,depressions,coastal plains
+320673,28035359,Placid,4,2,3,marine terraces,coastal plains
+320673,28035360,Myakka,4,2,3,marine terraces,coastal plains
+320673,28035360,Myakka,4,1,2,flats,coastal plains
+320673,28035361,Plummer,3,2,3,marine terraces,coastal plains
+320673,28035361,Plummer,3,1,2,flats,coastal plains
+320673,28035362,Chipley,4,4,5,marine terraces,coastal plains
+320673,28035362,Chipley,4,1,4,flats,coastal plains
+320673,28035363,Pompano,85,2,3,marine terraces,coastal plains
+320673,28035363,Pompano,85,1,2,flats,coastal plains
+320675,28035266,Wauberg,5,1,2,marshes,coastal plains
+320675,28035266,Wauberg,5,2,3,marine terraces,coastal plains
+320675,28035267,Pomona,5,2,3,marine terraces,coastal plains
+320675,28035267,Pomona,5,1,2,flats,coastal plains
+320675,28035268,Surrency,80,2,3,marine terraces,coastal plains
+320675,28035268,Surrency,80,1,2,depressions,coastal plains
+320675,28035269,Monteocha,5,1,2,depressions,coastal plains
+320675,28035269,Monteocha,5,2,3,marine terraces,coastal plains
+320675,28035270,Samsula,5,2,3,marine terraces,coastal plains
+320675,28035270,Samsula,5,1,2,depressions,coastal plains
+320677,28035577,Mulat,3,2,3,marine terraces,coastal plains
+320677,28035577,Mulat,3,1,2,flats,coastal plains
+320677,28035578,Riviera,2,1,2,flats,coastal plains
+320677,28035578,Riviera,2,2,3,marine terraces,coastal plains
+320677,28035579,Pomona,3,2,3,marine terraces,coastal plains
+320677,28035579,Pomona,3,1,2,flats,coastal plains
+320677,28035580,Pelham,3,1,2,flats,coastal plains
+320677,28035580,Pelham,3,2,3,marine terraces,coastal plains
+320677,28035581,Sparr,2,3,4,marine terraces,coastal plains
+320677,28035581,Sparr,2,1,3,flats,coastal plains
+320677,28035582,Newnan,2,2,3,marine terraces,coastal plains
+320677,28035582,Newnan,2,1,2,flats,coastal plains
+320677,28035583,Wauchula,70,2,3,marine terraces,coastal plains
+320677,28035583,Wauchula,70,1,2,flats,coastal plains
+320677,28035584,Wauchula,15,2,3,marine terraces,coastal plains
+320677,28035584,Wauchula,15,1,2,flats,coastal plains
+320678,28035228,Pomona,1,2,3,marine terraces,coastal plains
+320678,28035228,Pomona,1,1,2,flats,coastal plains
+320678,28035229,Urban land,35,,,marine terraces,coastal plains
+320678,28035230,Mulat,1,2,3,marine terraces,coastal plains
+320678,28035230,Mulat,1,1,2,flats,coastal plains
+320678,28035231,Pelham,1,1,2,flats,coastal plains
+320678,28035231,Pelham,1,2,3,marine terraces,coastal plains
+320678,28035232,Newnan,1,2,3,marine terraces,coastal plains
+320678,28035232,Newnan,1,1,2,flats,coastal plains
+320678,28035233,Surrency,1,2,3,marine terraces,coastal plains
+320678,28035233,Surrency,1,1,2,depressions,coastal plains
+320678,28035234,Wauchula,50,2,3,marine terraces,coastal plains
+320678,28035234,Wauchula,50,1,2,flats,coastal plains
+320678,28035235,Wauchula,10,2,3,marine terraces,coastal plains
+320678,28035235,Wauchula,10,1,2,flats,coastal plains
+320680,28035502,Placid,7,1,2,depressions,coastal plains
+320680,28035502,Placid,7,2,3,marine terraces,coastal plains
+320680,28035503,Surrency,6,2,3,marine terraces,coastal plains
+320680,28035503,Surrency,6,1,2,depressions,coastal plains
+320680,28035504,Samsula,7,2,3,marine terraces,coastal plains
+320680,28035504,Samsula,7,1,2,depressions,coastal plains
+320680,28035505,Monteocha,80,1,2,depressions,coastal plains
+320680,28035505,Monteocha,80,2,3,marine terraces,coastal plains
+320682,28035388,Tavares,85,1,5,ridges,coastal plains
+320682,28035388,Tavares,85,5,6,marine terraces,coastal plains
+320682,28035389,Apopka,6,1,4,ridges,coastal plains
+320682,28035390,Adamsville,3,3,4,flatwoods,coastal plains
+320682,28035390,Adamsville,3,1,3,knolls,coastal plains
+320682,28035391,Zolfo,2,2,3,marine terraces,coastal plains
+320682,28035391,Zolfo,2,1,2,flats,coastal plains
+320682,28035392,Candler,4,3,4,marine terraces,coastal plains
+320682,28035392,Candler,4,1,3,ridges,coastal plains
+320685,28035472,Mulat,5,2,3,marine terraces,coastal plains
+320685,28035472,Mulat,5,1,2,flats,coastal plains
+320685,28035473,Wauchula,5,2,3,marine terraces,coastal plains
+320685,28035473,Wauchula,5,1,2,flats,coastal plains
+320685,28035474,Pomona,5,2,3,marine terraces,coastal plains
+320685,28035474,Pomona,5,1,2,flats,coastal plains
+320685,28035475,Sparr,5,3,4,marine terraces,coastal plains
+320685,28035475,Sparr,5,1,3,flats,coastal plains
+320685,28035476,Newnan,80,2,3,marine terraces,coastal plains
+320685,28035476,Newnan,80,1,2,flats,coastal plains
+320687,28035516,Felda,4,3,4,marine terraces,coastal plains
+320687,28035516,Felda,4,1,3,depressions,coastal plains
+320687,28035517,Floridana,85,2,3,marine terraces,coastal plains
+320687,28035517,Floridana,85,1,2,depressions,coastal plains
+320687,28035518,Tomoka,2,2,3,marine terraces,coastal plains
+320687,28035518,Tomoka,2,1,2,depressions,coastal plains
+320687,28035519,Winder,7,1,2,depressions,coastal plains
+320687,28035519,Winder,7,2,3,marine terraces,coastal plains
+320687,28035520,Anclote,2,2,3,marine terraces,coastal plains
+320687,28035520,Anclote,2,1,2,depressions,coastal plains
+320688,28035486,Mulat,70,2,3,marine terraces,coastal plains
+320688,28035486,Mulat,70,1,2,flats,coastal plains
+320688,28035487,Mulat,20,2,3,marine terraces,coastal plains
+320688,28035487,Mulat,20,1,2,flats,coastal plains
+320688,28035488,Wauchula,2,2,3,marine terraces,coastal plains
+320688,28035488,Wauchula,2,1,2,flats,coastal plains
+320688,28035489,Pomona,2,2,3,marine terraces,coastal plains
+320688,28035489,Pomona,2,1,2,flats,coastal plains
+320688,28035490,Pelham,3,1,2,flats,coastal plains
+320688,28035490,Pelham,3,2,3,marine terraces,coastal plains
+320688,28035491,Plummer,3,2,3,marine terraces,coastal plains
+320688,28035491,Plummer,3,1,2,flats,coastal plains
+320690,28035393,Plummer,4,2,3,marine terraces,coastal plains
+320690,28035393,Plummer,4,1,2,flats,coastal plains
+320690,28035394,Surrency,3,2,3,marine terraces,coastal plains
+320690,28035394,Surrency,3,1,2,depressions,coastal plains
+320690,28035395,Pompano,4,2,3,marine terraces,coastal plains
+320690,28035395,Pompano,4,1,2,flats,coastal plains
+320690,28035396,Monteocha,4,1,2,depressions,coastal plains
+320690,28035396,Monteocha,4,2,3,marine terraces,coastal plains
+320690,28035397,Pomona,85,1,2,depressions,coastal plains
+320690,28035397,Pomona,85,2,3,marine terraces,coastal plains
+320692,28035298,Placid,4,1,2,depressions,coastal plains
+320692,28035298,Placid,4,2,3,marine terraces,coastal plains
+320692,28035299,Surrency,4,2,3,marine terraces,coastal plains
+320692,28035299,Surrency,4,1,2,depressions,coastal plains
+320692,28035300,Monteocha,4,1,2,depressions,coastal plains
+320692,28035300,Monteocha,4,2,3,marine terraces,coastal plains
+320692,28035301,Okeechobee,4,2,3,marine terraces,coastal plains
+320692,28035301,Okeechobee,4,1,2,marshes,coastal plains
+320692,28035302,Terra Ceia,4,2,3,marine terraces,coastal plains
+320692,28035302,Terra Ceia,4,1,2,marshes,coastal plains
+320692,28035303,Samsula,80,2,3,marine terraces,coastal plains
+320692,28035303,Samsula,80,1,2,depressions,coastal plains
+320693,28035335,Wauchula,3,2,3,marine terraces,coastal plains
+320693,28035335,Wauchula,3,1,2,flats,coastal plains
+320693,28035336,Blichton,3,2,3,marine terraces,coastal plains
+320693,28035336,Blichton,3,1,2,rises,coastal plains
+320693,28035337,Millhopper,3,3,4,marine terraces,coastal plains
+320693,28035337,Millhopper,3,1,3,rises,coastal plains
+320693,28035338,Urban land,85,,,marine terraces,coastal plains
+320693,28035339,Arredondo,3,3,4,marine terraces,coastal plains
+320693,28035339,Arredondo,3,1,3,ridges,coastal plains
+320693,28035340,Sparr,3,3,4,marine terraces,coastal plains
+320693,28035340,Sparr,3,1,3,flats,coastal plains
+320694,28035462,Tavares,4,3,4,marine terraces,coastal plains
+320694,28035462,Tavares,4,1,3,ridges,coastal plains
+320694,28035463,Myakka,4,2,3,marine terraces,coastal plains
+320694,28035463,Myakka,4,1,2,flats,coastal plains
+320694,28035464,Chipley,85,4,5,marine terraces,coastal plains
+320694,28035464,Chipley,85,1,4,flats,coastal plains
+320694,28035465,Zolfo,3,2,3,marine terraces,coastal plains
+320694,28035465,Zolfo,3,1,2,flats,coastal plains
+320694,28035466,Pompano,4,2,3,marine terraces,coastal plains
+320694,28035466,Pompano,4,1,2,flats,coastal plains
+320695,28035236,Blichton,3,2,3,marine terraces,coastal plains
+320695,28035236,Blichton,3,1,2,rises,coastal plains
+320695,28035237,Kendrick,3,2,3,marine terraces,coastal plains
+320695,28035237,Kendrick,3,1,2,ridges,coastal plains
+320695,28035238,Millhopper,3,3,4,marine terraces,coastal plains
+320695,28035238,Millhopper,3,1,3,rises,coastal plains
+320695,28035239,Micanopy,3,2,3,marine terraces,coastal plains
+320695,28035239,Micanopy,3,1,2,rises,coastal plains
+320695,28035240,Lochloosa,85,3,4,marine terraces,coastal plains
+320695,28035240,Lochloosa,85,1,3,ridges,coastal plains
+320695,28035241,Bonneau,3,1,3,ridges,coastal plains
+320695,28035241,Bonneau,3,3,4,marine terraces,coastal plains
+320701,28035222,Kendrick,85,2,3,marine terraces,coastal plains
+320701,28035222,Kendrick,85,1,2,ridges,coastal plains
+320701,28035223,Blichton,3,1,3,ridges,coastal plains
+320701,28035223,Blichton,3,3,4,marine terraces,coastal plains
+320701,28035224,Norfolk,3,2,3,marine terraces,coastal plains
+320701,28035224,Norfolk,3,1,2,ridges,coastal plains
+320701,28035225,Arredondo,3,3,4,marine terraces,coastal plains
+320701,28035225,Arredondo,3,1,3,ridges,coastal plains
+320701,28035226,Lochloosa,3,3,4,marine terraces,coastal plains
+320701,28035226,Lochloosa,3,1,3,ridges,coastal plains
+320701,28035227,Bonneau,3,3,4,marine terraces,coastal plains
+320701,28035227,Bonneau,3,1,3,ridges,coastal plains
+320704,28035276,Blichton,10,3,4,marine terraces,coastal plains
+320704,28035276,Blichton,10,1,3,flats,coastal plains
+320704,28035277,Bivans,5,2,3,marine terraces,coastal plains
+320704,28035277,Bivans,5,1,2,flats,coastal plains
+320704,28035278,Blichton,75,2,3,marine terraces,coastal plains
+320704,28035278,Blichton,75,1,2,rises,coastal plains
+320704,28035279,Lochloosa,10,2,3,marine terraces,coastal plains
+320704,28035279,Lochloosa,10,1,2,flats,coastal plains
+320708,28035448,Bivans,85,2,3,marine terraces,coastal plains
+320708,28035448,Bivans,85,1,2,flats,coastal plains
+320708,28035449,Blichton,4,1,3,ridges,coastal plains
+320708,28035449,Blichton,4,3,4,marine terraces,coastal plains
+320708,28035450,Micanopy,3,2,3,marine terraces,coastal plains
+320708,28035450,Micanopy,3,1,2,rises,coastal plains
+320708,28035451,Boardman,4,2,3,marine terraces,coastal plains
+320708,28035451,Boardman,4,1,2,hills,coastal plains
+320708,28035452,Lochloosa,4,3,4,marine terraces,coastal plains
+320708,28035452,Lochloosa,4,1,3,ridges,coastal plains
+320712,28035527,Kendrick,4,2,3,marine terraces,coastal plains
+320712,28035527,Kendrick,4,1,2,ridges,coastal plains
+320712,28035528,Micanopy,3,2,3,marine terraces,coastal plains
+320712,28035528,Micanopy,3,1,2,rises,coastal plains
+320712,28035529,Bivans,4,2,3,marine terraces,coastal plains
+320712,28035529,Bivans,4,1,2,flats,coastal plains
+320712,28035530,Norfolk,85,2,3,marine terraces,coastal plains
+320712,28035530,Norfolk,85,1,2,ridges,coastal plains
+320712,28035531,Lochloosa,4,3,4,marine terraces,coastal plains
+320712,28035531,Lochloosa,4,1,3,ridges,coastal plains
+320716,28035356,Pompano,5,2,3,marine terraces,coastal plains
+320716,28035356,Pompano,5,1,2,flats,coastal plains
+320716,28035357,Samsula,10,2,3,marine terraces,coastal plains
+320716,28035357,Samsula,10,1,2,depressions,coastal plains
+320716,28035358,Placid,85,1,2,depressions,coastal plains
+320716,28035358,Placid,85,2,3,marine terraces,coastal plains
+320717,28035492,Kendrick,4,2,3,marine terraces,coastal plains
+320717,28035492,Kendrick,4,1,2,ridges,coastal plains
+320717,28035493,Lake,3,3,,marine terraces,coastal plains
+320717,28035493,Lake,3,1,,ridges,coastal plains
+320717,28035494,Arredondo,4,3,4,marine terraces,coastal plains
+320717,28035494,Arredondo,4,1,3,ridges,coastal plains
+320717,28035495,Fort Meade,4,2,3,marine terraces,coastal plains
+320717,28035495,Fort Meade,4,1,2,ridges,coastal plains
+320717,28035496,Gainesville,85,2,3,marine terraces,coastal plains
+320717,28035496,Gainesville,85,1,2,hills,coastal plains
+320720,28035542,Arents,100,2,1,marine terraces,coastal plains
+320720,28035542,Arents,100,3,2,rises,coastal plains
+320721,28035271,Tavares,3,3,4,marine terraces,coastal plains
+320721,28035271,Tavares,3,1,3,ridges,coastal plains
+320721,28035272,Pottsburg,4,2,3,marine terraces,coastal plains
+320721,28035272,Pottsburg,4,1,2,flats,coastal plains
+320721,28035273,Sparr,4,3,4,marine terraces,coastal plains
+320721,28035273,Sparr,4,1,3,flats,coastal plains
+320721,28035274,Chipley,4,4,5,marine terraces,coastal plains
+320721,28035274,Chipley,4,1,4,flats,coastal plains
+320721,28035275,Zolfo,85,2,3,marine terraces,coastal plains
+320721,28035275,Zolfo,85,1,2,flats,coastal plains
+320722,28035326,Aquents,10,,,depressions,
+320722,28035327,Pits,50,3,4,marine terraces,coastal plains
+320722,28035328,Dumps,40,2,3,marine terraces,coastal plains
+320723,28035547,Kendrick,3,2,3,marine terraces,coastal plains
+320723,28035547,Kendrick,3,1,2,ridges,coastal plains
+320723,28035548,Millhopper,3,3,4,marine terraces,coastal plains
+320723,28035548,Millhopper,3,1,3,rises,coastal plains
+320723,28035549,Micanopy,3,2,3,marine terraces,coastal plains
+320723,28035549,Micanopy,3,1,2,rises,coastal plains
+320723,28035550,Arredondo,3,3,4,marine terraces,coastal plains
+320723,28035550,Arredondo,3,1,3,ridges,coastal plains
+320723,28035551,Lochloosa,3,3,4,marine terraces,coastal plains
+320723,28035551,Lochloosa,3,1,3,ridges,coastal plains
+320723,28035552,Bonneau,85,3,4,marine terraces,coastal plains
+320723,28035552,Bonneau,85,1,3,ridges,coastal plains
+320728,28035424,Rock outcrop,6,,,,
+320728,28035425,Jonesville,6,2,3,marine terraces,coastal plains
+320728,28035425,Jonesville,6,1,2,rises,coastal plains
+320728,28035426,Pedro,75,3,4,marine terraces,coastal plains
+320728,28035426,Pedro,75,1,3,rises,coastal plains
+320728,28035427,Candler,6,3,4,marine terraces,coastal plains
+320728,28035427,Candler,6,1,3,ridges,coastal plains
+320728,28035428,Apopka,7,3,4,marine terraces,coastal plains
+320728,28035428,Apopka,7,1,3,ridges,coastal plains
+320730,28035341,Rock outcrop,5,,,,
+320730,28035342,Cadillac,10,1,2,rises,coastal plains
+320730,28035342,Cadillac,10,1,2,flats,coastal plains
+320730,28035342,Cadillac,10,2,3,marine terraces,coastal plains
+320730,28035343,Pedro,45,3,4,marine terraces,coastal plains
+320730,28035343,Pedro,45,1,3,rises,coastal plains
+320730,28035344,Jonesville,40,2,3,marine terraces,coastal plains
+320730,28035344,Jonesville,40,1,2,rises,coastal plains
+320732,28035521,Bivans,4,2,3,marine terraces,coastal plains
+320732,28035521,Bivans,4,1,2,flats,coastal plains
+320732,28035522,Kanapaha,3,2,3,marine terraces,coastal plains
+320732,28035522,Kanapaha,3,1,2,rises,coastal plains
+320732,28035523,Blichton,50,3,4,marine terraces,coastal plains
+320732,28035523,Blichton,50,1,3,ridges,coastal plains
+320732,28035524,Urban land,30,,,marine terraces,coastal plains
+320732,28035525,Blichton,10,3,4,marine terraces,coastal plains
+320732,28035525,Blichton,10,1,3,ridges,coastal plains
+320732,28035526,Sparr,3,3,4,marine terraces,coastal plains
+320732,28035526,Sparr,3,1,3,flats,coastal plains
+320734,28035436,Urban land,60,,,marine terraces,coastal plains
+320734,28035437,Arredondo,2,3,4,marine terraces,coastal plains
+320734,28035437,Arredondo,2,1,3,ridges,coastal plains
+320734,28035438,Lochloosa,2,2,3,marine terraces,coastal plains
+320734,28035438,Lochloosa,2,1,2,flats,coastal plains
+320734,28035439,Sparr,1,3,4,marine terraces,coastal plains
+320734,28035439,Sparr,1,1,3,flats,coastal plains
+320734,28035440,Millhopper,35,3,4,marine terraces,coastal plains
+320734,28035440,Millhopper,35,1,3,flats,coastal plains
+320735,28035307,Rock outcrop,2,,,,
+320735,28035308,Arredondo,3,3,4,marine terraces,coastal plains
+320735,28035308,Arredondo,3,1,3,ridges,coastal plains
+320735,28035309,Pedro,2,3,4,marine terraces,coastal plains
+320735,28035309,Pedro,2,1,3,rises,coastal plains
+320735,28035310,Bonneau,20,3,4,marine terraces,coastal plains
+320735,28035310,Bonneau,20,1,3,ridges,coastal plains
+320735,28035311,Candler,3,3,4,marine terraces,coastal plains
+320735,28035311,Candler,3,1,3,ridges,coastal plains
+320735,28035312,Jonesville,40,2,3,marine terraces,coastal plains
+320735,28035312,Jonesville,40,1,2,rises,coastal plains
+320735,28035313,Cadillac,30,1,2,rises,coastal plains
+320735,28035313,Cadillac,30,1,2,flats,coastal plains
+320735,28035313,Cadillac,30,2,3,marine terraces,coastal plains
+320737,28035431,Apopka,40,3,4,marine terraces,coastal plains
+320737,28035431,Apopka,40,1,3,ridges,coastal plains
+320737,28035432,Kendrick,3,2,3,marine terraces,coastal plains
+320737,28035432,Kendrick,3,1,2,ridges,coastal plains
+320737,28035433,Millhopper,3,3,4,marine terraces,coastal plains
+320737,28035433,Millhopper,3,1,3,rises,coastal plains
+320737,28035434,Arredondo,4,3,4,marine terraces,coastal plains
+320737,28035434,Arredondo,4,1,3,ridges,coastal plains
+320737,28035435,Candler,50,3,4,marine terraces,coastal plains
+320737,28035435,Candler,50,1,3,ridges,coastal plains
+320739,28035314,EauGallie,4,2,3,marine terraces,coastal plains
+320739,28035314,EauGallie,4,1,2,flatwoods,coastal plains
+320739,28035315,Myakka,75,2,3,marine terraces,coastal plains
+320739,28035315,Myakka,75,1,2,flatwoods,coastal plains
+320739,28035316,Myakka,15,2,3,marine terraces,coastal plains
+320739,28035316,Myakka,15,1,2,flatwoods,coastal plains
+320739,28035317,Placid,1,1,2,depressions,coastal plains
+320739,28035317,Placid,1,2,3,marine terraces,coastal plains
+320739,28035318,Basinger,5,2,3,marine terraces,coastal plains
+320739,28035318,Basinger,5,1,2,drainageways,coastal plains
+320740,28035588,Blichton,5,3,4,marine terraces,coastal plains
+320740,28035588,Blichton,5,1,3,flats,coastal plains
+320740,28035589,Millhopper,5,3,4,marine terraces,coastal plains
+320740,28035589,Millhopper,5,1,3,rises,coastal plains
+320740,28035590,Lochloosa,80,2,3,marine terraces,coastal plains
+320740,28035590,Lochloosa,80,1,2,flats,coastal plains
+320740,28035591,Bonneau,5,3,4,marine terraces,coastal plains
+320740,28035591,Bonneau,5,1,3,ridges,coastal plains
+320740,28035592,Sparr,5,3,4,marine terraces,coastal plains
+320740,28035592,Sparr,5,1,3,flats,coastal plains
+320744,28035292,Millhopper,3,3,4,marine terraces,coastal plains
+320744,28035292,Millhopper,3,1,3,rises,coastal plains
+320744,28035293,Kanapaha,3,2,3,marine terraces,coastal plains
+320744,28035293,Kanapaha,3,1,2,rises,coastal plains
+320744,28035294,Lochloosa,3,2,3,marine terraces,coastal plains
+320744,28035294,Lochloosa,3,1,2,flats,coastal plains
+320744,28035295,Sparr,85,3,4,marine terraces,coastal plains
+320744,28035295,Sparr,85,1,3,flats,coastal plains
+320744,28035296,Newnan,3,2,3,marine terraces,coastal plains
+320744,28035296,Newnan,3,1,2,flats,coastal plains
+320744,28035297,Zolfo,3,2,3,marine terraces,coastal plains
+320744,28035297,Zolfo,3,1,2,flats,coastal plains
+320746,28035562,Pomona,4,2,3,marine terraces,coastal plains
+320746,28035562,Pomona,4,1,2,flats,coastal plains
+320746,28035563,Mulat,4,2,3,marine terraces,coastal plains
+320746,28035563,Mulat,4,1,2,flats,coastal plains
+320746,28035564,Plummer,65,2,3,marine terraces,coastal plains
+320746,28035564,Plummer,65,1,2,flats,coastal plains
+320746,28035565,Plummer,20,2,3,marine terraces,coastal plains
+320746,28035565,Plummer,20,1,2,flats,coastal plains
+320746,28035566,Sparr,3,3,4,marine terraces,coastal plains
+320746,28035566,Sparr,3,1,3,flats,coastal plains
+320746,28035567,Pompano,4,2,3,marine terraces,coastal plains
+320746,28035567,Pompano,4,1,2,flats,coastal plains
+320747,28035219,Surrency,5,2,3,marine terraces,coastal plains
+320747,28035219,Surrency,5,1,2,depressions,coastal plains
+320747,28035220,Shenks,10,2,3,marine terraces,coastal plains
+320747,28035220,Shenks,10,1,2,marshes,coastal plains
+320747,28035221,Ledwith,85,2,3,marine terraces,coastal plains
+320747,28035221,Ledwith,85,1,2,marshes,coastal plains
+320748,28035453,Okeechobee,5,2,3,marine terraces,coastal plains
+320748,28035453,Okeechobee,5,1,2,marshes,coastal plains
+320748,28035454,Terra Ceia,5,2,3,marine terraces,coastal plains
+320748,28035454,Terra Ceia,5,1,2,marshes,coastal plains
+320748,28035455,Ledwith,5,1,2,marshes,coastal plains
+320748,28035455,Ledwith,5,2,3,marine terraces,coastal plains
+320748,28035456,Martel,5,2,3,marine terraces,coastal plains
+320748,28035456,Martel,5,1,2,depressions,coastal plains
+320748,28035457,Shenks,80,2,3,marine terraces,coastal plains
+320748,28035457,Shenks,80,1,2,marshes,coastal plains
+320749,28035506,Wauberg,5,1,2,marshes,coastal plains
+320749,28035506,Wauberg,5,2,3,marine terraces,coastal plains
+320749,28035507,Ledwith,10,1,2,marshes,coastal plains
+320749,28035507,Ledwith,10,2,3,marine terraces,coastal plains
+320749,28035508,Emeralda,85,2,3,marine terraces,coastal plains
+320749,28035508,Emeralda,85,1,2,marshes,coastal plains
+320750,28035364,Tavares,3,3,4,marine terraces,coastal plains
+320750,28035364,Tavares,3,1,3,ridges,coastal plains
+320750,28035365,Arredondo,4,3,4,marine terraces,coastal plains
+320750,28035365,Arredondo,4,1,3,ridges,coastal plains
+320750,28035366,Candler,4,3,4,marine terraces,coastal plains
+320750,28035366,Candler,4,1,3,ridges,coastal plains
+320750,28035367,Gainesville,4,2,3,marine terraces,coastal plains
+320750,28035367,Gainesville,4,1,2,hills,coastal plains
+320750,28035368,Lake,85,3,,marine terraces,coastal plains
+320750,28035368,Lake,85,1,,ridges,coastal plains
+320752,28035572,Emeralda,5,2,3,marine terraces,coastal plains
+320752,28035572,Emeralda,5,1,2,marshes,coastal plains
+320752,28035573,Surrency,5,2,3,marine terraces,coastal plains
+320752,28035573,Surrency,5,1,2,depressions,coastal plains
+320752,28035574,Ledwith,5,1,2,marshes,coastal plains
+320752,28035574,Ledwith,5,2,3,marine terraces,coastal plains
+320752,28035575,Shenks,5,2,3,marine terraces,coastal plains
+320752,28035575,Shenks,5,1,2,marshes,coastal plains
+320752,28035576,Wauberg,80,1,2,marshes,coastal plains
+320752,28035576,Wauberg,80,2,3,marine terraces,coastal plains
+320753,28035261,Nobleton,3,1,2,rises,coastal plains
+320753,28035261,Nobleton,3,2,3,marine terraces,coastal plains
+320753,28035262,Blichton,3,3,4,marine terraces,coastal plains
+320753,28035262,Blichton,3,1,3,ridges,coastal plains
+320753,28035263,Flemington,3,1,2,ridges,coastal plains
+320753,28035263,Flemington,3,2,3,marine terraces,coastal plains
+320753,28035264,Kendrick,3,3,4,marine terraces,coastal plains
+320753,28035264,Kendrick,3,1,3,ridges,coastal plains
+320753,28035265,Micanopy,88,2,3,marine terraces,coastal plains
+320753,28035265,Micanopy,88,1,2,rises,coastal plains
+320755,28035568,Jonesville,2,2,3,marine terraces,coastal plains
+320755,28035568,Jonesville,2,1,2,rises,coastal plains
+320755,28035569,Tavares,5,3,4,marine terraces,coastal plains
+320755,28035569,Tavares,5,1,3,ridges,coastal plains
+320755,28035570,Arredondo,8,1,3,ridges,coastal plains
+320755,28035570,Arredondo,8,3,4,marine terraces,coastal plains
+320755,28035571,Lake,85,1,3,ridges,coastal plains
+320755,28035571,Lake,85,3,4,marine terraces,coastal plains
+320757,28035441,Pottsburg,60,2,3,marine terraces,coastal plains
+320757,28035441,Pottsburg,60,1,2,flats,coastal plains
+320757,28035442,Pottsburg,20,1,2,flats,coastal plains
+320757,28035442,Pottsburg,20,2,3,marine terraces,coastal plains
+320757,28035443,Myakka,4,2,3,marine terraces,coastal plains
+320757,28035443,Myakka,4,1,2,flats,coastal plains
+320757,28035444,Plummer,4,2,3,marine terraces,coastal plains
+320757,28035444,Plummer,4,1,2,flats,coastal plains
+320757,28035445,Chipley,4,4,5,marine terraces,coastal plains
+320757,28035445,Chipley,4,1,4,flats,coastal plains
+320757,28035446,Zolfo,4,2,3,marine terraces,coastal plains
+320757,28035446,Zolfo,4,1,2,flats,coastal plains
+320757,28035447,Pompano,4,2,3,marine terraces,coastal plains
+320757,28035447,Pompano,4,1,2,flats,coastal plains
+320760,28035593,Aquents,5,2,3,marine terraces,coastal plains
+320760,28035593,Aquents,5,1,2,depressions,coastal plains
+320760,28035594,Arents,10,2,1,marine terraces,coastal plains
+320760,28035594,Arents,10,3,2,rises,coastal plains
+320760,28035595,Udorthents,85,3,4,marine terraces,coastal plains
+320761,28035251,Millhopper,3,3,4,marine terraces,coastal plains
+320761,28035251,Millhopper,3,1,3,rises,coastal plains
+320761,28035252,Jonesville,4,2,3,marine terraces,coastal plains
+320761,28035252,Jonesville,4,1,2,rises,coastal plains
+320761,28035253,Newnan,3,2,3,marine terraces,coastal plains
+320761,28035253,Newnan,3,1,2,flats,coastal plains
+320761,28035254,Oleno,90,2,3,marine terraces,coastal plains
+320761,28035254,Oleno,90,1,2,flood plains,coastal plains
+320762,28035402,Bivans,4,2,3,marine terraces,coastal plains
+320762,28035402,Bivans,4,1,2,hills,coastal plains
+320762,28035403,Blichton,3,3,4,marine terraces,coastal plains
+320762,28035403,Blichton,3,1,3,hills,coastal plains
+320762,28035404,Boardman,70,2,3,marine terraces,coastal plains
+320762,28035404,Boardman,70,1,2,hills,coastal plains
+320762,28035405,Boardman,20,2,3,marine terraces,coastal plains
+320762,28035405,Boardman,20,1,2,hills,coastal plains
+320762,28035406,Lochloosa,3,3,4,marine terraces,coastal plains
+320762,28035406,Lochloosa,3,1,3,ridges,coastal plains
+320764,28035553,Terra Ceia,80,1,2,depressions,coastal plains
+320764,28035553,Terra Ceia,80,2,3,marine terraces,coastal plains
+320764,28035554,Placid,1,3,4,marine terraces,coastal plains
+320764,28035554,Placid,1,1,3,depressions,coastal plains
+320764,28035555,Pompano,1,1,2,depressions,coastal plains
+320764,28035555,Pompano,1,2,3,marine terraces,coastal plains
+320764,28035556,Anclote,1,2,3,marine terraces,coastal plains
+320764,28035556,Anclote,1,1,2,depressions,coastal plains
+320764,28035557,Okeechobee,2,2,3,marine terraces,coastal plains
+320764,28035557,Okeechobee,2,1,2,marshes,coastal plains
+320764,28035558,Okeelanta,6,2,3,marine terraces,coastal plains
+320764,28035558,Okeelanta,6,1,2,depressions,coastal plains
+320764,28035559,Gator,5,2,3,marine terraces,coastal plains
+320764,28035559,Gator,5,1,2,depressions,coastal plains
+320764,28035560,Chobee,1,1,2,depressions,coastal plains
+320764,28035560,Chobee,1,3,4,marine terraces,coastal plains
+320764,28035561,Tomoka,3,2,3,marine terraces,coastal plains
+320764,28035561,Tomoka,3,1,2,depressions,coastal plains
+320765,28035323,Placid,5,3,4,marine terraces,coastal plains
+320765,28035323,Placid,5,2,3,drainageways,coastal plains
+320765,28035323,Placid,5,1,3,flood plains,coastal plains
+320765,28035324,Okeechobee,90,2,3,marine terraces,coastal plains
+320765,28035324,Okeechobee,90,1,3,depressions,coastal plains
+320765,28035325,Samsula,5,2,3,marine terraces,coastal plains
+320765,28035325,Samsula,5,1,3,depressions,coastal plains
+320766,28035497,Flemington,5,3,4,marine terraces,coastal plains
+320766,28035497,Flemington,5,1,3,seeps,coastal plains
+320766,28035498,Martel,85,2,3,marine terraces,coastal plains
+320766,28035498,Martel,85,1,2,depressions,coastal plains
+320766,28035499,Eaton,5,2,3,marine terraces,coastal plains
+320766,28035499,Eaton,5,1,2,flats,coastal plains
+320766,28035500,Eureka,5,2,3,marine terraces,coastal plains
+320766,28035500,Eureka,5,1,2,depressions,coastal plains
+320767,28035255,Bivans,4,2,3,marine terraces,coastal plains
+320767,28035255,Bivans,4,1,2,hills,coastal plains
+320767,28035256,Blichton,4,3,4,marine terraces,coastal plains
+320767,28035256,Blichton,4,1,3,hills,coastal plains
+320767,28035257,Boardman,4,2,3,marine terraces,coastal plains
+320767,28035257,Boardman,4,1,2,hills,coastal plains
+320767,28035258,Lochloosa,3,3,4,marine terraces,coastal plains
+320767,28035258,Lochloosa,3,1,3,ridges,coastal plains
+320767,28035259,Wacahoota,70,3,4,marine terraces,coastal plains
+320767,28035259,Wacahoota,70,1,3,ridges,coastal plains
+320767,28035260,Wacahoota,15,3,4,marine terraces,coastal plains
+320767,28035260,Wacahoota,15,1,3,ridges,coastal plains
+320769,28035543,Placid,2,3,4,marine terraces,coastal plains
+320769,28035543,Placid,2,1,3,depressions,coastal plains
+320769,28035544,Tavares,5,1,5,hills,coastal plains
+320769,28035544,Tavares,5,5,6,marine terraces,coastal plains
+320769,28035545,Apopka,3,1,3,ridges,coastal plains
+320769,28035545,Apopka,3,3,4,marine terraces,coastal plains
+320769,28035546,Candler,90,1,3,ridges,coastal plains
+320769,28035546,Candler,90,3,4,marine terraces,coastal plains
+320770,28035407,Candler,5,3,4,marine terraces,coastal plains
+320770,28035407,Candler,5,1,3,ridges,coastal plains
+320770,28035408,Kendrick,5,3,4,marine terraces,coastal plains
+320770,28035408,Kendrick,5,1,3,ridges,coastal plains
+320770,28035409,Lake,5,3,4,marine terraces,coastal plains
+320770,28035409,Lake,5,1,3,ridges,coastal plains
+320770,28035410,Sparr,5,1,4,ridges,coastal plains
+320770,28035410,Sparr,5,4,5,marine terraces,coastal plains
+320770,28035411,Arredondo,80,3,4,marine terraces,coastal plains
+320770,28035411,Arredondo,80,1,3,ridges,coastal plains
+320774,28035412,Apopka,90,3,4,marine terraces,coastal plains
+320774,28035412,Apopka,90,1,3,ridges,coastal plains
+320774,28035413,Candler,10,1,3,ridges,coastal plains
+320774,28035413,Candler,10,3,4,marine terraces,coastal plains
+320775,28035280,Kanapaha,3,2,3,marine terraces,coastal plains
+320775,28035280,Kanapaha,3,1,2,rises,coastal plains
+320775,28035281,Apopka,3,3,4,marine terraces,coastal plains
+320775,28035281,Apopka,3,1,3,ridges,coastal plains
+320775,28035282,Arredondo,3,3,4,marine terraces,coastal plains
+320775,28035282,Arredondo,3,1,3,ridges,coastal plains
+320775,28035283,Lochloosa,3,3,4,marine terraces,coastal plains
+320775,28035283,Lochloosa,3,1,3,ridges,coastal plains
+320775,28035284,Gainesville,3,2,3,marine terraces,coastal plains
+320775,28035284,Gainesville,3,1,2,hills,coastal plains
+320775,28035285,Millhopper,85,3,4,marine terraces,coastal plains
+320775,28035285,Millhopper,85,1,3,rises,coastal plains
+320776,28035329,Kendrick,4,2,3,marine terraces,coastal plains
+320776,28035329,Kendrick,4,1,2,ridges,coastal plains
+320776,28035330,Norfolk,4,3,4,marine terraces,coastal plains
+320776,28035330,Norfolk,4,1,3,ridges,coastal plains
+320776,28035331,Micanopy,4,2,3,marine terraces,coastal plains
+320776,28035331,Micanopy,4,1,2,rises,coastal plains
+320776,28035332,Blichton,4,3,4,marine terraces,coastal plains
+320776,28035332,Blichton,4,1,3,hills,coastal plains
+320776,28035333,Blichton,4,3,4,marine terraces,coastal plains
+320776,28035333,Blichton,4,1,3,hills,coastal plains
+320776,28035334,Lochloosa,80,3,4,marine terraces,coastal plains
+320776,28035334,Lochloosa,80,1,3,ridges,coastal plains
+320777,28035467,Blichton,5,3,4,marine terraces,coastal plains
+320777,28035467,Blichton,5,1,3,hills,coastal plains
+320777,28035468,Kendrick,80,2,3,marine terraces,coastal plains
+320777,28035468,Kendrick,80,1,2,ridges,coastal plains
+320777,28035469,Arredondo,5,3,4,marine terraces,coastal plains
+320777,28035469,Arredondo,5,1,3,ridges,coastal plains
+320777,28035470,Lochloosa,5,3,4,marine terraces,coastal plains
+320777,28035470,Lochloosa,5,1,3,ridges,coastal plains
+320777,28035471,Gainesville,5,2,3,marine terraces,coastal plains
+320777,28035471,Gainesville,5,1,2,hills,coastal plains
+320778,28035319,Blichton,70,1,3,ridges,coastal plains
+320778,28035319,Blichton,70,3,4,marine terraces,coastal plains
+320778,28035320,Blichton,20,3,4,marine terraces,coastal plains
+320778,28035320,Blichton,20,1,3,ridges,coastal plains
+320778,28035321,Bivans,5,2,3,marine terraces,coastal plains
+320778,28035321,Bivans,5,1,2,flats,coastal plains
+320778,28035322,Lochloosa,5,3,4,marine terraces,coastal plains
+320778,28035322,Lochloosa,5,1,3,ridges,coastal plains
+320779,28035345,Boardman,3,2,3,marine terraces,coastal plains
+320779,28035345,Boardman,3,1,2,hills,coastal plains
+320779,28035346,Bivans,3,2,3,marine terraces,coastal plains
+320779,28035346,Bivans,3,1,2,hills,coastal plains
+320779,28035347,Blichton,20,3,4,marine terraces,coastal plains
+320779,28035347,Blichton,20,1,3,hills,coastal plains
+320779,28035348,Blichton,70,3,4,marine terraces,coastal plains
+320779,28035348,Blichton,70,1,3,hills,coastal plains
+320779,28035349,Wacahoota,2,3,4,marine terraces,coastal plains
+320779,28035349,Wacahoota,2,1,3,ridges,coastal plains
+320779,28035350,Lochloosa,2,3,4,marine terraces,coastal plains
+320779,28035350,Lochloosa,2,1,3,ridges,coastal plains
+320780,28035596,Bivans,70,2,3,marine terraces,coastal plains
+320780,28035596,Bivans,70,1,2,hills,coastal plains
+320780,28035597,Bivans,20,2,1,marine terraces,coastal plains
+320780,28035597,Bivans,20,3,2,hills,coastal plains
+320780,28035598,Blichton,3,3,4,marine terraces,coastal plains
+320780,28035598,Blichton,3,1,3,hills,coastal plains
+320780,28035599,Boardman,3,2,3,marine terraces,coastal plains
+320780,28035599,Boardman,3,1,2,hills,coastal plains
+320780,28035600,Micanopy,2,2,3,marine terraces,coastal plains
+320780,28035600,Micanopy,2,1,2,rises,coastal plains
+320780,28035601,Lochloosa,2,3,4,marine terraces,coastal plains
+320780,28035601,Lochloosa,2,1,3,ridges,coastal plains
+320781,28035245,Wacahoota,2,3,4,marine terraces,coastal plains
+320781,28035245,Wacahoota,2,1,3,ridges,coastal plains
+320781,28035246,Boardman,3,2,3,marine terraces,coastal plains
+320781,28035246,Boardman,3,1,2,hills,coastal plains
+320781,28035247,Blichton,3,3,4,marine terraces,coastal plains
+320781,28035247,Blichton,3,1,3,hills,coastal plains
+320781,28035248,Bivans,20,2,1,marine terraces,coastal plains
+320781,28035248,Bivans,20,3,2,hills,coastal plains
+320781,28035249,Bivans,70,2,3,marine terraces,coastal plains
+320781,28035249,Bivans,70,1,2,hills,coastal plains
+320781,28035250,Lochloosa,2,3,4,marine terraces,coastal plains
+320781,28035250,Lochloosa,2,1,3,ridges,coastal plains
+320782,28035398,Kendrick,7,2,3,marine terraces,coastal plains
+320782,28035398,Kendrick,7,1,2,ridges,coastal plains
+320782,28035399,Norfolk,80,3,4,marine terraces,coastal plains
+320782,28035399,Norfolk,80,1,3,ridges,coastal plains
+320782,28035400,Bivans,7,2,3,marine terraces,coastal plains
+320782,28035400,Bivans,7,1,2,hills,coastal plains
+320782,28035401,Lochloosa,6,3,4,marine terraces,coastal plains
+320782,28035401,Lochloosa,6,1,3,ridges,coastal plains
+320783,28035532,Kendrick,5,2,3,marine terraces,coastal plains
+320783,28035532,Kendrick,5,1,2,ridges,coastal plains
+320783,28035533,Lake,5,3,,marine terraces,coastal plains
+320783,28035533,Lake,5,1,,ridges,coastal plains
+320783,28035534,Arredondo,5,3,4,marine terraces,coastal plains
+320783,28035534,Arredondo,5,1,3,ridges,coastal plains
+320783,28035535,Gainesville,85,2,3,marine terraces,coastal plains
+320783,28035535,Gainesville,85,1,2,hills,coastal plains
+320786,28035585,Surrency,15,2,3,marine terraces,coastal plains
+320786,28035585,Surrency,15,1,2,flood plains,coastal plains
+320786,28035586,Wesconnett,35,2,3,marine terraces,coastal plains
+320786,28035586,Wesconnett,35,1,2,flood plains,coastal plains
+320786,28035587,Mascotte,50,2,3,marine terraces,coastal plains
+320786,28035587,Mascotte,50,1,2,flood plains,coastal plains
+320787,28035242,Riviera,5,1,2,flood plains,coastal plains
+320787,28035242,Riviera,5,2,3,marine terraces,coastal plains
+320787,28035243,Wauchula,10,2,3,marine terraces,coastal plains
+320787,28035243,Wauchula,10,1,2,flood plains,coastal plains
+320787,28035244,Starke,85,1,2,flood plains,coastal plains
+320787,28035244,Starke,85,2,3,marine terraces,coastal plains
+320788,28035483,Pelham,45,2,3,marine terraces,coastal plains
+320788,28035483,Pelham,45,1,2,flood plains,coastal plains
+320788,28035484,Plummer,30,2,3,marine terraces,coastal plains
+320788,28035484,Plummer,30,1,2,flood plains,coastal plains
+320788,28035485,Mascotte,25,2,3,marine terraces,coastal plains
+320788,28035485,Mascotte,25,1,2,flood plains,coastal plains
+320789,28035509,Pompano,25,2,3,marine terraces,coastal plains
+320789,28035509,Pompano,25,1,2,flood plains,coastal plains
+320789,28035510,Pickney,75,1,2,flood plains,coastal plains
+320789,28035510,Pickney,75,2,3,marine terraces,coastal plains
+320790,28035304,Alapaha,25,2,2,marine terraces,coastal plains
+320790,28035304,Alapaha,25,1,1,flood plains,coastal plains
+320790,28035305,Ocilla,50,2,3,marine terraces,coastal plains
+320790,28035305,Ocilla,50,1,2,stream terraces,coastal plains
+320790,28035306,Mandarin,25,3,4,marine terraces,coastal plains
+320790,28035306,Mandarin,25,1,3,flats,coastal plains
+320791,28035429,Okeechobee,10,2,3,marine terraces,coastal plains
+320791,28035429,Okeechobee,10,1,2,flood plains,coastal plains
+320791,28035430,Pamlico,90,1,2,flood plains,coastal plains
+320791,28035430,Pamlico,90,2,3,marine terraces,coastal plains
+320795,28035501,Water,100,,,,
