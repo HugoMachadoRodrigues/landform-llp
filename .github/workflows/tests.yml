@@ -10,7 +10,7 @@ jobs:
       - name: Install
         run: |
           pip install --upgrade pip
-          pip install torch==2.15.0 --index-url https://download.pytorch.org/whl/cpu   # CPU build, same version as requirements.txt
+          pip install torch==2.15.0 torchvision==0.29.2 --index-url https://download.pytorch.org/whl/cpu   # matching CPU builds (timm imports torchvision)
           pip install -r requirements-dev.txt
       - name: Tests with coverage
         env: { FORCE_CPU: "1" }
