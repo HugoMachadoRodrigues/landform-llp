@@ -2,6 +2,9 @@
 
 ## CONUS landform map (Zenodo)
 
+Dataset DOI: [10.5281/zenodo.24791167](https://doi.org/10.5281/zenodo.24791167) (version 1.0.0, CC BY 4.0). The
+GeoTIFF carries an embedded colour table; QGIS and ArcGIS styles are included.
+
 | Item | Value |
 |---|---|
 | Extent | conterminous United States, gNATSGO coverage |
@@ -28,6 +31,8 @@ Cloud-optimised GeoTIFF (ZSTD, internal overviews resampled by **mode**), one ba
 Colours used in the paper: [legend.md](legend.md).
 
 ### `probabilities/<tile>.tif`
+
+Planned for a later version of the Zenodo record (about 55 GB, above the default per-record quota).
 
 One file per gNATSGO tile (357 tiles of about 164 × 164 km), 17 bands, `uint8`:
 
