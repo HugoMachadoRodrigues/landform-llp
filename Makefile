@@ -1,4 +1,4 @@
-# Common tasks. PY can point to any Python with requirements.txt installed: make demo PY=~/.venvs/geomorph/bin/python
+# Common tasks. PY can point to any Python with requirements.txt installed: make demo PY=.venv/bin/python
 PY ?= python
 .PHONY: test test-fast coverage demo docs-tables
 

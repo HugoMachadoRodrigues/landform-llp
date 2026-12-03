@@ -91,7 +91,10 @@ qq = queue.Queue(maxsize=6)
 def producer(seed):
     r = np.random.default_rng(seed)
     while True: qq.put(sample_batch(r))
-for k in range(a.workers): threading.Thread(target=producer, args=(a.seed * 100 + k,), daemon=True).start()
+ck = out / "ckpt.pt"  # full training state every 1000 iterations, so a run killed by a GPU (MPS) error resumes
+st = torch.load(ck, map_location="cpu", weights_only=False) if ck.exists() else None
+ss = st["it"] * 1000 if st else 0  # a resumed run draws new batches instead of replaying the first ones
+for k in range(a.workers): threading.Thread(target=producer, args=(a.seed * 100 + k + ss,), daemon=True).start()
 
 def llp_loss(logits, b, Q, Wt, Ct, TR):
     P = logits.softmax(1); N, K = P.shape[:2]
@@ -114,14 +117,21 @@ model = smp.Unet("resnet18", encoder_weights=None, in_channels=len(names), class
 opt = torch.optim.AdamW(model.parameters(), lr=a.lr, weight_decay=1e-4)
 sched = torch.optim.lr_scheduler.OneCycleLR(opt, max_lr=a.lr, total_steps=a.iters, pct_start=0.05)
 lossf = llp_loss if a.mode == "llp" else dominant_loss
-t0 = time.time(); log = []
-for it in range(1, a.iters + 1):
+t0 = time.time(); log = []; start = 1
+if st:
+    model.load_state_dict(st["model"]); opt.load_state_dict(st["opt"]); sched.load_state_dict(st["sched"])
+    start, log = st["it"] + 1, st["log"]; t0 -= st["elapsed"]
+    print(f"resumed from iteration {st['it']}", flush=True)
+for it in range(start, a.iters + 1):
     x, b, Q, Wt, Ct, TR = qq.get()
     x, b, Q, Wt, Ct, TR = x.to(dev), b.to(dev), Q.to(dev), Wt.to(dev), Ct.to(dev), TR.to(dev)
     loss = lossf(model(x), b, Q, Wt, Ct, TR)
     opt.zero_grad(); loss.backward(); opt.step(); sched.step()
     if it % 100 == 0:
         log.append((it, float(loss))); print(f"[{a.mode}] it {it} loss {float(loss):.4f} {time.time()-t0:.0f}s", flush=True)
+    if it % 1000 == 0:
+        torch.save(dict(model=model.state_dict(), opt=opt.state_dict(), sched=sched.state_dict(), it=it, log=log,
+                        elapsed=time.time() - t0), out / "ckpt.tmp"); (out / "ckpt.tmp").replace(ck)
     if it % 5000 == 0: torch.save(model.state_dict(), out / "model.pt")
 torch.save(model.state_dict(), out / "model.pt"); pd.DataFrame(log, columns=["iter", "loss"]).to_csv(out / "loss.csv", index=False)
 print("done", time.time() - t0)

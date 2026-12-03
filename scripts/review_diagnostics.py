@@ -1,6 +1,6 @@
 """Diagnostics requested in review (pilots, seed-paired LLP vs dominant; U-Net R18, legend v2).
 
-usage: review_diagnostics.py OUT_JSON
+usage: [TAG=v3] review_diagnostics.py OUT_JSON   (TAG selects legend and runs: runs/{A}_{TAG}_{llp,dominant,dsmart}_s*)
 For each pilot:
   - evaluation sets: test polygons with w >= 0.5; near-pure (q_max >= 0.85 and w >= 0.85), mixed (2nd q >= 0.15),
     their overlap and the remainder (counts and pixel area);
@@ -11,23 +11,24 @@ For each pilot:
   - mixed-polygon TVD gain (dominant - LLP) with a 95% interval from a bootstrap over held-out 5 km blocks
     (block-level paired differences, seeds averaged within block).
 """
-import json, sys
+import json, os, sys
 from pathlib import Path
 import numpy as np, pandas as pd, rasterio
 
+TAG = os.environ.get("TAG", "v2")
 out = Path(sys.argv[1]); rng = np.random.default_rng(0)
 PURE, MIX, MIN_PIX, T = 0.85, 0.15, 4096, 256
 res = {}
 for A in ["IA169", "NJ037", "FL001", "CA794"]:
     aoi = Path(f"data/pilot/{A}")
     with rasterio.open(aoi / "bags.tif") as s: B = s.read(1).astype("int64"); px = s.res[0]
-    meta = json.load(open(f"runs/{A}_v2_llp_s0/meta.json")); cls = meta["classes"]; K = len(cls)
-    pct = pd.read_csv(aoi / "mu_group_pct_v2.csv", index_col="mukey"); bags = pd.read_csv(aoi / "bags.csv")
+    meta = json.load(open(f"runs/{A}_{TAG}_llp_s0/meta.json")); cls = meta["classes"]; K = len(cls)
+    pct = pd.read_csv(aoi / f"mu_group_pct_{TAG}.csv", index_col="mukey"); bags = pd.read_csv(aoi / "bags.csv")
     known = pct[cls].sum(axis=1); q = pct[cls].div(known.replace(0, np.nan), axis=0).fillna(0); w = (known / pct.sum(axis=1)).fillna(0)
     nb = B.max() + 1
     Q = np.zeros((nb, K)); Q[bags.bag.values] = q.reindex(bags.mukey).fillna(0).values
     W = np.zeros(nb); W[bags.bag.values] = w.reindex(bags.mukey).fillna(0).values
-    test = np.load(f"runs/{A}_v2_llp_s0/bag_test.npy")
+    test = np.load(f"runs/{A}_{TAG}_llp_s0/bag_test.npy")
     n = np.bincount(B[B > 0], minlength=nb).astype(float)
     srt = np.sort(Q, 1); qmax, q2 = srt[:, -1], srt[:, -2]
     ev = test & (W >= 0.5) & (n > 0); ev[0] = False
@@ -64,15 +65,40 @@ for A in ["IA169", "NJ037", "FL001", "CA794"]:
     def tvd_bags(run):
         with rasterio.open(f"runs/{run}/prob.tif") as s: P = s.read().argmax(0)
         c = np.zeros((nb, K)); np.add.at(c, (B[m], P[m]), 1); return 0.5 * np.abs(Q - c / np.maximum(n, 1)[:, None]).sum(1)
-    seeds = [s for s in range(3) if Path(f"runs/{A}_v2_llp_s{s}/prob.tif").exists() and Path(f"runs/{A}_v2_dominant_s{s}/prob.tif").exists()]
-    d = np.mean([tvd_bags(f"{A}_v2_dominant_s{s}") - tvd_bags(f"{A}_v2_llp_s{s}") for s in seeds], 0)
-    idx = np.nonzero(mixed)[0]; df = pd.DataFrame({"blk": blk[idx], "wd": d[idx] * n[idx], "w": n[idx]}).groupby("blk").sum()
-    est = df.wd.sum() / df.w.sum(); bs = []
-    for _ in range(2000):
-        sm = df.sample(len(df), replace=True, random_state=int(rng.integers(1 << 30))); bs.append(sm.wd.sum() / sm.w.sum())
+    run = lambda mth, s: f"{A}_{TAG}_{mth}_s{s}"
+    have = lambda mth, s: Path(f"runs/{run(mth, s)}/prob.tif").exists()
+    seeds = [s for s in range(3) if have("llp", s) and have("dominant", s)]
+    TV = {mth: np.mean([tvd_bags(run(mth, s)) for s in range(3) if have(mth, s)], 0)
+          for mth in ("llp", "dominant", "dsmart") if any(have(mth, s) for s in range(3))}
+    idx = np.nonzero(mixed)[0]
+    def boot(d):
+        df = pd.DataFrame({"blk": blk[idx], "wd": d[idx] * n[idx], "w": n[idx]}).groupby("blk").sum()
+        est = df.wd.sum() / df.w.sum(); bs = []
+        for _ in range(2000):
+            sm = df.sample(len(df), replace=True, random_state=int(rng.integers(1 << 30))); bs.append(sm.wd.sum() / sm.w.sum())
+        return df, est, bs
+    df, est, bs = boot(TV["dominant"] - TV["llp"])
+    extra = {}
+    if "dsmart" in TV:
+        _, e2, b2 = boot(TV["dsmart"] - TV["llp"])
+        extra["gain_mixed_vs_dsmart"] = dict(estimate=float(e2), ci95=[float(np.quantile(b2, 0.025)), float(np.quantile(b2, 0.975))])
+    # per-group precision, recall and predicted-area share on near-pure test pixels (truth = dominant group)
+    pm = pure[B] & m; truth = Q.argmax(1)[B[pm]]; pc = {}
+    for mth in TV:
+        rows = []
+        for s in range(3):
+            if not have(mth, s): continue
+            with rasterio.open(f"runs/{run(mth, s)}/prob.tif") as src: P = src.read().argmax(0)[pm]
+            cm = np.bincount(truth * K + P, minlength=K * K).reshape(K, K).astype(float); rows.append(cm)
+        cm = np.mean(rows, 0)
+        pc[mth] = {cls[k]: dict(true_share=float(cm[k].sum() / cm.sum()), pred_share=float(cm[:, k].sum() / cm.sum()),
+                               precision=float(cm[k, k] / cm[:, k].sum()) if cm[:, k].sum() else None,
+                               recall=float(cm[k, k] / cm[k].sum()) if cm[k].sum() else None) for k in range(K)}
+    extra["per_group_pure"] = pc
+    extra["mixed_tvd_mean"] = {mth: float(np.average(v[mixed], weights=n[mixed])) for mth, v in TV.items()}
     res[A] = dict(sets=sets, constrained_single_group_share=cons_single, bag_rule=bag_rule,
                   prior_mixed_tvd_train=tvd(pr_train), prior_mixed_tvd_test=tvd(pr_test),
                   gain_mixed=dict(estimate=float(est), ci95=[float(np.quantile(bs, 0.025)), float(np.quantile(bs, 0.975))],
-                                  n_blocks=int(len(df)), seeds=seeds, block_positive_share=float((df.wd > 0).mean())))
+                                  n_blocks=int(len(df)), seeds=seeds, block_positive_share=float((df.wd > 0).mean())), **extra)
     print(A, json.dumps(res[A], indent=1), flush=True)
 json.dump(res, open(out, "w"), indent=1)

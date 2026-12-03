@@ -147,7 +147,11 @@ Architectures: U-Net with ResNet-18 (main), DeepLabV3+ with ResNet-18, SegFormer
 pixel-wise re-implementation of Odgers et al. (2014): 25 realisations of samples drawn inside training polygons, each
 labelled by a group drawn from the map-unit composition, one classification tree per realisation.
 
-Inference uses 512 × 512 windows with a 384 px stride, blended with a Hann window.
+Inference uses windows of the training size (256 × 256 px) with a 192 px stride, blended with a Hann window. An earlier
+version used 512 × 512 windows with a 384 px stride; the networks then responded to the position inside the window,
+which left a block pattern in the CONUS map. With the training window the pattern disappears, and the CONUS metrics
+change by less than 0.01. `prob.tif` files record the window in their `infer_window` tag; `repredict.py` redoes the
+inference of saved models made with another window.
 
 ## 5. Spatial hold-out
 

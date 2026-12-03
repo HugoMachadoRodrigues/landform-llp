@@ -29,6 +29,7 @@ landform crosswalk, the label tables of the pilot areas and the spatial splits.
 - [Usage examples](#usage-examples)
 - [The landform legend](#the-landform-legend)
 - [Terrain covariates](#terrain-covariates)
+- [Main results](#main-results)
 - [Reproducing the paper](#reproducing-the-paper)
 - [The CONUS map product](#the-conus-map-product)
 - [Tests and coverage](#tests-and-coverage)
@@ -88,7 +89,8 @@ flowchart LR
 | Training (CONUS) | [`train_conus.py`](scripts/train_conus.py), [`predict_conus.py`](scripts/predict_conus.py) | tiles | model, per-tile predictions |
 | DSMART baseline | [`dsmart.py`](scripts/dsmart.py) | AOI folder | same outputs as `train.py` |
 | Evaluation | [`evaluate.py`](scripts/evaluate.py), [`eval_conus.py`](scripts/eval_conus.py) | runs | metric tables |
-| Placement check | [`get_nwi.py`](scripts/get_nwi.py), [`rasterize_nwi.py`](scripts/rasterize_nwi.py), [`validate_nwi.py`](scripts/validate_nwi.py) | NWI, runs | AUC per method |
+| Placement check | [`get_nwi.py`](scripts/get_nwi.py), [`rasterize_nwi.py`](scripts/rasterize_nwi.py), [`validate_nwi.py`](scripts/validate_nwi.py), [`validate_nwi_within.py`](scripts/validate_nwi_within.py) | NWI, runs | AUC per method |
+| Statistics | [`methods_bootstrap.py`](scripts/methods_bootstrap.py), [`conus_tile_stats.py`](scripts/conus_tile_stats.py) | runs, CONUS tile tables | paired differences with bootstrap intervals |
 
 ## Quick start: the synthetic demo
 
@@ -211,6 +213,24 @@ flowchart TD
 
 Definitions, windows and flow routing: [docs/method.md#3-covariates](docs/method.md#3-covariates).
 
+## Main results
+
+Composition error (total variation distance, TVD; lower is better) on held-out **mixed** polygons, LLP against the
+dominant-label U-Net. Intervals: 95 % bootstrap over held-out 5 km blocks (pilots) or 164 km tiles (CONUS).
+
+| Area | LLP | Dominant | Difference (95 % interval) |
+|---|---:|---:|---|
+| IA169, Iowa (10 m) | 0.296 | 0.485 | 0.188 (0.050–0.427) |
+| NJ037, New Jersey (10 m) | 0.158 | 0.225 | 0.067 (0.028–0.150) |
+| FL001, Florida (10 m) | 0.507 | 0.575 | 0.068 (one held-out block, no interval) |
+| CA794, California (10 m) | 0.326 | 0.388 | 0.062 (0.035–0.129) |
+| CONUS (30 m) | 0.505 | 0.540 | 0.035 (0.027–0.042); LLP lower in 290 of 343 tiles |
+
+The price is accuracy on near-pure polygons: across CONUS 0.597 for LLP against 0.643 for the dominant model, 4.6
+points lower. The gain is smallest and the cost largest in the West: in the westernmost longitude band the difference
+is 0.015 (−0.002 to 0.030) and the loss 7.4 points. The paper reads this as better composition, not proven placement: placement was checked only for
+wetlands, against the National Wetlands Inventory.
+
 ## Reproducing the paper
 
 ![Study design](docs/img/study_area.png)
@@ -229,9 +249,10 @@ Definitions, windows and flow routing: [docs/method.md#3-covariates](docs/method
 | Legend and CONUS labels | `python scripts/conus_labels_v3.py` | needs `data/conus/components_*.parquet` (`get_conus_components.py`) and `data/conus/multi_landform/` (`get_multi_landforms.py`) |
 | Pilots | `bash scripts/run_v3_queue.sh` (first block) | 4 areas × 3 seeds × {LLP, dominant} |
 | DSMART | `TAG=v3 PCT=mu_group_pct_v3.csv bash scripts/run_dsmart.sh "IA169 NJ037 FL001 CA794" "0 1 2"` | CPU |
-| CONUS | `ITERS=60000 RUNS=runs60k_v3 PCT=data/conus/mu_group_pct_v3_conus.csv bash scripts/run_conus.sh` | set `GEOMORPH_DATA` to a disk with ≈ 800 GB free (tiles 640 GB, DEM 50 GB, runs 90 GB) |
+| CONUS | `ITERS=60000 RUNS=runs60k_v3w OUT=results/conus60k_v3w PCT=data/conus/mu_group_pct_v3_conus.csv bash scripts/run_conus.sh` | set `GEOMORPH_DATA` to a disk with ≈ 800 GB free (tiles 640 GB, DEM 50 GB, runs 90 GB) |
 | Method comparison | `TAG=v3 PCT=mu_group_pct_v3.csv bash scripts/run_methods.sh "IA169 NJ037 FL001 CA794" "0 1 2"` | |
 | Placement check | `get_nwi.py` → `rasterize_nwi.py` → `validate_nwi.py v3 results/nwi_v3.csv` | NWI through the USFWS map service |
+| Statistics | `methods_bootstrap.py`, `conus_tile_stats.py`, `validate_nwi_within.py` | block and tile bootstraps, placement inside polygons |
 | Figures | `fig_*.py`, `graphical_abstract.py` | one script per figure |
 
 Step-by-step instructions, expected files and run times: [docs/reproduce.md](docs/reproduce.md).
@@ -246,7 +267,7 @@ Step-by-step instructions, expected files and run times: [docs/reproduce.md](doc
 | `probabilities/<tile>.tif` | per gNATSGO tile (357), 17 bands uint8: 16 group probabilities × 250 in code order (255 = no data), then the most probable code (1–16, 0 = no data) |
 | `legend.csv` | code, group, description, colour |
 
-Four groups (KARST, MASS, PLAIN, VOLC) were essentially not learned (F1 ≤ 0.011 on held-out pure polygons); their
+Four groups (KARST, MASS, PLAIN, VOLC) were essentially not learned (F1 ≤ 0.006 on held-out near-pure polygons); their
 bands are released for completeness but should not be used as maps. Details: [docs/data_products.md](docs/data_products.md).
 
 ## Tests and coverage
@@ -279,7 +300,8 @@ landform-llp/
 │   ├── dsmart.py           DSMART baseline
 │   ├── evaluate.py         held-out metrics
 │   ├── conus_*.py, train_conus.py, predict_conus.py, eval_conus.py    CONUS pipeline
-│   ├── get_nwi.py, rasterize_nwi.py, validate_nwi.py                   NWI placement check
+│   ├── get_nwi.py, rasterize_nwi.py, validate_nwi.py(_within)          NWI placement check
+│   ├── methods_bootstrap.py, conus_tile_stats.py, review_diagnostics.py  statistics, bootstrap intervals
 │   ├── fig_*.py, graphical_abstract.py                                 paper figures
 │   └── run_*.sh            batch drivers
 ├── examples/synthetic/   synthetic survey area, end-to-end demo, report and concept figure

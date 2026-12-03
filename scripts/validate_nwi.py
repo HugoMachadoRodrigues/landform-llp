@@ -37,7 +37,7 @@ for A in pilots:
     base = y.mean()
     print(A, f"{m.sum()} px in {sel.sum()} held-out polygons listing WET as minor group; NWI wetland share {base:.3f}", flush=True)
     scores = {}
-    for meth in ["llp", "dominant", "dsmart"]:
+    for meth in ["llp", "dominant", "dsmart", "soft", "llp_noent", "llp_l1"]:
         for s in range(3):
             run = Path(f"runs/{A}_{tag}_{meth}_s{s}")
             if not (run / "prob.tif").exists(): continue

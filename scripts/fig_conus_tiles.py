@@ -2,7 +2,7 @@
 
 usage: fig_conus_tiles.py OUT_DIR
   study_area.*  (a) CONUS tiles coloured by the share of held-out labelled area in mixed map units, pilot locations;
-                (b-e) the four pilots: SSURGO dominant group (v2) over relief, held-out 5 km blocks outlined.
+                (b-e) the four pilots: SSURGO dominant group (v3) over relief, held-out 5 km blocks outlined.
   tile_gain.*   LLP minus dominant, per tile: (a) mixed-polygon composition error, (b) pure-polygon accuracy.
 """
 import json, os, sys
@@ -16,8 +16,8 @@ from matplotlib.colors import LinearSegmentedColormap, ListedColormap, BoundaryN
 from matplotlib.patches import Rectangle, Patch
 
 out = Path(sys.argv[1]); out.mkdir(parents=True, exist_ok=True)
-QL = Path(os.environ.get("GEOMORPH_DATA", Path.home() / "GeomorphData")) / "conus" / os.environ.get("CONUS_QUICKLOOK", "conus_landform_class_quicklook_60k.tif")
-R = Path(os.environ.get("CONUS_RESULTS", "results/conus60k"))   # folder with eval_tiles_{llp,dominant}.csv and meta_llp.json
+QL = Path(os.environ.get("GEOMORPH_DATA", Path.home() / "GeomorphData")) / "conus" / os.environ.get("CONUS_QUICKLOOK", "conus_landform_class_quicklook_60k_v3w.tif")
+R = Path(os.environ.get("CONUS_RESULTS", "results/conus60k_v3w"))   # folder with eval_tiles_{llp,dominant}.csv and meta_llp.json
 INK, INK2, LAND = "#1d1d1b", "#5f5d57", "#e9e7e2"
 plt.rcParams.update({"font.family": "sans-serif", "font.sans-serif": ["Helvetica Neue", "Helvetica", "Arial"],
                      "font.size": 7, "pdf.fonttype": 42})
@@ -106,7 +106,7 @@ for k, (code, name, desc) in enumerate(PILOTS):
         B = s.read(1, out_shape=shp, resampling=Resampling.nearest).astype(int); res = s.res[0] * s.width / shp[1]
     with rasterio.open(A / "dem10.tif") as s:
         Z = s.read(1, out_shape=shp, resampling=Resampling.average).astype(float)
-    pct = pd.read_csv(A / "mu_group_pct_v2.csv", index_col="mukey"); bags = pd.read_csv(A / "bags.csv")
+    pct = pd.read_csv(A / "mu_group_pct_v3.csv", index_col="mukey"); bags = pd.read_csv(A / "bags.csv")
     groups = [c for c in pct.columns if c != "UNK"]
     dom = pct[groups].idxmax(axis=1).where(pct[groups].sum(axis=1) > 0)
     lut = np.full(B.max() + 1, "", dtype=object); lut[bags.bag.values] = dom.reindex(bags.mukey).fillna("").values
@@ -121,7 +121,7 @@ for k, (code, name, desc) in enumerate(PILOTS):
     a.imshow(img, interpolation="nearest"); a.set_xticks([]); a.set_yticks([])
     for sp in a.spines.values(): sp.set_visible(False)
     # held-out 5 km blocks (same split as training, split seed 0)
-    meta = json.load(open(f"runs/{code}_v2_llp_s0/meta.json")); tb = meta["test_blocks"]
+    meta = json.load(open(f"runs/{code}_v3_llp_s0/meta.json")); tb = meta["test_blocks"]
     with rasterio.open(A / "bags.tif") as s: H0, W0 = s.height, s.width
     bpx = int(5000 / 10); nbx = W0 // bpx + 1
     for t in tb:

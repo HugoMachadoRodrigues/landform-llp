@@ -11,13 +11,22 @@ done
 NT=$(find $T -name meta.json | wc -l); echo "$(date +%H:%M) tiles done: $NT / $(grep -c . $C/tile_ids.txt)"
 [ $NT -lt 340 ] && { echo "too many tile failures, stopping"; exit 1; }
 for m in llp dominant; do
-  [ -f $R/$m/model.pt ] && [ -f $R/$m/loss.csv ] || { echo "$(date +%H:%M) train $m"; $PY -W ignore scripts/train_conus.py $T $m $R/$m --iters $ITERS --pct ${PCT:-data/conus/mu_group_pct_v2_conus.csv} > $R/$m.log 2>&1 || echo "FAILED train $m"; }
+  [ -f $R/$m/model.pt ] && [ -f $R/$m/loss.csv ] || for try in 1 2 3 4 5; do  # retries resume from ckpt.pt after GPU (MPS) errors
+    echo "$(date +%H:%M) train $m (attempt $try)"
+    $PY -W ignore scripts/train_conus.py $T $m $R/$m --iters $ITERS --pct ${PCT:-data/conus/mu_group_pct_v2_conus.csv} >> $R/$m.log 2>&1 && break
+    echo "$(date +%H:%M) FAILED train $m (attempt $try)"; sleep 60
+  done
+  # never evaluate an unfinished model (loss.csv is written only at the last iteration)
+  [ -f $R/$m/loss.csv ] || { echo "$(date +%H:%M) STOP: $m did not finish training"; exit 1; }
 done
+retry() { for k in 1 2 3 4 5; do "${@:2}" && return 0; echo "$(date +%H:%M) $1 attempt $k did not finish"; sleep 60; done; echo "STOP: $1"; return 1; }
 echo "$(date +%H:%M) predict"
-$PY -W ignore scripts/predict_conus.py $T $R/llp > $R/predict_llp.log 2>&1 || echo "FAILED predict llp"
-$PY -W ignore scripts/predict_conus.py $T $R/dominant --test_only > $R/predict_dominant.log 2>&1 || echo "FAILED predict dominant"
+pred_llp() { $PY -W ignore scripts/predict_conus.py $T $R/llp >> $R/predict_llp.log 2>&1; }
+pred_dom() { $PY -W ignore scripts/predict_conus.py $T $R/dominant --test_only >> $R/predict_dominant.log 2>&1; }
+retry "predict llp" pred_llp || exit 1
+retry "predict dominant" pred_dom || exit 1
 echo "$(date +%H:%M) evaluate"
-$PY -W ignore scripts/eval_conus.py $T $R/llp $R/dominant > $R/eval.txt 2>&1 || echo "FAILED eval"
+$PY -W ignore scripts/eval_conus.py $T $R/llp $R/dominant > $R/eval.txt 2>&1 || { echo "STOP: eval"; exit 1; }
 cp $R/eval.txt $OUT/; for m in llp dominant; do cp $R/$m/eval_conus.json $OUT/eval_conus_$m.json; cp $R/$m/eval_tiles.csv $OUT/eval_tiles_$m.csv; cp $R/$m/meta.json $OUT/meta_$m.json; done
 echo "$(date +%H:%M) mosaic"
 $PY scripts/conus_mask_class.py $T $R/llp 6 > $R/mask.log 2>&1 || echo "FAILED mask"  # land only: drop mukey 0 and water map units

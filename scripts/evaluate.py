@@ -54,4 +54,7 @@ for run in runs:
     sup = np.bincount(y, minlength=K)
     print(run.name, "per-class F1 on pure test polygons:", {classes[k]: round(per[k], 3) for k in range(K) if sup[k] > 0})
 df = pd.DataFrame(rows); print(df.round(4).to_string(index=False))
-df.to_csv(runs[0].parent / f"eval_{aoi.name}_v2_runs.csv" if all("_v2_" in r.name for r in runs) else runs[0].parent / f"eval_{aoi.name}_{'_'.join(r.name for r in runs)}.csv", index=False)
+lab = "_".join(r.name for r in runs)
+if all("_v2_" in r.name for r in runs): lab = "v2_runs"
+elif len(lab) > 180: lab = f"{len(runs)}runs_{runs[0].name}_to_{runs[-1].name}"  # file names are limited to 255 bytes
+df.to_csv(runs[0].parent / f"eval_{aoi.name}_{lab}.csv", index=False)

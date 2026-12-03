@@ -16,7 +16,7 @@ import matplotlib.pyplot as plt
 from matplotlib.patches import Rectangle
 
 src, dem_vrt, stem = sys.argv[1], sys.argv[2], Path(sys.argv[3])
-CC = json.load(open("results/conus60k/meta_llp.json"))["classes"]
+CC = json.load(open("results/conus60k_v3w/meta_llp.json"))["classes"]
 HEX = dict(zip(["COAST", "EOL", "FLU_FP", "FLU_TR", "GL_FLU", "GL_TILL", "KARST", "LAC", "MASS", "MTN", "PIED", "PLAIN", "TAB", "UPL", "VOLC", "WET"],
                ["#1f78b4", "#e6c86e", "#33a02c", "#66c2a5", "#a6cee3", "#b2df8a", "#c51b7d", "#6a3d9a", "#e31a1c", "#7f3b08",
                 "#fdae61", "#f6e8c3", "#bf812d", "#d9d9d9", "#000000", "#01665e"]))

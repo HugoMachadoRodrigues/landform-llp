@@ -32,7 +32,7 @@ python scripts/get_dem.py data/pilot/IA169/mupolygon.gpkg data/pilot/IA169/dem10
 python scripts/features.py data/pilot/IA169           # covariates.tif, bags.tif, bags.csv
 zsh scripts/run_v3_queue.sh                           # pilots, CA794 sensitivity, CONUS, method comparison (in order)
 TAG=v3 PCT=mu_group_pct_v3.csv zsh scripts/run_dsmart.sh "IA169 NJ037 FL001 CA794" "0 1 2"
-python scripts/review_diagnostics.py results/review_diagnostics_pilots.json   # evaluation sets, bag rule, block bootstrap
+TAG=v3 python scripts/review_diagnostics.py results/review_diagnostics_pilots.json   # evaluation sets, bag rule, block bootstrap
 ```
 
 Each run folder `runs/<AREA>_v3_<method>_s<seed>/` holds `model.pt`, `prob.tif` (K bands of probabilities),
@@ -42,11 +42,11 @@ Each run folder `runs/<AREA>_v3_<method>_s<seed>/` holds `model.pt`, `prob.tif` 
 
 ```bash
 export GEOMORPH_DATA=/path/with/800GB
-ITERS=60000 RUNS=runs60k_v3 OUT=results/conus60k_v3 TAG=_60k_v3 PCT=data/conus/mu_group_pct_v3_conus.csv zsh scripts/run_conus.sh
+ITERS=60000 RUNS=runs60k_v3w OUT=results/conus60k_v3w TAG=_60k_v3w PCT=data/conus/mu_group_pct_v3_conus.csv zsh scripts/run_conus.sh
 ```
 
 `run_conus.sh` builds the 357 tiles (`conus_tile.py`, gNATSGO from Planetary Computer, 3DEP 1 arc-second, 6 km
-buffer), trains LLP and dominant models, predicts (`predict_conus.py`, 512 px windows, 384 px stride), evaluates
+buffer), trains LLP and dominant models, predicts (`predict_conus.py`, windows of the training size, 256 px, with a 192 px stride), evaluates
 (`eval_conus.py`), masks water map units (`conus_mask_class.py`) and builds the COG mosaic and a 2 % quicklook.
 
 ## 4. Placement check
@@ -57,16 +57,27 @@ for A in IA169 NJ037 FL001; do
   python scripts/rasterize_nwi.py data/pilot/$A data/nwi/$A/nwi.geojson data/nwi/$A/nwi_10m.tif
 done
 python scripts/validate_nwi.py v3 results/nwi_v3.csv IA169 NJ037 FL001
+python scripts/validate_nwi_within.py v3 results/nwi_within_v3.csv IA169 NJ037 FL001   # placement inside each polygon
 ```
+
+## 4b. Statistics
+
+```bash
+TAG=v3 python scripts/methods_bootstrap.py results/methods_bootstrap_v3.csv     # every pilot method, block-bootstrap intervals
+python scripts/conus_tile_stats.py results/conus60k_v3w > results/conus60k_v3w/tile_stats.txt   # tiles, longitude bands
+```
+
+Runs made before the inference window was set to the training window (their `prob.tif` has no `infer_window` tag) can
+be re-predicted without retraining: `python scripts/repredict.py runs/*_v3_*`.
 
 ## 5. Figures
 
 | Figure | Script |
 |---|---|
 | covariates | `python scripts/fig_covariates.py data/pilot/NJ037 2400 1840 900 results/fig/fig_covariates` |
-| study area, per-tile gain | `CONUS_RESULTS=results/conus60k_v3 CONUS_QUICKLOOK=conus_landform_class_quicklook_60k_v3.tif python scripts/fig_conus_tiles.py results/fig` |
+| study area, per-tile gain | `python scripts/fig_conus_tiles.py results/fig` |
 | landform groups | `python scripts/fig_legend_groups.py results/fig/fig_landform_groups` |
 | pilot maps | `python scripts/fig_pilot_maps.py results/fig/fig_pilot_maps` |
-| F1 per group | `python scripts/fig_f1_per_group.py results/conus60k_v3 results/fig/fig_f1_per_group` |
-| CONUS map | `python scripts/fig_conus_map.py $GEOMORPH_DATA/conus/conus_landform_class_30m_60k_v3.tif $GEOMORPH_DATA/conus/dem30/dem30.vrt results/fig/fig_conus_map` |
+| F1 per group | `python scripts/fig_f1_per_group.py results/conus60k_v3w results/fig/fig_f1_per_group` |
+| CONUS map | `python scripts/fig_conus_map.py $GEOMORPH_DATA/conus/conus_landform_class_30m_60k_v3w.tif $GEOMORPH_DATA/conus/dem30/dem30.vrt results/fig/fig_conus_map` |
 | graphical abstract | `python scripts/graphical_abstract.py results/fig/graphical_abstract` |

@@ -5,8 +5,8 @@ authors:
   - family-names: Rodrigues
     given-names: Hugo
     affiliation: "Soil, Water, and Ecosystem Sciences Department, University of Florida"
-version: 1.0.0
-date-released: 2026-12-01
+version: 1.1.0
+date-released: 2026-12-03
 license: MIT
 keywords:
   - learning from label proportions

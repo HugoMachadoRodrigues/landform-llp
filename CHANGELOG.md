@@ -1,5 +1,18 @@
 # Changelog
 
+## 1.1.0
+
+- Inference uses windows of the training size (256 px, 192 px stride) in `train.py` and `predict_conus.py`. With the
+  former 512 px windows the networks responded to the position inside the window, which left a block pattern in the
+  CONUS map; the CONUS metrics change by less than 0.01. `prob.tif` records the window (`infer_window` tag) and
+  `repredict.py` redoes the inference of saved models made with another window.
+- Training state is saved every 250 (pilots) or 1000 (CONUS) iterations, so a run stopped by a GPU (MPS) error resumes
+  where it stopped; `run_conus.sh` and `run_methods.sh` retry unfinished steps and never evaluate an unfinished model.
+- Prediction and probability files are written under a temporary name and renamed when complete.
+- New statistics: `methods_bootstrap.py` (every pilot method, block-bootstrap intervals), `conus_tile_stats.py` (tiles
+  and longitude bands), `validate_nwi_within.py` (wetland placement inside each polygon).
+- Figures and documentation use the final CONUS run (`results/conus60k_v3w`).
+
 ## 1.0.0
 
 - Legend v3: components with several representative landform records are resolved through the `existsonfeat`

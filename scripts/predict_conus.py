@@ -2,7 +2,7 @@
 
 usage: predict_conus.py TILES_ROOT RUN_DIR [--test_only]
 Writes RUN_DIR/pred/TILE.tif: uint8 probabilities x 250 (one band per class) + band K+1 = argmax class (1..K, 0 = no data).
---test_only skips 512-px windows without held-out polygons (enough for evaluation of the baseline).
+--test_only skips windows without held-out polygons (enough for evaluation of the baseline).
 """
 import sys, json, time
 from pathlib import Path
@@ -20,7 +20,7 @@ model.load_state_dict(torch.load(run / "model.pt", map_location=dev)); model.eva
 MED = torch.tensor(meta["med"], dtype=torch.float32)[:, None, None]; IQR = torch.tensor(meta["iqr"], dtype=torch.float32)[:, None, None]
 _, mu_index, QM, WM = load_labels(A["pct"], A["min_known"]); split = Split(A["block_km"], A["test_frac"], A["split_seed"])
 od = run / "pred"; od.mkdir(exist_ok=True)
-T, S = 512, 384
+T = A["tile"]; S = 3 * T // 4  # same window as training: with 512 px the networks responded to the position inside the window
 win = torch.from_numpy(np.outer(np.hanning(T) + 1e-3, np.hanning(T) + 1e-3).astype("float32"))
 t0 = time.time()
 for n_t, m in enumerate(sorted(root.glob("*/meta.json"))):
@@ -47,9 +47,11 @@ for n_t, m in enumerate(sorted(root.glob("*/meta.json"))):
     pu8 = (prob * 250).round().clamp(0, 250).to(torch.uint8); pu8[:, nodata] = 255
     prof = dict(driver="GTiff", width=W, height=H, count=K + 1, dtype="uint8", crs="EPSG:5070",
                 transform=Affine(*tm["transform"]), compress="zstd", zstd_level=1, num_threads="all_cpus", tiled=True, blockxsize=512, blockysize=512, BIGTIFF="IF_SAFER")
-    with rasterio.open(f, "w", **prof) as dst:
+    tmp = f.with_suffix(".part")  # renamed when complete, so a crash never leaves a partial tile that a retry would skip
+    with rasterio.open(tmp, "w", **prof) as dst:
         dst.write(pu8.numpy(), list(range(1, K + 1))); dst.write(cls.numpy(), K + 1)
         for k, c in enumerate(classes, 1): dst.set_band_description(k, c)
         dst.set_band_description(K + 1, "class")
+    tmp.replace(f)
     print(f"{n_t} {d.name} {time.time()-t0:.0f}s", flush=True)
 print("done", time.time() - t0)

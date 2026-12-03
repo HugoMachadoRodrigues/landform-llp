@@ -48,7 +48,7 @@ p_wet = p[15]                                               # probability of dep
 
 ### Known limitations
 
-- KARST, MASS, PLAIN and VOLC were essentially not learned (F1 ≤ 0.011 on held-out near-pure polygons).
+- KARST, MASS, PLAIN and VOLC were essentially not learned (F1 ≤ 0.006 on held-out near-pure polygons).
 - Agreement is measured against SSURGO compositions, not field truth; placement inside polygons was checked only for
   wetlands, in three pilot areas, against the National Wetlands Inventory.
 - Calibration of the probabilities was not assessed; use them to rank and compare, not as observed frequencies.

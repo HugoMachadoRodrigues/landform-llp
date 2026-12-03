@@ -62,14 +62,14 @@ dom = Q.argmax(1)
 
 Xt = torch.from_numpy(X); Bt = torch.from_numpy(B)
 Qt = torch.from_numpy(Q).to(dev); Wt = torch.from_numpy(Wb).to(dev); Ct = torch.from_numpy(cnt.astype("float32")).to(dev)
-TRt = torch.from_numpy(train_bag).to(dev); Dt = torch.from_numpy(dom).to(dev)
+TRc = torch.from_numpy(train_bag); TRt = TRc.to(dev); Dt = torch.from_numpy(dom).to(dev)
 
 def sample_batch():
     T = a.tile; xs, bs = [], []
     while len(xs) < a.batch:
         i, j = rng.integers(0, H - T), rng.integers(0, W - T)
         b = Bt[i:i + T, j:j + T]
-        if (TRt.cpu()[b.flatten()].float().mean() < 0.3): continue   # need mostly train pixels
+        if (TRc[b.flatten()].float().mean() < 0.3): continue   # need mostly train pixels
         xs.append(Xt[:, i:i + T, j:j + T]); bs.append(b)
     x = torch.stack(xs).to(dev); b = torch.stack(bs).to(dev)
     if rng.random() < 0.5: x, b = x.flip(-1), b.flip(-1)
@@ -128,19 +128,31 @@ model = build(a.arch, len(names), len(classes)).to(dev)
 opt = torch.optim.AdamW(model.parameters(), lr=1e-3, weight_decay=1e-4)
 sched = torch.optim.lr_scheduler.OneCycleLR(opt, max_lr=1e-3, total_steps=a.iters, pct_start=0.1)
 lossf = {"dominant": dominant_loss, "soft": soft_loss}.get(a.mode, llp_loss)
-t0 = time.time(); log = []
-for it in range(1, a.iters + 1):
+t0 = time.time(); log = []; start = 1
+ck = out / "ckpt.pt"  # full training state every 250 iterations (with the sampling RNG), so a run killed by a GPU (MPS) error resumes
+if ck.exists():
+    st = torch.load(ck, map_location="cpu", weights_only=False)
+    model.load_state_dict(st["model"]); opt.load_state_dict(st["opt"]); sched.load_state_dict(st["sched"])
+    rng.bit_generator.state = st["rng"]; torch.set_rng_state(st["trng"]); start, log = st["it"] + 1, st["log"]; t0 -= st["elapsed"]
+    if dev.type == "mps" and st["mrng"] is not None: torch.mps.set_rng_state(st["mrng"])
+    print(f"resumed from iteration {st['it']}", flush=True)
+for it in range(start, a.iters + 1):
     x, b = sample_batch()
     loss = lossf(model(x), b)
     opt.zero_grad(); loss.backward(); opt.step(); sched.step()
     if it % 100 == 0:
         log.append((it, float(loss))); print(f"[{a.mode}] it {it} loss {float(loss):.4f} {time.time()-t0:.0f}s", flush=True)
+    if it % 250 == 0:
+        torch.save(dict(model=model.state_dict(), opt=opt.state_dict(), sched=sched.state_dict(), it=it, log=log, rng=rng.bit_generator.state,
+                        trng=torch.get_rng_state(), mrng=torch.mps.get_rng_state() if dev.type == "mps" else None, elapsed=time.time() - t0), out / "ckpt.tmp")
+        (out / "ckpt.tmp").replace(ck)
 torch.save(model.state_dict(), out / "model.pt")
 if os.environ.get("SKIP_PRED"): raise SystemExit(0)
 pd.DataFrame(log, columns=["iter", "loss"]).to_csv(out / "loss.csv", index=False)
 
 # ---------- inference (sliding window, overlap-averaged) ----------
-model.eval(); T = min(512, H, W); S = max(3 * T // 4, 1); K = len(classes)   # 512 px windows, 384 px stride (smaller areas: one window)
+# same window as training: with a larger window the networks respond to the position inside it (block pattern in the map)
+model.eval(); T, S = a.tile, 3 * a.tile // 4; K = len(classes)
 acc = np.zeros((K, H, W), "float32"); wsum = np.zeros((H, W), "float32")
 win = np.outer(np.hanning(T) + 1e-3, np.hanning(T) + 1e-3).astype("float32")
 with torch.no_grad():
@@ -151,7 +163,9 @@ with torch.no_grad():
 prob = acc / wsum
 with rasterio.open(aoi / "bags.tif") as s: prof = s.profile
 prof.update(count=K, dtype="float32", nodata=None, compress="deflate")
-with rasterio.open(out / "prob.tif", "w", **prof) as d:
-    d.write(prob)
+with rasterio.open(out / "prob.part", "w", **prof) as d:
+    d.write(prob); d.update_tags(infer_window=T, infer_stride=S)  # runs without this tag used 512/384
     for k, c in enumerate(classes, 1): d.set_band_description(k, c)
+(out / "prob.part").replace(out / "prob.tif")  # complete files only
+ck.unlink(missing_ok=True)
 print("done", time.time() - t0)

@@ -1,8 +1,8 @@
-"""Figure (print): the 17 genetic landform groups - share of described CONUS SSURGO area (v2, with v1 marked)
+"""Figure (print): the 17 genetic landform groups - share of described CONUS SSURGO area (v3, with v1 marked)
 and the number of SSURGO landform terms harmonized into each group.
 
 usage: fig_legend_groups.py OUT_STEM
-Reads data/legend/conus_group_area_v1_v2.csv and data/legend/landform_crosswalk.csv. Writes OUT_STEM.{pdf,tiff,png}.
+Reads data/legend/conus_group_area.csv and data/legend/landform_crosswalk.csv. Writes OUT_STEM.{pdf,tiff,png}.
 """
 import sys
 from pathlib import Path
@@ -14,7 +14,7 @@ from matplotlib.patches import Rectangle
 from matplotlib.lines import Line2D
 
 stem = Path(sys.argv[1])
-area = pd.read_csv("data/legend/conus_group_area_v1_v2.csv", index_col=0)
+area = pd.read_csv("data/legend/conus_group_area.csv", index_col=0)
 terms = pd.read_csv("data/legend/landform_crosswalk.csv").groupby("group").landform_term.nunique()
 assert terms.sum() == 394
 
@@ -28,7 +28,7 @@ NAME = {"FLU_FP": "Floodplains and drainageways", "FLU_TR": "Stream terraces", "
         "MTN": "Mountains", "UPL": "Erosional uplands", "TAB": "Tablelands and scarps", "VOLC": "Volcanic",
         "MASS": "Mass movement", "PLAIN": "Plains (undifferentiated)",
         "OTHER": "Unmatched and anthropogenic", "UNK": "No landform described"}
-groups = list(area.drop(["UNK", "OTHER"]).sort_values("v2", ascending=False).index) + ["OTHER", "UNK"]
+groups = list(area.drop(["UNK", "OTHER"]).sort_values("v3", ascending=False).index) + ["OTHER", "UNK"]
 y = {g: i + (0.6 if g in ("OTHER", "UNK") else 0) for i, g in enumerate(groups)}   # small gap before the two residual rows
 
 INK, INK2, GRID, EDGE = "#1d1d1b", "#5f5d57", "#e4e3df", "#9a978f"
@@ -38,7 +38,7 @@ fig, (a, b) = plt.subplots(1, 2, figsize=(190 / 25.4, 98 / 25.4), sharey=True,
                            gridspec_kw={"width_ratios": [2.3, 1], "wspace": 0.08})
 H = 0.68
 for g in groups:
-    v1, v2 = area.loc[g, "v1"], area.loc[g, "v2"]; yy = y[g]
+    v1, v2 = area.loc[g, "v1"], area.loc[g, "v3"]; yy = y[g]
     light = g in ("UPL", "PLAIN", "UNK", "OTHER")
     a.barh(yy, v2, height=H, color=HEX[g], edgecolor=EDGE if light else "none", linewidth=0.5,
            hatch="////" if g == "UNK" else None)
@@ -65,7 +65,7 @@ for ax in (a, b):
     ax.spines["bottom"].set_color(INK2); ax.tick_params(axis="x", colors=INK2, width=0.6); ax.tick_params(axis="y", length=0)
 fig.text(0.008, 0.965, "a", transform=fig.transFigure, fontsize=10, fontweight="bold", ha="right", color=INK)
 b.text(-0.04, 1.04, "b", transform=b.transAxes, fontsize=10, fontweight="bold", ha="right", color=INK)
-key = [Rectangle((0, 0), 1, 1, fc="#8c8a83", ec="none", label="v2, landscape-aware (used)"),
+key = [Rectangle((0, 0), 1, 1, fc="#8c8a83", ec="none", label="v3, hierarchy and landscape rules (used)"),
        Line2D([], [], color=INK, ls="none", marker="|", markersize=8, markeredgewidth=1.1, label="v1, landform term only")]
 a.legend(handles=key, loc="lower right", frameon=False, fontsize=7, handlelength=1.2)
 fig.subplots_adjust(left=0.27, right=0.985, top=0.94, bottom=0.11)
