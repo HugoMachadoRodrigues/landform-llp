@@ -2,7 +2,9 @@
 
 ## CONUS landform map (Zenodo)
 
-Dataset DOI: [10.5281/zenodo.24791167](https://doi.org/10.5281/zenodo.24791167) (version 1.0.0, CC BY 4.0). The
+Dataset DOI: [10.5281/zenodo.24797143](https://doi.org/10.5281/zenodo.24797143) (version 1.1.0, CC BY 4.0; all versions:
+[10.5281/zenodo.24791166](https://doi.org/10.5281/zenodo.24791166)). Version 1.1.0 adds the probability tiles; the map is
+identical to version 1.0.0 ([10.5281/zenodo.24791167](https://doi.org/10.5281/zenodo.24791167)). The
 GeoTIFF carries an embedded colour table; QGIS and ArcGIS styles are included.
 
 | Item | Value |
@@ -32,7 +34,10 @@ Colours used in the paper: [legend.md](legend.md).
 
 ### `probabilities/<tile>.tif`
 
-Planned for a later version of the Zenodo record (about 55 GB, above the default per-record quota).
+Since version 1.1.0, in four uncompressed zip archives by region: `probabilities_east.zip` (81 tiles, 12.1 GB),
+`probabilities_interior.zip` (90, 18.9 GB), `probabilities_midsouth.zip` (101, 18.1 GB) and `probabilities_west.zip`
+(85, 15.5 GB). `probability_tile_index.geojson` gives the footprint of every tile and the archive that holds it, so a
+single region can be downloaded; each archive includes `probability_checksums.txt` (SHA-256 per tile).
 
 One file per gNATSGO tile (357 tiles of about 164 × 164 km), 17 bands, `uint8`:
 

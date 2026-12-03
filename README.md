@@ -156,7 +156,7 @@ python scripts/evaluate.py data/pilot/IA169 runs/IA169_llp_s0 runs/IA169_dominan
 
 Other supervision and networks: `train.py AOI {llp,llp_noent,llp_l1,soft,dominant} OUT --arch {unet_r18,unet_r34,deeplabv3p_r18,segformer_b0}`.
 
-**Read the CONUS map** (Zenodo, [10.5281/zenodo.24791167](https://doi.org/10.5281/zenodo.24791167)):
+**Read the CONUS map** (Zenodo, [10.5281/zenodo.24797143](https://doi.org/10.5281/zenodo.24797143)):
 
 ```python
 import rasterio, numpy as np
@@ -260,15 +260,15 @@ Step-by-step instructions, expected files and run times: [docs/reproduce.md](doc
 
 ## The CONUS map product
 
-Archived on Zenodo as a dataset of its own: [10.5281/zenodo.24791167](https://doi.org/10.5281/zenodo.24791167)
-(version 1.0.0, CC BY 4.0).
+Archived on Zenodo as a dataset of its own: [10.5281/zenodo.24797143](https://doi.org/10.5281/zenodo.24797143)
+(version 1.1.0, CC BY 4.0; all versions: [10.5281/zenodo.24791166](https://doi.org/10.5281/zenodo.24791166)).
 
 ![CONUS map](docs/img/conus_map.png)
 
 | File | Content |
 |---|---|
 | `conus_landform_class_30m.tif` | Cloud-optimised GeoTIFF, EPSG:5070, 30 m, uint8: most probable group (codes above), 0 = no data or water map unit |
-| `probabilities/<tile>.tif` | per gNATSGO tile (357), 17 bands uint8: 16 group probabilities × 250 in code order (255 = no data), then the most probable code (1–16, 0 = no data). To be added in a later version of the Zenodo record |
+| `probabilities/<tile>.tif` | per gNATSGO tile (357), 17 bands uint8: 16 group probabilities × 250 in code order (255 = no data), then the most probable code (1–16, 0 = no data). In four zip archives by region (`probabilities_{east,interior,midsouth,west}.zip`, 66 GB in all), located by `probability_tile_index.geojson` |
 | `legend.csv` | code, group, description, colour, area shares, held-out F1 |
 | `style_*.qml`, `style_*.clr` | QGIS and ArcGIS colour styles |
 | `accuracy_*` | held-out evaluation tables and the training configuration |
