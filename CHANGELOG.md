@@ -1,5 +1,19 @@
 # Changelog
 
+## 1.1.1
+
+Evaluation fixes from a pre-submission review; models, predictions and the CONUS map are unchanged.
+
+- The prior baseline is the area-weighted mean composition of the training polygons (`evaluate.py`, `eval_conus.py`);
+  the held-out mean is still reported for reference.
+- `eval_conus.py` reads the most probable group from the published class band (band 17) and reports the soft TVD on
+  mixed polygons; `conus_tile_stats.py` gives it a paired tile-bootstrap interval. Across CONUS the mean probabilities
+  of LLP do not beat the dominant model on mixed polygons (0.513 against 0.510; difference −0.003, −0.008 to 0.001).
+- `methods_bootstrap.py` compares the L1 loss with LLP without entropy, which shares its λ = 0.
+- `validate_nwi_within.py` divides the top-k hit rate by random placement within the same polygons,
+  Σ k_p f_p / Σ k_p (enrichments 1.3–2.5).
+- LLP is lower on mixed polygons in 291 of 343 CONUS tiles (290 when the class was taken from the rounded probabilities).
+
 ## 1.1.0
 
 - Inference uses windows of the training size (256 px, 192 px stride) in `train.py` and `predict_conus.py`. With the
