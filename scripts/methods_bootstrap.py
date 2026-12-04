@@ -11,7 +11,8 @@ import numpy as np, pandas as pd, rasterio
 TAG = os.environ.get("TAG", "v3")
 METHODS = ["llp", "dominant", "soft", "llp_noent", "llp_l1", "llp-dlv3p", "dominant-dlv3p", "llp-segf", "dominant-segf", "dsmart"]
 PAIRS = [("dominant", "llp"), ("soft", "llp"), ("llp_noent", "llp"), ("llp_l1", "llp"), ("dsmart", "llp"),
-         ("dominant-dlv3p", "llp-dlv3p"), ("dominant-segf", "llp-segf"), ("llp-dlv3p", "llp"), ("llp-segf", "llp")]
+         ("dominant-dlv3p", "llp-dlv3p"), ("dominant-segf", "llp-segf"), ("llp-dlv3p", "llp"), ("llp-segf", "llp"),
+         ("llp_l1", "llp_noent")]  # loss form alone: both without the entropy term (lambda = 0)
 out = Path(sys.argv[1]); rng = np.random.default_rng(0); MIX = 0.15
 rows = []
 for A in ["IA169", "NJ037", "FL001", "CA794"]:

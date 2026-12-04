@@ -225,7 +225,7 @@ dominant-label U-Net. Intervals: 95 % bootstrap over held-out 5 km blocks (pilot
 | NJ037, New Jersey (10 m) | 0.158 | 0.225 | 0.067 (0.028–0.150) |
 | FL001, Florida (10 m) | 0.507 | 0.575 | 0.068 (one held-out block, no interval) |
 | CA794, California (10 m) | 0.326 | 0.388 | 0.062 (0.035–0.129) |
-| CONUS (30 m) | 0.505 | 0.540 | 0.035 (0.027–0.042); LLP lower in 290 of 343 tiles |
+| CONUS (30 m) | 0.505 | 0.540 | 0.035 (0.027–0.042); LLP lower in 291 of 343 tiles |
 
 The price is accuracy on near-pure polygons: across CONUS 0.597 for LLP against 0.643 for the dominant model, 4.6
 points lower. The gain is smallest and the cost largest in the West: in the westernmost longitude band the difference

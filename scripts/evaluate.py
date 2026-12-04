@@ -36,8 +36,9 @@ for run in runs:
     tb = np.nonzero(cnt > 0)[0]
     tvd_soft = 0.5 * np.abs(soft[tb] - Q[tb]).sum(1); tvd_hard = 0.5 * np.abs(hardp[tb] - Q[tb]).sum(1)
     w = cnt[tb]
-    # prior baseline: test-area mean composition for every polygon
-    prior = (Q[tb] * w[:, None]).sum(0) / w.sum(); tvd_prior = 0.5 * np.abs(prior[None] - Q[tb]).sum(1)
+    # prior baseline: area-weighted mean composition of the training polygons (w >= 0.5), predicted for every test polygon
+    n_all = np.bincount(B.ravel(), minlength=nb).astype(float); tr = ~test & (KF >= 0.5) & (n_all > 0); tr[0] = False
+    prior = (Q[tr] * n_all[tr, None]).sum(0) / n_all[tr].sum(); tvd_prior = 0.5 * np.abs(prior[None] - Q[tb]).sum(1)
     pure = (Q.max(1) >= PURE) & (KF >= PURE)
     pm = pure[b]; y = Q.argmax(1)[b][pm]; yh = hard[pm]
     allowed = (Q[b][pm] > 0); pc = np.where(allowed, p[pm], -1).argmax(1)
@@ -49,7 +50,7 @@ for run in runs:
         constrained_acc=accuracy_score(y, pc),
         tvd_soft=np.average(tvd_soft, weights=w), tvd_hard=np.average(tvd_hard, weights=w),
         tvd_prior=np.average(tvd_prior, weights=w),
-        tvd_hard_multi=np.average(tvd_hard[mt], weights=w[mt]), tvd_prior_multi=np.average(tvd_prior[mt], weights=w[mt])))
+        tvd_hard_multi=np.average(tvd_hard[mt], weights=w[mt]), tvd_soft_multi=np.average(tvd_soft[mt], weights=w[mt]), tvd_prior_multi=np.average(tvd_prior[mt], weights=w[mt])))
     per = f1_score(y, yh, average=None, labels=range(K), zero_division=0)
     sup = np.bincount(y, minlength=K)
     print(run.name, "per-class F1 on pure test polygons:", {classes[k]: round(per[k], 3) for k in range(K) if sup[k] > 0})

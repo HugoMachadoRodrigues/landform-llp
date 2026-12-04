@@ -8,15 +8,17 @@ validate_nwi.py pools pixels of all selected polygons, so its AUC mixes two skil
   - auc_within : per-polygon AUC of P(WET) for NWI wetland pixels, averaged over polygons weighted by pixel count;
   - topk_hit   : in each polygon, the k = round(q_WET * n) pixels with the highest P(WET), i.e. each model places
                  exactly the wetland area the survey states; the share of those pixels that NWI maps as wetland;
-  - topk_enrichment : topk_hit divided by the NWI wetland share of the same polygons (1 = random placement).
-Paired LLP - dominant (and LLP - DSMART) differences get a 95% interval from a bootstrap over held-out 5 km blocks.
+  - topk_enrichment : topk_hit divided by the hit rate of random placement within the same polygons, sum_p k_p f_p / sum_p k_p,
+                      where f_p is the NWI wetland share of polygon p (1 = random placement within polygons).
+Paired LLP - dominant (and LLP - DSMART) differences get a 95% interval from a bootstrap over held-out 5 km blocks;
+LLP with the L1 loss is also compared with LLP without entropy, which shares its lambda = 0 (separate random stream).
 """
 import json, sys
 from pathlib import Path
 import numpy as np, pandas as pd, rasterio
 
 tag, out = sys.argv[1], Path(sys.argv[2]); pilots = sys.argv[3:] or ["IA169", "NJ037", "FL001"]
-rng = np.random.default_rng(0); rows, boot = [], []
+rng = np.random.default_rng(0); rng2 = np.random.default_rng(1); rows, boot = [], []
 
 
 def per_polygon(poly, y, score, qw):
@@ -28,7 +30,7 @@ def per_polygon(poly, y, score, qw):
     auc = (df[df.y == 1].groupby("p").r.sum() - n1 * (n1 + 1) / 2) / (n1 * n0)
     k = np.maximum(np.round(qw[n.index.values] * n), 1)
     hit = df[df.o <= k.reindex(df.p).values].groupby("p").y.sum()
-    return pd.DataFrame({"n": n, "n1": n1, "auc": auc, "k": k, "hit": hit.reindex(n.index).fillna(0)})
+    return pd.DataFrame({"n": n, "n1": n1, "auc": auc, "k": k, "hit": hit.reindex(n.index).fillna(0), "chance": k * n1 / n})
 
 
 for A in pilots:
@@ -63,24 +65,25 @@ for A in pilots:
             if not (run / "prob.tif").exists(): continue
             with rasterio.open(run / "prob.tif") as src: pw = src.read(kw + 1)[m][keep]
             t = per_polygon(poly, y, pw, qw); per[(meth, s)] = t
-            hit = t.hit.sum() / t.k.sum()
+            hit = t.hit.sum() / t.k.sum(); chance = t.chance.sum() / t.k.sum()
             rows.append(dict(pilot=A, method=meth, seed=s, n_poly=len(t), n_px=int(t.n.sum()), nwi_share=base,
-                             auc_within=np.average(t.auc, weights=t.n), topk_hit=hit, topk_enrichment=hit / base))
+                             auc_within=np.average(t.auc, weights=t.n), topk_hit=hit, topk_chance=chance, topk_enrichment=hit / chance,
+                             topk_enrichment_pooled_share=hit / base))
     # block bootstrap of paired differences (seeds averaged within polygon)
     def mean_over_seeds(meth):
         ts = [per[(meth, s)] for s in range(3) if (meth, s) in per]
-        return pd.concat(ts).groupby(level=0)[["n", "auc", "k", "hit"]].mean() if ts else None
-    L = mean_over_seeds("llp")
-    for other in ["dominant", "dsmart", "soft", "llp_noent", "llp_l1"]:
-        O = mean_over_seeds(other)
+        return pd.concat(ts).groupby(level=0)[["n", "auc", "k", "hit", "chance"]].mean() if ts else None
+    for ref, other in [("llp", o) for o in ["dominant", "dsmart", "soft", "llp_noent", "llp_l1"]] + [("llp_l1", "llp_noent")]:
+        L, O = mean_over_seeds(ref), mean_over_seeds(other)
         if L is None or O is None: continue
+        rg = rng if ref == "llp" else rng2
         d = pd.DataFrame({"blk": blk_of[L.index.values], "n": L.n, "k": L.k,
                           "dauc": (L.auc - O.auc) * L.n, "dhit": L.hit - O.hit}).groupby("blk").sum()
         stat = lambda x: (x.dauc.sum() / x.n.sum(), x.dhit.sum() / x.k.sum())
-        est = stat(d); bs = np.array([stat(d.sample(len(d), replace=True, random_state=int(rng.integers(1 << 30)))) for _ in range(2000)])
-        boot.append(dict(pilot=A, comparison=f"llp-{other}", n_blocks=len(d),
+        est = stat(d); bs = np.array([stat(d.sample(len(d), replace=True, random_state=int(rg.integers(1 << 30)))) for _ in range(2000)])
+        boot.append(dict(pilot=A, comparison=f"{ref}-{other}", n_blocks=len(d),
                          auc_within_diff=est[0], auc_lo=np.quantile(bs[:, 0], 0.025), auc_hi=np.quantile(bs[:, 0], 0.975),
                          topk_hit_diff=est[1], hit_lo=np.quantile(bs[:, 1], 0.025), hit_hi=np.quantile(bs[:, 1], 0.975)))
 df = pd.DataFrame(rows); df.to_csv(out, index=False)
-print(df.groupby(["pilot", "method"])[["n_poly", "auc_within", "topk_hit", "topk_enrichment"]].mean().round(3).to_string())
+print(df.groupby(["pilot", "method"])[["n_poly", "auc_within", "topk_hit", "topk_chance", "topk_enrichment", "topk_enrichment_pooled_share"]].mean().round(3).to_string())
 bt = pd.DataFrame(boot); bt.to_csv(out.with_name(out.stem + "_diff.csv"), index=False); print(bt.round(3).to_string(index=False))

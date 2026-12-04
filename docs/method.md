@@ -184,7 +184,7 @@ is in neither.
 | composition error (TVD) $\tfrac12\sum_k\lvert q_{bk}-\hat q_{bk}\rvert$ | how far the predicted shares in a polygon are from the survey's shares | where the landforms are inside the polygon: any permutation of pixels gives the same TVD |
 | near-pure accuracy and macro F1 | agreement with the dominant group of near-pure polygons | correctness of minor inclusions inside those polygons |
 | constrained accuracy | accuracy after restricting each pixel's prediction to the groups its map unit lists | the free map: when a unit lists one group it is correct by construction |
-| prior baseline | TVD of predicting one mean composition everywhere | — (computed from the held-out area, so it is a test-informed reference) |
+| prior baseline | TVD of predicting one mean composition everywhere | — (area-weighted mean composition of the training polygons; the held-out mean is also reported for reference) |
 
 ## 7. Independent placement check (NWI)
 
