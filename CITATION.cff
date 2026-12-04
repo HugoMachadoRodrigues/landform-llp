@@ -6,8 +6,11 @@ authors:
     given-names: Hugo
     affiliation: "Soil, Water, and Ecosystem Sciences Department, University of Florida"
 version: 1.1.1
-doi: 10.5281/zenodo.24788860
+doi: 10.5281/zenodo.24807795
 identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24807795
+    description: "Version 1.1.1"
   - type: doi
     value: 10.5281/zenodo.24788860
     description: "All versions (concept DOI)"

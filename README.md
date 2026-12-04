@@ -332,6 +332,6 @@ Code: MIT ([LICENSE](LICENSE)). Derived data and map: CC BY 4.0 ([DATA_LICENSE.m
 Please cite the paper and this software ([CITATION.cff](CITATION.cff)):
 
 > Rodrigues, H. (2026). *landform-llp: genetic landform mapping from soil-survey map-unit composition with learning
-> from label proportions* (version 1.1.1) [software]. Zenodo. https://doi.org/10.5281/zenodo.24788860
+> from label proportions* (version 1.1.1) [software]. Zenodo. https://doi.org/10.5281/zenodo.24807795
 
 The concept DOI [10.5281/zenodo.24788860](https://doi.org/10.5281/zenodo.24788860) always resolves to the latest version.
