@@ -7,7 +7,7 @@
 ![License: MIT](https://img.shields.io/badge/code-MIT-green)
 ![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey)
 ![Tests](https://img.shields.io/badge/tests-unittest%20%7C%20pytest-blue)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24788861.svg)](https://doi.org/10.5281/zenodo.24788861)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24788860.svg)](https://doi.org/10.5281/zenodo.24788860)
 
 Soil surveys describe landforms almost everywhere in the conterminous United States (CONUS), but only as **mixtures**: a
 SSURGO map unit says that a polygon is, for example, *75 % till plain and 25 % depressions*, never *where* the
