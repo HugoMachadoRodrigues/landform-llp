@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- `fig_confusion.py` draws the row-normalized confusion matrix of the CONUS LLP model on near-pure held-out polygons,
+  from the `confusion_pure.npy` that `eval_conus.py` already writes.
+
 ## 1.1.1
 
 Evaluation fixes from a pre-submission review; models, predictions and the CONUS map are unchanged.

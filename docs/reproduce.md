@@ -79,5 +79,6 @@ be re-predicted without retraining: `python scripts/repredict.py runs/*_v3_*`.
 | landform groups | `python scripts/fig_legend_groups.py results/fig/fig_landform_groups` |
 | pilot maps | `python scripts/fig_pilot_maps.py results/fig/fig_pilot_maps` |
 | F1 per group | `python scripts/fig_f1_per_group.py results/conus60k_v3w results/fig/fig_f1_per_group` |
+| confusion matrix | `python scripts/fig_confusion.py $GEOMORPH_DATA/conus/runs60k_v3w/llp results/fig/fig_confusion` |
 | CONUS map | `python scripts/fig_conus_map.py $GEOMORPH_DATA/conus/conus_landform_class_30m_60k_v3w.tif $GEOMORPH_DATA/conus/dem30/dem30.vrt results/fig/fig_conus_map` |
 | graphical abstract | `python scripts/graphical_abstract.py results/fig/graphical_abstract` |
