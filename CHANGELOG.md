@@ -1,9 +1,12 @@
 # Changelog
 
-## Unreleased
+## 1.1.2
+
+Models, predictions, metrics and the CONUS map are unchanged.
 
 - `fig_confusion.py` draws the row-normalized confusion matrix of the CONUS LLP model on near-pure held-out polygons,
   from the `confusion_pure.npy` that `eval_conus.py` already writes.
+- The graphical abstract gives the tile count reported since 1.1.1 (291 of 343; it still showed 290).
 
 ## 1.1.1
 

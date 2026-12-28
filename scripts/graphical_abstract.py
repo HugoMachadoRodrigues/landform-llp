@@ -156,7 +156,7 @@ sy = my + mh + 44
 s += [f'<line x1="{mx}" y1="{sy - 26}" x2="{mx + mw}" y2="{sy - 26}" stroke="{RULE}" stroke-width="1"/>',
       txt(mx, sy + 10, "0.505", 30, INK, 600), txt(mx + 88, sy + 10, "vs 0.540", 18, INK2),
       txt(mx, sy + 34, "composition error on mixed polygons,", 14), txt(mx, sy + 52, "LLP vs dominant (lower is better)", 14),
-      txt(mx + 270, sy + 10, "290", 30, INK, 600), txt(mx + 325, sy + 10, "of 343", 18, INK2),
+      txt(mx + 270, sy + 10, "291", 30, INK, 600), txt(mx + 325, sy + 10, "of 343", 18, INK2),
       txt(mx + 270, sy + 34, "held-out tiles where", 14), txt(mx + 270, sy + 52, "LLP is better", 14)]
 # finding strip: what proportion labels teach, and what they do not
 fy = H - 58
