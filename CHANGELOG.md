@@ -1,6 +1,8 @@
 # Changelog
 
-## Unreleased
+## 1.1.4
+
+Models, predictions, metrics and the CONUS map are unchanged.
 
 - Scripts of the ten figures of the paper: new `fig_concept.py`, `fig_signature.py` (data from `terrain_signature.py`),
   `fig_transects.py` (data from `transects.py`), `fig_recognition.py`, `fig_regions.py` and `fig_wetlands.py`; shared style in
