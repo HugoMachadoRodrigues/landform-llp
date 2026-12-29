@@ -24,8 +24,8 @@ plt.rcParams.update({"font.family": "sans-serif", "font.sans-serif": ["Helvetica
 HEX = {"COAST": "#1f78b4", "EOL": "#e6c86e", "FLU_FP": "#33a02c", "FLU_TR": "#66c2a5", "GL_FLU": "#a6cee3",
        "GL_TILL": "#b2df8a", "KARST": "#c51b7d", "LAC": "#6a3d9a", "MASS": "#e31a1c", "MTN": "#7f3b08",
        "PIED": "#fdae61", "PLAIN": "#f6e8c3", "TAB": "#bf812d", "UPL": "#d9d9d9", "VOLC": "#000000", "WET": "#01665e"}
-NAME = {"FLU_FP": "Floodplains", "FLU_TR": "Stream terraces", "GL_TILL": "Till plains", "GL_FLU": "Outwash",
-        "EOL": "Eolian", "LAC": "Lacustrine", "COAST": "Coastal", "WET": "Depressions and wetlands", "KARST": "Karst",
+NAME = {"FLU_FP": "Floodplains", "FLU_TR": "Stream terraces", "GL_TILL": "Till and moraines", "GL_FLU": "Glaciofluvial",
+        "EOL": "Eolian", "LAC": "Lacustrine and playa", "COAST": "Coastal and marine", "WET": "Depressions and wetlands", "KARST": "Karst",
         "PIED": "Piedmonts", "MTN": "Mountains", "UPL": "Erosional uplands", "TAB": "Tablelands", "VOLC": "Volcanic",
         "MASS": "Mass movement", "PLAIN": "Plains"}
 def rgb(h): return np.array([int(h[i:i + 2], 16) / 255 for i in (1, 3, 5)])
@@ -72,10 +72,10 @@ PILOTS = [("IA169", "Story County, Iowa", "Des Moines Lobe till plain"), ("NJ037
           ("FL001", "Alachua County, Florida", "karstic coastal plain"), ("CA794", "Joshua Tree NP, California", "Mojave ranges and piedmonts")]
 
 # ---------- study area ----------
-Wmm, Hmm = 190, 172
+Wmm, Hmm = 190, 173
 fig = plt.figure(figsize=(Wmm / 25.4, Hmm / 25.4))
 mh = 112
-ax = fig.add_axes([0, 1 - (4 + mh * 0.95) / Hmm, 0.80, mh * 0.95 / Hmm])
+ax = fig.add_axes([0, 1 - (8 + 95.5) / Hmm, 0.80, 95.5 / Hmm])
 base(ax)
 blues = LinearSegmentedColormap.from_list("b", ["#dbe8f7", "#86b6ef", "#2a78d6", "#184f95", "#0d366b"])
 im = ax.imshow(tile_raster("share_multi"), extent=ext, cmap=blues, vmin=0, vmax=0.5, interpolation="nearest")
@@ -87,7 +87,7 @@ for k, (code, name, _) in enumerate(PILOTS):
     ax.plot(cx, cy, marker="o", ms=5.5, mfc="#eb6834", mec="white", mew=0.9)
     ax.annotate("bcde"[k], (cx, cy), xytext=(5, 4), textcoords="offset points", fontsize=8, fontweight="bold", color=INK)
 scalebar(ax)
-ax.text(0.0, 1.0, "a", transform=ax.transAxes, fontsize=10, fontweight="bold", va="top", color=INK)
+fig.text(0, 1 - 5 / Hmm, "a", fontsize=10, fontweight="bold", color=INK); fig.text(0.02, 1 - 5 / Hmm, "How much of the surveyed area lies in mixed map units, by map tile", fontsize=8.5, color=INK)
 cax = fig.add_axes([0.83, 1 - (4 + mh * 0.62) / Hmm, 0.018, mh * 0.42 / Hmm])
 cb = fig.colorbar(im, cax=cax); cb.outline.set_linewidth(0.3); cb.ax.tick_params(labelsize=6.5, length=2, width=0.4, colors=INK2)
 cb.set_ticks([0, 0.1, 0.2, 0.3, 0.4, 0.5]); cb.set_ticklabels(["0", "10", "20", "30", "40", "≥50"])
@@ -96,7 +96,7 @@ fig.text(0.83, 1 - (4 + mh * 0.70) / Hmm, "Tiles: 164 × 164 km;\n346 with held-
          color=INK2, va="top")
 
 # pilots
-pw, gap = 44.5, 3.0; py = mh - 4
+pw, gap = 44.5, 3.0; py = 103
 present = set()
 for k, (code, name, desc) in enumerate(PILOTS):
     A = Path(f"data/pilot/{code}")

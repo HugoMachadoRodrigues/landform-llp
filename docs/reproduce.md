@@ -83,13 +83,23 @@ be re-predicted without retraining: `python scripts/repredict.py runs/*_v3_*`.
 
 ## 5. Figures
 
+Figures of the paper. `figstyle.py` holds the shared colors, names and helpers.
+
 | Figure | Script |
 |---|---|
-| covariates | `python scripts/fig_covariates.py data/pilot/NJ037 2400 1840 900 results/fig/fig_covariates` |
-| study area, per-tile gain | `python scripts/fig_conus_tiles.py results/fig` |
-| landform groups | `python scripts/fig_legend_groups.py results/fig/fig_landform_groups` |
-| pilot maps | `python scripts/fig_pilot_maps.py results/fig/fig_pilot_maps` |
-| F1 per group | `python scripts/fig_f1_per_group.py results/conus60k_v3b results/fig/fig_f1_per_group` |
-| confusion matrix | `python scripts/fig_confusion.py $GEOMORPH_DATA/conus/runs60k_v3b/llp results/fig/fig_confusion` |
-| CONUS map | `python scripts/fig_conus_map.py $GEOMORPH_DATA/conus/conus_landform_class_30m_60k_v3b.tif $GEOMORPH_DATA/conus/dem30/dem30.vrt results/fig/fig_conus_map` |
+| 1, study areas | `python scripts/fig_conus_tiles.py results/fig` (`study_area.*`) |
+| 2, two ways of using a survey record | `python scripts/fig_concept.py results/fig/fig_concept` |
+| 3, terrain of the groups | `python scripts/terrain_signature.py data/conus/mu_group_pct_v3_conus.csv results/terrain_signature.npz`, then `python scripts/fig_signature.py results/terrain_signature.npz $GEOMORPH_DATA/conus/runs60k_v3b/llp results/fig/fig_signature` |
+| 4, CONUS map | `python scripts/fig_conus_map.py $GEOMORPH_DATA/conus/conus_landform_class_30m_60k_v3b.tif $GEOMORPH_DATA/conus/dem30/dem30.vrt results/fig/fig_conus_map` |
+| 5, transects | `python scripts/transects.py $GEOMORPH_DATA/conus/conus_landform_class_30m_60k_v3b.tif $GEOMORPH_DATA/conus/dem30/dem30.vrt results/transects.npz`, then `python scripts/fig_transects.py results/transects.npz results/fig/fig_transects` |
+| 6, confusion matrix | `python scripts/fig_confusion.py $GEOMORPH_DATA/conus/runs60k_v3b/llp results/fig/fig_confusion` |
+| 7, recognition of the groups | `python scripts/fig_recognition.py $GEOMORPH_DATA/conus/runs60k_v3b results/fig/fig_recognition` |
+| 8, tiles and longitude bands | `python scripts/fig_regions.py results/conus60k_v3b $GEOMORPH_DATA/conus/conus_landform_class_quicklook_60k_v3b.tif results/fig/fig_regions` |
+| 9, pilot maps | `python scripts/fig_pilot_maps.py results/fig/fig_pilot_maps` |
+| 10, amount and place of wetlands | `python scripts/fig_wetlands.py results/methods_bootstrap_v3.csv results/nwi_within_v3.csv results/fig/fig_wetlands` |
+| S1, landform groups | `python scripts/fig_legend_groups.py results/fig/fig_landform_groups` |
+| S2, covariates | `python scripts/fig_covariates.py data/pilot/NJ037 2400 1840 900 results/fig/fig_covariates` |
 | graphical abstract | `python scripts/graphical_abstract.py results/fig/graphical_abstract` |
+
+Not in the paper: `fig_f1_per_group.py` (F1 per group, `python scripts/fig_f1_per_group.py results/conus60k_v3b results/fig/fig_f1_per_group`)
+and the `tile_gain.*` output of `fig_conus_tiles.py`.

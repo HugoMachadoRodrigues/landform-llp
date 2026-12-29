@@ -256,7 +256,7 @@ wetlands, against the National Wetlands Inventory.
 | Method comparison | `TAG=v3 PCT=mu_group_pct_v3.csv bash scripts/run_methods.sh "IA169 NJ037 FL001 CA794" "0 1 2"` | |
 | Placement check | `get_nwi.py` → `rasterize_nwi.py` → `validate_nwi.py v3 results/nwi_v3.csv` | NWI through the USFWS map service |
 | Statistics | `methods_bootstrap.py`, `conus_tile_stats.py`, `validate_nwi_within.py` | block and tile bootstraps, placement inside polygons |
-| Figures | `fig_*.py`, `graphical_abstract.py` | one script per figure |
+| Figures | `fig_*.py`, `graphical_abstract.py` | one script per figure; `terrain_signature.py` and `transects.py` prepare the data of two of them |
 
 Step-by-step instructions, expected files and run times: [docs/reproduce.md](docs/reproduce.md).
 

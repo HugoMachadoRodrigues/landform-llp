@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Scripts of the ten figures of the paper: new `fig_concept.py`, `fig_signature.py` (data from `terrain_signature.py`),
+  `fig_transects.py` (data from `transects.py`), `fig_recognition.py`, `fig_regions.py` and `fig_wetlands.py`; shared style in
+  `figstyle.py`. `fig_conus_map.py` (six insets), `fig_conus_tiles.py`, `fig_confusion.py` and `fig_pilot_maps.py` updated.
 - Removed files the paper does not use: `run_all.sh`, `aggregate.py`, `conus_labels.py` (legend v2) and two images that no
   page shows.
 - `run_conus.sh` and `train_conus.py` use the legend v3 compositions by default.

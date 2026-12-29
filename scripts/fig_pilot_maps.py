@@ -21,8 +21,8 @@ stem = Path(sys.argv[1]); seed = int(sys.argv[2]) if len(sys.argv) > 2 else 0
 HEX = {"COAST": "#1f78b4", "EOL": "#e6c86e", "FLU_FP": "#33a02c", "FLU_TR": "#66c2a5", "GL_FLU": "#a6cee3",
        "GL_TILL": "#b2df8a", "KARST": "#c51b7d", "LAC": "#6a3d9a", "MASS": "#e31a1c", "MTN": "#7f3b08",
        "PIED": "#fdae61", "PLAIN": "#f6e8c3", "TAB": "#bf812d", "UPL": "#d9d9d9", "VOLC": "#000000", "WET": "#01665e"}
-NAME = {"FLU_FP": "Floodplains", "FLU_TR": "Stream terraces", "GL_TILL": "Till plains", "GL_FLU": "Outwash",
-        "EOL": "Eolian", "LAC": "Lacustrine", "COAST": "Coastal", "WET": "Depressions and wetlands", "KARST": "Karst",
+NAME = {"FLU_FP": "Floodplains", "FLU_TR": "Stream terraces", "GL_TILL": "Till and moraines", "GL_FLU": "Glaciofluvial",
+        "EOL": "Eolian", "LAC": "Lacustrine and playa", "COAST": "Coastal and marine", "WET": "Depressions and wetlands", "KARST": "Karst",
         "PIED": "Piedmonts", "MTN": "Mountains", "UPL": "Erosional uplands", "TAB": "Tablelands", "VOLC": "Volcanic",
         "MASS": "Mass movement", "PLAIN": "Plains"}
 PILOTS = [("IA169", "Story County, Iowa"), ("NJ037", "Sussex County, New Jersey"),
@@ -87,19 +87,19 @@ plt.rcParams.update({"font.family": "sans-serif", "font.sans-serif": ["Helvetica
 Wmm = 190; lx = 21; pw = 25.0; gap = 1.5; cgap = 4.5; top = 14
 Hmm = top + 4 * (pw + gap + 4.2) + 18
 fig = plt.figure(figsize=(Wmm / 25.4, Hmm / 25.4))
-COLS = ["SSURGO", "Dominant label", "LLP"]
+COLS = ["Soil survey", "Dominant-label model", "LLP model"]
 xs = [lx + j * (pw + gap) for j in range(3)] + [lx + 3 * (pw + gap) + cgap + j * (pw + gap) for j in range(3)]
-for half, title in enumerate(["Typical block (median difference)", "Least favourable block for LLP"]):
+for half, title in enumerate(["Typical block (median difference)", "Least favorable block for LLP"]):
     x0 = xs[3 * half]; fig.text(x0 / Wmm, 1 - (top - 7.5) / Hmm, title, fontsize=7.5, fontweight="bold", color=INK, va="bottom")
     for j in range(3):
-        fig.text((xs[3 * half + j] + pw / 2) / Wmm, 1 - (top - 1.2) / Hmm, COLS[j], fontsize=6.8, color=INK, ha="center", va="bottom")
+        fig.text((xs[3 * half + j] + pw / 2) / Wmm, 1 - (top - 1.2) / Hmm, COLS[j], fontsize=7.2, color=INK, ha="center", va="bottom")
 letters = iter("abcdefghijklmnopqrstuvwx")
 for r, (code, name, row) in enumerate(panels):
     y = top + r * (pw + gap + 4.2)
     fig.text((lx - 2.0) / Wmm, 1 - (y + pw / 2) / Hmm, name.replace(", ", ",\n"), fontsize=6.8, color=INK, va="center", ha="right", linespacing=1.25)
     for half, (kind, g, imgs) in enumerate(row):
-        fig.text(xs[3 * half] / Wmm, 1 - (y + pw + 3.4) / Hmm, f"TVD difference (dominant \u2212 LLP) in this block: {g:+.3f}",
-                 fontsize=6, color=INK2, va="bottom")
+        fig.text(xs[3 * half] / Wmm, 1 - (y + pw + 3.4) / Hmm, f"Composition error, dominant \u2212 LLP: {g:+.3f}".replace("-", "\u2212"),
+                 fontsize=6.8, color=INK2, va="bottom")
         for j, img in enumerate(imgs):
             ax = fig.add_axes([xs[3 * half + j] / Wmm, 1 - (y + pw) / Hmm, pw / Wmm, pw / Hmm])
             ax.imshow(img, interpolation="nearest"); ax.set_xticks([]); ax.set_yticks([])
@@ -114,7 +114,7 @@ for r, (code, name, row) in enumerate(panels):
 order = ["FLU_FP", "FLU_TR", "GL_TILL", "GL_FLU", "EOL", "LAC", "COAST", "WET", "UPL", "TAB", "MTN", "PIED", "VOLC", "KARST", "MASS", "PLAIN"]
 hand = [Patch(fc=HEX[g], ec="#9a978f" if g in ("UPL", "PLAIN") else "none", lw=0.4, label=NAME[g]) for g in order if g in present]
 hand.append(Patch(fc="#ededed", ec="none", label="No labelled map unit"))
-fig.legend(handles=hand, loc="lower left", bbox_to_anchor=(lx / Wmm, 0.0), ncol=6, frameon=False, fontsize=6.5,
+fig.legend(handles=hand, loc="lower left", bbox_to_anchor=(lx / Wmm, 0.0), ncol=5, frameon=False, fontsize=7,
            handlelength=1.2, columnspacing=1.1)
 fig.savefig(stem.with_suffix(".pdf"), dpi=600)
 fig.savefig(stem.with_suffix(".tiff"), dpi=600, pil_kwargs={"compression": "tiff_lzw"})
