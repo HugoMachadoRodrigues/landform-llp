@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- Removed files the paper does not use: `run_all.sh`, `aggregate.py`, `conus_labels.py` (legend v2) and two images that no
+  page shows.
+- `run_conus.sh` and `train_conus.py` use the legend v3 compositions by default.
+
 ## 1.1.3
 
 Removes the visible steps between the 357 CONUS tiles. The models are unchanged.

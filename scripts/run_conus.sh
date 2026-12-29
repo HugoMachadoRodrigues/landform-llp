@@ -13,7 +13,7 @@ NT=$(find $T -name meta.json | wc -l); echo "$(date +%H:%M) tiles done: $NT / $(
 for m in llp dominant; do
   [ -f $R/$m/model.pt ] && [ -f $R/$m/loss.csv ] || for try in 1 2 3 4 5; do  # retries resume from ckpt.pt after GPU (MPS) errors
     echo "$(date +%H:%M) train $m (attempt $try)"
-    $PY -W ignore scripts/train_conus.py $T $m $R/$m --iters $ITERS --pct ${PCT:-data/conus/mu_group_pct_v2_conus.csv} >> $R/$m.log 2>&1 && break
+    $PY -W ignore scripts/train_conus.py $T $m $R/$m --iters $ITERS --pct ${PCT:-data/conus/mu_group_pct_v3_conus.csv} >> $R/$m.log 2>&1 && break
     echo "$(date +%H:%M) FAILED train $m (attempt $try)"; sleep 60
   done
   # never evaluate an unfinished model (loss.csv is written only at the last iteration)

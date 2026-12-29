@@ -17,7 +17,7 @@ p.add_argument("root"); p.add_argument("mode", choices=["llp", "dominant"]); p.a
 p.add_argument("--iters", type=int, default=20000); p.add_argument("--seed", type=int, default=0)
 p.add_argument("--split_seed", type=int, default=0); p.add_argument("--block_km", type=float, default=25.0)
 p.add_argument("--test_frac", type=float, default=0.2); p.add_argument("--tile", type=int, default=256)
-p.add_argument("--batch", type=int, default=16); p.add_argument("--pct", default="data/conus/mu_group_pct_v2_conus.csv")
+p.add_argument("--batch", type=int, default=16); p.add_argument("--pct", default="data/conus/mu_group_pct_v3_conus.csv")
 p.add_argument("--lam_ent", type=float, default=0.02); p.add_argument("--min_known", type=float, default=0.5)
 p.add_argument("--min_pix", type=int, default=455)  # ~41 ha at 30 m (same area as 4096 px at 10 m)
 p.add_argument("--lr", type=float, default=1e-3); p.add_argument("--workers", type=int, default=6)
