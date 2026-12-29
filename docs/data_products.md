@@ -4,7 +4,9 @@
 
 Dataset DOI: [10.5281/zenodo.24797143](https://doi.org/10.5281/zenodo.24797143) (version 1.1.0, CC BY 4.0; all versions:
 [10.5281/zenodo.24791166](https://doi.org/10.5281/zenodo.24791166)). Version 1.1.0 adds the probability tiles; the map is
-identical to version 1.0.0 ([10.5281/zenodo.24791167](https://doi.org/10.5281/zenodo.24791167)). The
+identical to version 1.0.0 ([10.5281/zenodo.24791167](https://doi.org/10.5281/zenodo.24791167)). Version
+1.1.0 predates the blending of tile borders ([method.md](method.md)) and shows steps along them; the blended map is
+planned as version 1.2.0. The
 GeoTIFF carries an embedded colour table; QGIS and ArcGIS styles are included.
 
 | Item | Value |

@@ -16,8 +16,8 @@ from matplotlib.colors import LinearSegmentedColormap, ListedColormap, BoundaryN
 from matplotlib.patches import Rectangle, Patch
 
 out = Path(sys.argv[1]); out.mkdir(parents=True, exist_ok=True)
-QL = Path(os.environ.get("GEOMORPH_DATA", Path.home() / "GeomorphData")) / "conus" / os.environ.get("CONUS_QUICKLOOK", "conus_landform_class_quicklook_60k_v3w.tif")
-R = Path(os.environ.get("CONUS_RESULTS", "results/conus60k_v3w"))   # folder with eval_tiles_{llp,dominant}.csv and meta_llp.json
+QL = Path(os.environ.get("GEOMORPH_DATA", Path.home() / "GeomorphData")) / "conus" / os.environ.get("CONUS_QUICKLOOK", "conus_landform_class_quicklook_60k_v3b.tif")
+R = Path(os.environ.get("CONUS_RESULTS", "results/conus60k_v3b"))   # folder with eval_tiles_{llp,dominant}.csv and meta_llp.json
 INK, INK2, LAND = "#1d1d1b", "#5f5d57", "#e9e7e2"
 plt.rcParams.update({"font.family": "sans-serif", "font.sans-serif": ["Helvetica Neue", "Helvetica", "Arial"],
                      "font.size": 7, "pdf.fonttype": 42})

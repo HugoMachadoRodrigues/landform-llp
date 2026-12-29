@@ -14,7 +14,7 @@ from PIL import Image
 
 out = Path(sys.argv[1]); out.parent.mkdir(parents=True, exist_ok=True)
 A = Path("data/pilot/IA169"); BAG = 30474; UP = 4
-QL = Path(os.environ.get("GEOMORPH_DATA", Path.home() / "GeomorphData")) / "conus" / os.environ.get("CONUS_QUICKLOOK", "conus_landform_class_quicklook_60k_v3w.tif")
+QL = Path(os.environ.get("GEOMORPH_DATA", Path.home() / "GeomorphData")) / "conus" / os.environ.get("CONUS_QUICKLOOK", "conus_landform_class_quicklook_60k_v3b.tif")
 
 # ---------- local example ----------
 with rasterio.open(A / "bags.tif") as s: B = s.read(1).astype(int); tr = s.transform
@@ -70,7 +70,7 @@ outline = " ".join(rings)
 CC = ["COAST", "EOL", "FLU_FP", "FLU_TR", "GL_FLU", "GL_TILL", "KARST", "LAC", "MASS", "MTN", "PIED", "PLAIN", "TAB", "UPL", "VOLC", "WET"]
 CH = ["#1f78b4", "#e6c86e", "#33a02c", "#66c2a5", "#a6cee3", "#b2df8a", "#c51b7d", "#6a3d9a", "#e31a1c", "#7f3b08",
       "#fdae61", "#f6e8c3", "#bf812d", "#d9d9d9", "#000000", "#01665e"]
-assert CC == json.load(open("results/conus60k_v3w/meta_llp.json"))["classes"]
+assert CC == json.load(open("results/conus60k_v3b/meta_llp.json"))["classes"]
 with rasterio.open(QL) as s: q = s.read(1); qtr = s.transform
 ys, xs = np.nonzero(q > 0); q = q[ys.min():ys.max() + 1, xs.min():xs.max() + 1]
 lut = np.vstack([[1, 1, 1], [rgb(c) for c in CH]]); conus = lut[q]
@@ -154,9 +154,9 @@ s += [f'<rect x="{lxp - 6:.1f}" y="{lyp - 6:.1f}" width="12" height="12" fill="n
       txt(lxp + 6, my - 8, "Story County (a)", 12.5, INK2)]
 sy = my + mh + 44
 s += [f'<line x1="{mx}" y1="{sy - 26}" x2="{mx + mw}" y2="{sy - 26}" stroke="{RULE}" stroke-width="1"/>',
-      txt(mx, sy + 10, "0.505", 30, INK, 600), txt(mx + 88, sy + 10, "vs 0.540", 18, INK2),
+      txt(mx, sy + 10, "0.504", 30, INK, 600), txt(mx + 88, sy + 10, "vs 0.540", 18, INK2),
       txt(mx, sy + 34, "composition error on mixed polygons,", 14), txt(mx, sy + 52, "LLP vs dominant (lower is better)", 14),
-      txt(mx + 270, sy + 10, "291", 30, INK, 600), txt(mx + 325, sy + 10, "of 343", 18, INK2),
+      txt(mx + 270, sy + 10, "290", 30, INK, 600), txt(mx + 325, sy + 10, "of 343", 18, INK2),
       txt(mx + 270, sy + 34, "held-out tiles where", 14), txt(mx + 270, sy + 52, "LLP is better", 14)]
 # finding strip: what proportion labels teach, and what they do not
 fy = H - 58

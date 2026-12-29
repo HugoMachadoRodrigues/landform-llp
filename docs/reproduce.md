@@ -49,6 +49,17 @@ ITERS=60000 RUNS=runs60k_v3w OUT=results/conus60k_v3w TAG=_60k_v3w PCT=data/conu
 buffer), trains LLP and dominant models, predicts (`predict_conus.py`, windows of the training size, 256 px, with a 192 px stride), evaluates
 (`eval_conus.py`), masks water map units (`conus_mask_class.py`) and builds the COG mosaic and a 2 % quicklook.
 
+`predict_conus.py` classifies each tile alone, which leaves visible steps along tile borders. `run_blend.sh` removes them
+without retraining:
+
+```bash
+FROM=runs60k_v3w RUNS=runs60k_v3b OUT=results/conus60k_v3b TAG=_60k_v3b zsh scripts/run_blend.sh
+```
+
+It copies the run, computes the drainage covariates in the 6 km buffer of every tile (`conus_hydro_buffer.py`), classifies
+past the tile borders and blends the probabilities of adjacent tiles (`blend_conus.py`), then repeats the evaluation, the
+mask and the mosaic. The original run is kept. A stopped run continues where it left off.
+
 ## 4. Placement check
 
 ```bash
@@ -64,7 +75,7 @@ python scripts/validate_nwi_within.py v3 results/nwi_within_v3.csv IA169 NJ037 F
 
 ```bash
 TAG=v3 python scripts/methods_bootstrap.py results/methods_bootstrap_v3.csv     # every pilot method, block-bootstrap intervals
-python scripts/conus_tile_stats.py results/conus60k_v3w > results/conus60k_v3w/tile_stats.txt   # tiles, longitude bands
+python scripts/conus_tile_stats.py results/conus60k_v3b > results/conus60k_v3b/tile_stats.txt   # tiles, longitude bands
 ```
 
 Runs made before the inference window was set to the training window (their `prob.tif` has no `infer_window` tag) can
@@ -78,7 +89,7 @@ be re-predicted without retraining: `python scripts/repredict.py runs/*_v3_*`.
 | study area, per-tile gain | `python scripts/fig_conus_tiles.py results/fig` |
 | landform groups | `python scripts/fig_legend_groups.py results/fig/fig_landform_groups` |
 | pilot maps | `python scripts/fig_pilot_maps.py results/fig/fig_pilot_maps` |
-| F1 per group | `python scripts/fig_f1_per_group.py results/conus60k_v3w results/fig/fig_f1_per_group` |
-| confusion matrix | `python scripts/fig_confusion.py $GEOMORPH_DATA/conus/runs60k_v3w/llp results/fig/fig_confusion` |
-| CONUS map | `python scripts/fig_conus_map.py $GEOMORPH_DATA/conus/conus_landform_class_30m_60k_v3w.tif $GEOMORPH_DATA/conus/dem30/dem30.vrt results/fig/fig_conus_map` |
+| F1 per group | `python scripts/fig_f1_per_group.py results/conus60k_v3b results/fig/fig_f1_per_group` |
+| confusion matrix | `python scripts/fig_confusion.py $GEOMORPH_DATA/conus/runs60k_v3b/llp results/fig/fig_confusion` |
+| CONUS map | `python scripts/fig_conus_map.py $GEOMORPH_DATA/conus/conus_landform_class_30m_60k_v3b.tif $GEOMORPH_DATA/conus/dem30/dem30.vrt results/fig/fig_conus_map` |
 | graphical abstract | `python scripts/graphical_abstract.py results/fig/graphical_abstract` |

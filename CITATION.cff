@@ -5,17 +5,14 @@ authors:
   - family-names: Rodrigues
     given-names: Hugo
     affiliation: "Soil, Water, and Ecosystem Sciences Department, University of Florida"
-version: 1.1.2
-doi: 10.5281/zenodo.25725219
+version: 1.1.3
+doi: 10.5281/zenodo.24788860
 identifiers:
-  - type: doi
-    value: 10.5281/zenodo.25725219
-    description: "Version 1.1.2"
   - type: doi
     value: 10.5281/zenodo.24788860
     description: "All versions (concept DOI)"
 repository-code: "https://github.com/HugoMachadoRodrigues/landform-llp"
-date-released: 2026-12-28
+date-released: 2026-12-29
 license: MIT
 keywords:
   - learning from label proportions

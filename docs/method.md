@@ -153,6 +153,13 @@ which left a block pattern in the CONUS map. With the training window the patter
 change by less than 0.01. `prob.tif` files record the window in their `infer_window` tag; `repredict.py` redoes the
 inference of saved models made with another window.
 
+CONUS tiles are classified one at a time, which leaves steps along their borders: the network has no context there, and the
+drainage covariates of adjacent tiles come from different 6 km buffered windows. [`scripts/blend_conus.py`](../scripts/blend_conus.py)
+classifies each tile past its borders, with its own drainage covariates in the buffer
+([`scripts/conus_hydro_buffer.py`](../scripts/conus_hydro_buffer.py)) and the other covariates of the neighbouring tiles, and
+averages the probabilities of adjacent tiles with linear weights over 128 px (3.84 km) on each side of the border. The models
+are not retrained. Flow arriving from beyond the 6 km buffer is still not counted.
+
 ## 5. Spatial hold-out
 
 Space is cut into square blocks; a random 20% of blocks is held out with `split_seed = 0`, the same for every method.

@@ -17,6 +17,7 @@ done
 $PY -W ignore scripts/evaluate.py data/pilot/CA794 runs/CA794_v3_llp-fullbag_s* runs/CA794_v3_llp_s* runs/CA794_v3_dominant_s* > runs/eval_CA794_v3_fullbag.txt 2>&1
 echo "$(date +%H:%M) SENSITIVITY DONE"
 ITERS=60000 RUNS=runs60k_v3w OUT=results/conus60k_v3w TAG=_60k_v3w PCT=data/conus/mu_group_pct_v3_conus.csv scripts/run_conus.sh
+scripts/run_blend.sh   # runs60k_v3w -> runs60k_v3b, without tile seams
 echo "$(date +%H:%M) CONUS V3 DONE"
 TAG=v3 PCT=$PCT scripts/run_methods.sh "IA169 NJ037 FL001 CA794" "0 1 2"
 echo "$(date +%H:%M) V3 QUEUE DONE"

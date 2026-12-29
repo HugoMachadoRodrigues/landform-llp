@@ -1,5 +1,19 @@
 # Changelog
 
+## 1.1.3
+
+Removes the visible steps between the 357 CONUS tiles. The models are unchanged.
+
+- `conus_hydro_buffer.py` computes the drainage covariates in the 6 km buffer around each tile; `blend_conus.py` classifies
+  past the tile borders and averages the probabilities of adjacent tiles with linear weights over 128 px (3.84 km) on each
+  side; `run_blend.sh` runs both and repeats the evaluation, the mask and the mosaic.
+- The mapped group now changes between adjacent pixels as often across tile borders as inside the tiles (11 %; before, 26 %
+  across east-west borders and 22 % across north-south borders). 0.57 % of the mapped pixels changed.
+- CONUS results: composition error on mixed polygons 0.504 (was 0.505) against 0.540, LLP lower in 290 of 343 tiles (was
+  291); loss of near-pure accuracy in the westernmost band 7.3 points (was 7.4).
+- Drainage is still computed tile by tile: flow from more than 6 km outside a tile is not counted.
+- Figures and documentation use the blended run (`results/conus60k_v3b`).
+
 ## 1.1.2
 
 Models, predictions, metrics and the CONUS map are unchanged.
