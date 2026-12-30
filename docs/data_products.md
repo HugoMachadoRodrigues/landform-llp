@@ -2,12 +2,12 @@
 
 ## CONUS landform map (Zenodo)
 
-Dataset DOI: [10.5281/zenodo.24797143](https://doi.org/10.5281/zenodo.24797143) (version 1.1.0, CC BY 4.0; all versions:
-[10.5281/zenodo.24791166](https://doi.org/10.5281/zenodo.24791166)). Version 1.1.0 adds the probability tiles; the map is
-identical to version 1.0.0 ([10.5281/zenodo.24791167](https://doi.org/10.5281/zenodo.24791167)). Version
-1.1.0 predates the blending of tile borders ([method.md](method.md)) and shows steps along them; the blended map is
-planned as version 1.2.0. The
-GeoTIFF carries an embedded colour table; QGIS and ArcGIS styles are included.
+Dataset DOI: [10.5281/zenodo.25759083](https://doi.org/10.5281/zenodo.25759083) (version 1.2.0, CC BY 4.0; all versions:
+[10.5281/zenodo.24791166](https://doi.org/10.5281/zenodo.24791166)). Version 1.2.0 blends the predictions of adjacent tiles
+([method.md](method.md)); 0.57 % of the mapped pixels changed, all within 3.84 km of a tile border. The earlier versions show
+steps along the tile borders: 1.1.0 ([10.5281/zenodo.24797143](https://doi.org/10.5281/zenodo.24797143)) added the probability
+tiles to the map of 1.0.0 ([10.5281/zenodo.24791167](https://doi.org/10.5281/zenodo.24791167)). `SHA256SUMS.txt` lists the
+SHA-256 of every file. The GeoTIFF carries an embedded colour table; QGIS and ArcGIS styles are included.
 
 | Item | Value |
 |---|---|
